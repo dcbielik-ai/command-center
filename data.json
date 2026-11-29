@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T12:59:48-06:00",
+  "updatedAt": "2026-11-29T07:29:39-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -870,7 +870,6 @@
       "lastRun": "Sent a safety alert",
       "lastRunAt": "2026-11-28T13:02:00-06:00",
       "runTimes": [
-        "2026-11-12T07:55:00-06:00",
         "2026-11-12T12:55:00-06:00",
         "2026-11-13T12:53:00-06:00",
         "2026-11-14T12:53:00-06:00",
@@ -899,7 +898,7 @@
       "waitingOnYou": [],
       "runsCompleted": 68,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-12T07:55:00-06:00",
+      "firstSeenAt": "2026-11-12T12:55:00-06:00",
       "notes": "",
       "updatedAt": "2026-11-28T13:02:00-06:00",
       "avatar": {
@@ -1523,8 +1522,8 @@
           ]
         }
       ],
-      "lastRun": "Black Friday brief Nov 27 (early close 1 PM ET). Futures surge as AI trade rebounds: Nasdaq-100 +2.2%, S&P +1.6%, Dow +1.3% (6:42 AM ET). NVDA +3.6% premarket, AMD +4.4%, MU +5%, CRWV +6.5%, NBIS +7%. S&P/Nasdaq headed for best week since Apr/Aug but worst November since 2008. Brent -96 on Houthi attacks on Saudi energy sites; 10y 4.84%; Dec Fed hike near fully priced.",
-      "lastRunAt": "2026-11-27T07:30:00-06:00",
+      "lastRun": "Sunday brief Nov 29. Black Friday close: S&P +1.6% to 7,297 (week +5.6%, best since Apr 2025), Nasdaq +2.3% (week +6.7%), Dow +1.2%; TSLA +5.2% to . Week ahead: MRVL Tue Dec 1, CRM Wed Dec 2, Nov jobs Fri Dec 4 (~90K, 4.1%) before Dec 8-9 FOMC (25bp hike ~98% priced). Goldman flags systematic selling. Bitcoin , 8th straight red week.",
+      "lastRunAt": "2026-11-29T07:30:00-06:00",
       "runTimes": [
         "2026-11-13T07:30:00-06:00",
         "2026-11-15T07:32:00-06:00",
@@ -1538,17 +1537,18 @@
         "2026-11-24T07:30:00-06:00",
         "2026-11-25T07:30:00-06:00",
         "2026-11-26T07:30:00-06:00",
-        "2026-11-27T07:30:00-06:00"
+        "2026-11-27T07:30:00-06:00",
+        "2026-11-29T07:30:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-11-29T07:30:00-06:00",
-      "latestFinding": "No unusual spikes: holiday-thin chatter, mentions down ~60% across the board (NVDA 480 to 197, still #1; SPY 465 to 108). TTWO had a 5.1K-upvote post post-GTA VI but flat mentions. Retail-vs-news: today's move is news-driven.",
+      "nextRunAt": "2026-11-30T07:30:00-06:00",
+      "latestFinding": "No unusual spikes: weekend-thin chatter. SPY retook #1 (68 mentions), NVDA 277 to 46. Small jumps only: Alamos Gold AGI 4 to 17, IBKR 8 to 14. Chatter is news/macro-driven (jobs + Fed hike).",
       "waitingOnYou": [],
-      "runsCompleted": 26,
+      "runsCompleted": 27,
       "created": "2026-10-29",
       "firstSeenAt": "2026-11-13T07:30:00-06:00",
       "notes": "Rolling 30-day lookback. Skip Saturday.",
-      "updatedAt": "2026-11-27T07:35:00-06:00",
+      "updatedAt": "2026-11-29T07:35:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#d4f5e8",
@@ -1883,6 +1883,12 @@
   ],
   "feed": [
     {
+      "bot": "investing-buzz",
+      "at": "2026-11-29T07:30:00-06:00",
+      "text": "Sunday brief Nov 29. Black Friday close: S&P +1.6% to 7,297 (week +5.6%, best since Apr 2025), Nasdaq +2.3% (week +6.7%), Dow +1.2%; TSLA +5.2% to . Week ahead: MRVL Tue Dec 1, CRM Wed Dec 2, Nov jobs Fri Dec 4 (~90K, 4.1%) before Dec 8-9 FOMC (25bp hike ~98% priced). Goldman flags systematic selling. Bitcoin , 8th straight red week.",
+      "finding": "No unusual spikes: weekend-thin chatter. SPY retook #1 (68 mentions), NVDA 277 to 46. Small jumps only: Alamos Gold AGI 4 to 17, IBKR 8 to 14. Chatter is news/macro-driven (jobs + Fed hike)."
+    },
+    {
       "bot": "ai-guide",
       "at": "2026-11-28T13:02:00-06:00",
       "text": "Sent a safety alert",
@@ -1964,21 +1970,15 @@
       "at": "2026-11-27T12:44:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-11-27T11:42:00-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 8 scheduled bots healthy (Kevin · Chief of Staff late) · 13 items need you · 12 setting up",
-      "Next run: Kevin · Chief of Staff · Fairway Daughters daily check, today 6:00 PM CT",
-      "Latest: John · AI Guide: Sent a safety alert"
+      "Next run: Norbert · Investing Buzz · Morning buzz brief, today 7:30 AM CT",
+      "Latest: Norbert · Investing Buzz: Sunday brief Nov 29. Black Friday close: S&P +1.6% to 7,297 (week +5.6%, best since…"
     ],
-    "at": "2026-11-28T12:59:48-06:00"
+    "at": "2026-11-29T07:29:39-06:00"
   },
-  "generatedAt": "2026-11-28T12:59:48-06:00"
+  "generatedAt": "2026-11-29T07:29:39-06:00"
 }
