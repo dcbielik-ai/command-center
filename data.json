@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T15:44:24-06:00",
+  "updatedAt": "2026-11-30T16:45:01-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -563,9 +563,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-11-30T15:43:00-06:00",
+      "lastRunAt": "2026-11-30T16:46:00-06:00",
       "runTimes": [
-        "2026-11-26T10:44:00-06:00",
         "2026-11-26T11:40:00-06:00",
         "2026-11-26T12:36:00-06:00",
         "2026-11-26T13:41:00-06:00",
@@ -594,17 +593,18 @@
         "2026-11-30T12:46:00-06:00",
         "2026-11-30T13:38:00-06:00",
         "2026-11-30T14:38:00-06:00",
-        "2026-11-30T15:43:00-06:00"
+        "2026-11-30T15:43:00-06:00",
+        "2026-11-30T16:46:00-06:00"
       ],
       "nextRun": "Scheduled",
       "nextRunAt": "2026-12-01T07:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 466,
+      "runsCompleted": 467,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-13T09:45:00-06:00",
       "notes": "",
-      "updatedAt": "2026-11-30T15:43:00-06:00",
+      "updatedAt": "2026-11-30T16:46:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -981,7 +981,6 @@
       "lastRun": "Working on brand designs",
       "lastRunAt": "2026-11-30T10:22:00-06:00",
       "runTimes": [
-        "2026-11-13T09:21:12.675085-06:00",
         "2026-11-14T09:18:16.235497-06:00",
         "2026-11-15T09:24:56.960219-06:00",
         "2026-11-16T09:17:07.977075-06:00",
@@ -1017,7 +1016,7 @@
       "waitingSince": "2026-11-12T20:08:31.768959-06:00",
       "runsCompleted": 58,
       "created": "2026-10-07",
-      "firstSeenAt": "2026-11-13T09:21:12.675085-06:00",
+      "firstSeenAt": "2026-11-14T09:18:16.235497-06:00",
       "notes": "",
       "updatedAt": "2026-11-30T10:22:00-06:00",
       "avatar": {
@@ -1975,6 +1974,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-11-30T16:46:00-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "technical-analyst",
       "at": "2026-11-30T15:45:00-06:00",
       "text": "After-close scan (Nov 30): 683 scanned, 221 buy hits, 1 sell warning (XRP, repeat); nothing alert-worthy, no message sent.",
@@ -2054,21 +2059,15 @@
       "at": "2026-11-30T09:34:47-06:00",
       "text": "Re-reviewed a revised social post preview; passed for private preview.",
       "finding": "Revised social post preview cleared for private review; owner approval still required."
-    },
-    {
-      "bot": "fairway-daughters",
-      "at": "2026-11-30T09:25:00-06:00",
-      "text": "Working on brand designs",
-      "finding": "Details stay private until launch"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 8 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 12 setting up",
-      "Next run: Phil · Portfolio News · News check, today 4:35 PM CT",
-      "Latest: Mark · Technical Analyst: After-close scan (Nov 30): 683 scanned, 221 buy hits, 1 sell warning (XRP, repeat);…"
+      "Next run: Phil · Portfolio News · News check, today 5:35 PM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-11-30T15:44:24-06:00"
+    "at": "2026-11-30T16:45:01-06:00"
   },
-  "generatedAt": "2026-11-30T15:44:24-06:00"
+  "generatedAt": "2026-11-30T16:45:01-06:00"
 }
