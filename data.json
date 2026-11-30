@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T07:35:35-06:00",
+  "updatedAt": "2026-11-30T07:46:44-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -452,8 +452,8 @@
           ]
         }
       ],
-      "lastRun": "After-close check Nov 27 (half-day): 683 scanned, 253 buy hits, 5 sell warnings; QQQ +2.69% flagged.",
-      "lastRunAt": "2026-11-27T15:45:00-06:00",
+      "lastRun": "Pre-market scan (as-of Nov 27): 682 scanned, 252 buy hits, 6 sell warnings (ADI new 200d break; others repeats).",
+      "lastRunAt": "2026-11-30T07:50:00-06:00",
       "runTimes": [
         "2026-11-12T15:50:00-06:00",
         "2026-11-13T07:46:00-06:00",
@@ -477,17 +477,18 @@
         "2026-11-26T07:45:00-06:00",
         "2026-11-26T15:47:00-06:00",
         "2026-11-27T07:50:00-06:00",
-        "2026-11-27T15:45:00-06:00"
+        "2026-11-27T15:45:00-06:00",
+        "2026-11-30T07:50:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-11-30T13:38:00-06:00",
-      "latestFinding": "QQQ 650.99 (+2.69%), SPY 728.32 (+1.62%), IWM 273.79 (+1.83%) on light half-day volume (~0.55-0.76x avg); VTV 223.80 held SMA50 222.73.",
+      "nextRunAt": "2026-11-30T15:38:00-06:00",
+      "latestFinding": "SPY 728.32 (+1.62%) -3.8% vs SMA50; QQQ 650.99 -4.7% vs SMA200; top setups VTV 223.80 held SMA50, WTW 359.85 on 2.2x volume.",
       "waitingOnYou": [],
-      "runsCompleted": 77,
+      "runsCompleted": 78,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-12T15:50:00-06:00",
       "notes": "",
-      "updatedAt": "2026-11-27T15:45:00-06:00",
+      "updatedAt": "2026-11-30T07:50:00-06:00",
       "avatar": {
         "hat": "antenna",
         "head": "#bfe9ff",
@@ -1449,7 +1450,6 @@
       "lastRunAt": "2026-11-26T10:10:00-06:00",
       "runTimes": [
         "2026-11-12T10:10:00-06:00",
-        "2026-11-12T10:16:00-06:00",
         "2026-11-19T10:05:00-06:00",
         "2026-11-19T10:10:00-06:00",
         "2026-11-26T10:10:00-06:00"
@@ -1884,6 +1884,12 @@
   ],
   "feed": [
     {
+      "bot": "technical-analyst",
+      "at": "2026-11-30T07:50:00-06:00",
+      "text": "Pre-market scan (as-of Nov 27): 682 scanned, 252 buy hits, 6 sell warnings (ADI new 200d break; others repeats).",
+      "finding": "SPY 728.32 (+1.62%) -3.8% vs SMA50; QQQ 650.99 -4.7% vs SMA200; top setups VTV 223.80 held SMA50, WTW 359.85 on 2.2x volume."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-11-30T07:35:00-06:00",
       "text": "Sent 1 alert"
@@ -1965,21 +1971,15 @@
       "at": "2026-11-27T18:42:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-11-27T17:40:00-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 8 scheduled bots healthy (Kevin · Chief of Staff late) · 13 items need you · 12 setting up",
-      "Next run: Mark · Technical Analyst · Pre-market technical scan, today 7:38 AM CT",
-      "Latest: Phil · Portfolio News: Sent 1 alert"
+      "Next run: John · AI Guide · AI briefing, today 7:50 AM CT",
+      "Latest: Mark · Technical Analyst: Pre-market scan (as-of Nov 27): 682 scanned, 252 buy hits, 6 sell warnings (ADI new…"
     ],
-    "at": "2026-11-30T07:35:35-06:00"
+    "at": "2026-11-30T07:46:44-06:00"
   },
-  "generatedAt": "2026-11-30T07:35:35-06:00"
+  "generatedAt": "2026-11-30T07:46:44-06:00"
 }
