@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T23:50:02-06:00",
+  "updatedAt": "2026-11-30T07:33:50-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -1451,7 +1451,6 @@
         "2026-11-12T09:57:00-06:00",
         "2026-11-12T10:10:00-06:00",
         "2026-11-12T10:16:00-06:00",
-        "2026-11-12T10:30:00-06:00",
         "2026-11-19T10:05:00-06:00",
         "2026-11-19T10:10:00-06:00",
         "2026-11-26T10:10:00-06:00"
@@ -1524,8 +1523,8 @@
           ]
         }
       ],
-      "lastRun": "Sunday brief Nov 29. Black Friday close: S&P +1.6% to 7,297 (week +5.6%, best since Apr 2025), Nasdaq +2.3% (week +6.7%), Dow +1.2%; TSLA +5.2% to . Week ahead: MRVL Tue Dec 1, CRM Wed Dec 2, Nov jobs Fri Dec 4 (~90K, 4.1%) before Dec 8-9 FOMC (25bp hike ~98% priced). Goldman flags systematic selling. Bitcoin , 8th straight red week.",
-      "lastRunAt": "2026-11-29T07:30:00-06:00",
+      "lastRun": "Monday brief Nov 30. Futures up: Nasdaq-100 +1%, S&P +0.5%, Dow +0.2% as AI rebound continues after best week since Apr 2025. Nvidia GTC DC today; Huang testifies to Senate Banking Thu Dec 3. Tesla-SpaceX all-stock merger reports + CLSA upgrade (PT). KOSPI +5-6%, China rally. Week: MRVL Tue, CRM/OKTA, Nov jobs Fri Dec 4 before Dec 8-9 FOMC. BTC .",
+      "lastRunAt": "2026-11-30T07:30:00-06:00",
       "runTimes": [
         "2026-11-13T07:30:00-06:00",
         "2026-11-15T07:32:00-06:00",
@@ -1540,17 +1539,18 @@
         "2026-11-25T07:30:00-06:00",
         "2026-11-26T07:30:00-06:00",
         "2026-11-27T07:30:00-06:00",
-        "2026-11-29T07:30:00-06:00"
+        "2026-11-29T07:30:00-06:00",
+        "2026-11-30T07:30:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-11-30T07:30:00-06:00",
-      "latestFinding": "No unusual spikes: weekend-thin chatter. SPY retook #1 (68 mentions), NVDA 277 to 46. Small jumps only: Alamos Gold AGI 4 to 17, IBKR 8 to 14. Chatter is news/macro-driven (jobs + Fed hike).",
+      "nextRunAt": "2026-12-01T07:30:00-06:00",
+      "latestFinding": "No unusual spikes. NVDA back to #1 (298 mentions, near Friday's 277). TSLA 2 to 75 (news-driven: SpaceX merger talk). MU 15 to 55 (+~5% premarket), SPCX 11 to 41 ahead of Dec 8 lockup expiry. Mostly news-driven.",
       "waitingOnYou": [],
-      "runsCompleted": 27,
+      "runsCompleted": 28,
       "created": "2026-10-29",
       "firstSeenAt": "2026-11-13T07:30:00-06:00",
       "notes": "Rolling 30-day lookback. Skip Saturday.",
-      "updatedAt": "2026-11-29T07:35:00-06:00",
+      "updatedAt": "2026-11-30T07:40:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#d4f5e8",
@@ -1885,6 +1885,12 @@
   ],
   "feed": [
     {
+      "bot": "investing-buzz",
+      "at": "2026-11-30T07:30:00-06:00",
+      "text": "Monday brief Nov 30. Futures up: Nasdaq-100 +1%, S&P +0.5%, Dow +0.2% as AI rebound continues after best week since Apr 2025. Nvidia GTC DC today; Huang testifies to Senate Banking Thu Dec 3. Tesla-SpaceX all-stock merger reports + CLSA upgrade (PT). KOSPI +5-6%, China rally. Week: MRVL Tue, CRM/OKTA, Nov jobs Fri Dec 4 before Dec 8-9 FOMC. BTC .",
+      "finding": "No unusual spikes. NVDA back to #1 (298 mentions, near Friday's 277). TSLA 2 to 75 (news-driven: SpaceX merger talk). MU 15 to 55 (+~5% premarket), SPCX 11 to 41 ahead of Dec 8 lockup expiry. Mostly news-driven."
+    },
+    {
       "bot": "travel-agent",
       "at": "2026-11-29T23:50:01-06:00",
       "text": "Completed a deal search",
@@ -1967,21 +1973,15 @@
       "at": "2026-11-27T16:43:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "technical-analyst",
-      "at": "2026-11-27T15:45:00-06:00",
-      "text": "After-close check Nov 27 (half-day): 683 scanned, 253 buy hits, 5 sell warnings; QQQ +2.69% flagged.",
-      "finding": "QQQ 650.99 (+2.69%), SPY 728.32 (+1.62%), IWM 273.79 (+1.83%) on light half-day volume (~0.55-0.76x avg); VTV 223.80 held SMA50 222.73."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 8 scheduled bots healthy (Kevin · Chief of Staff late) · 13 items need you · 12 setting up",
-      "Next run: Kevin · Chief of Staff · Japan trip bots quality check, tomorrow 7:00 AM CT",
-      "Latest: Carl · Travel Agent: Completed a deal search"
+      "Next run: Phil · Portfolio News · News check, today 7:35 AM CT",
+      "Latest: Norbert · Investing Buzz: Monday brief Nov 30. Futures up: Nasdaq-100 +1%, S&P +0.5%, Dow +0.2% as AI rebound…"
     ],
-    "at": "2026-11-29T23:50:02-06:00"
+    "at": "2026-11-30T07:33:50-06:00"
   },
-  "generatedAt": "2026-11-29T23:50:02-06:00"
+  "generatedAt": "2026-11-30T07:33:50-06:00"
 }
