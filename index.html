@@ -14,7 +14,7 @@
    ===================================================================== */
 /* TEAM_DATA:BEGIN */
 const TEAM_DATA = {
-  "updatedAt": "2026-11-30T08:07:39-06:00",
+  "updatedAt": "2026-11-30T08:26:42-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -75,14 +75,14 @@ const TEAM_DATA = {
       "New Bot": "Frank",
       "Grok Bot": "Dan",
       "Korea Wellness Trip": "Sam",
-      "Sleep Affirmations": "Alex"
+      "Sleep Affirmations": "Alex",
+      "Coach Bot · Girls Basketball": "Ryan",
+      "Survivor Bot · Family Preparedness": "Matt"
     },
     "looks": {
       "Margo": "girl"
     },
     "pool": [
-      "Ryan",
-      "Matt",
       "Nick",
       "Ben",
       "Adam",
@@ -227,6 +227,24 @@ const TEAM_DATA = {
       "tagline": "Weekend game research",
       "span": 1,
       "cols": 4
+    },
+    {
+      "id": "basketball",
+      "name": "Girls Basketball",
+      "theme": "sportszone",
+      "icon": "team",
+      "tagline": "5th & 6th grade coaching",
+      "span": 1,
+      "cols": 4
+    },
+    {
+      "id": "preparedness",
+      "name": "Preparedness",
+      "theme": "hq",
+      "icon": "alert",
+      "tagline": "Family disaster readiness",
+      "span": 1,
+      "cols": 4
     }
   ],
   "lockedSlots": [
@@ -243,8 +261,8 @@ const TEAM_DATA = {
       "className": "Chief of Staff",
       "role": "Dennis's chief of staff: builds and coordinates the bot team, recruits new bots as the team grows, and runs this Command Center.",
       "status": "Active",
-      "schedule": "Weekdays at 8:10 AM and 7:10 PM CT; Every day around 6:00 PM CT; Every day around 7:00 AM CT; Every Monday around 9:00 AM CT",
-      "routines": "Command center refresh (Weekdays at 8:10 AM and 7:10 PM CT); Fairway Daughters daily check (Every day around 6:00 PM CT); Japan trip bots quality check (Every day around 7:00 AM CT); Fairway Pinterest readiness check-in (Every Monday around 9:00 AM CT)",
+      "schedule": "Weekdays at 8:10 AM and 7:10 PM CT; Every day around 6:00 PM CT; Every day around 7:00 AM CT (paused); Every Monday around 9:00 AM CT",
+      "routines": "Command center refresh (Weekdays at 8:10 AM and 7:10 PM CT); Fairway Daughters daily check (Every day around 6:00 PM CT); Japan trip bots quality check (Every day around 7:00 AM CT (paused)); Fairway Pinterest readiness check-in (Every Monday around 9:00 AM CT)",
       "slots": [
         {
           "label": "Command center refresh",
@@ -300,8 +318,8 @@ const TEAM_DATA = {
           ]
         }
       ],
-      "lastRun": "Evening command center refresh: synced 37 bots across 14 zones, built and published the dashboard.",
-      "lastRunAt": "2026-11-27T19:20:02-06:00",
+      "lastRun": "Morning command center refresh: synced 39 bots across 16 zones, built and published the dashboard.",
+      "lastRunAt": "2026-11-30T08:25:51-06:00",
       "runTimes": [
         "2026-11-12T19:15:38.938470-06:00",
         "2026-11-13T08:13:53-06:00",
@@ -325,17 +343,18 @@ const TEAM_DATA = {
         "2026-11-26T08:24:46-06:00",
         "2026-11-26T19:17:47-06:00",
         "2026-11-27T08:22:45-06:00",
-        "2026-11-27T19:20:02-06:00"
+        "2026-11-27T19:20:02-06:00",
+        "2026-11-30T08:25:51-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-11-28T07:00:00-06:00",
-      "latestFinding": "Evening refresh Nov 27: Stocks wrapped a short Black Friday session (S&P +1.6%, Nasdaq +2.3%). Fundamentals after-close brief reviewed 11 names: 5 Buy (DELL, MU, SNDK, AVGO, STX), 5 Hold (COHR, MRVL, NVDA, AMD, ORCL), 1 Sell (AMBA); highlights SNDK +16% and new GARP name STX rated Buy, COHR director bought but stays Hold, MRVL reports Dec 1. Technical after-close check: 683 scanned, 253 buy hits, 5 sell warnings; QQQ +2.69% flagged; QQQ 650.99, SPY 728.32, IWM 273.79 on light half-day volume; VTV 223.80 held SMA50 222.73. AI Guide midday urgent safety check: nothing new met the alert bar; logged for Monday: Switzerland's NCSC confirmed first AI-agent cyberattacks on critical infrastructure, X's new teen parental controls, and the 1Password breach update; Character.AI Dec 1 chat-history auction remains the lead item. Fairway Daughters daily draft Nov 27 skipped a new draft (still waiting on Post M v3 and the Nov 30-Dec 6 calendar); nothing posted or spent. Fairway Daughters daily check routine succeeded this evening. No new teammate bots since the morning refresh (still 37 bots, 14 zones).",
+      "nextRunAt": "2026-11-30T09:00:00-06:00",
+      "latestFinding": "Morning refresh Nov 30: Since Friday evening, Stock Investing covered Monday's open. Investing Buzz: No unusual spikes. NVDA back to #1 (298 mentions, near Friday's 277). TSLA 2 to 75 (news-driven: SpaceX merger talk). MU 15 to 55 (+~5% premarket), SPCX 11 to 41 ahead of Dec 8 lockup expiry. Mostly news-driven. Fundamentals heads-up: Memory rebound trending after Kioxia/Nvidia SSD demo: SNDK +16% Fri (fwd P/E 2.8, pre-market), MU +7.6% (fwd P/E 3.7, PEG 0.06); TSLA hype on SpaceX merger talks fails growth bar (PEG 5.45). Technical pre-market: SPY 728.32 (+1.62%) -3.8% vs SMA50; QQQ 650.99 -4.7% vs SMA200; top setups VTV 223.80 held SMA50, WTW 359.85 on 2.2x volume. Portfolio News: Nov 30: WSJ reports Tesla and SpaceX near an all-stock merger deal. VA Deal Scout (Sat Nov 28): New VA assumables at 2.37% (Flower Mound TX), 3.5% (OKC), 3.8% (Pilot Point TX), 3.99% (San Antonio, rough gap) and 4% (San Antonio). Travel Agent: Two-option plan page delivered with a recommendation; awaiting the user's choice. AI Guide Monday briefing: UK AI Security Institute study: optimized attacks raised a GPT-5.4 safety monitor's miss rate from 0.2–0.5% to nearly 23% (Nov 28) Fairway Daughters daily drafts Nov 28–29 made no new draft; nothing posted or spent; still waiting on the Nov 30–Dec 6 calendar, Post M v3, wordmark font, and bag and factory picks. Fairway Daughters daily check routine succeeded Saturday and Sunday evenings; the Japan trip quality check is paused. Trend Scout's weekly report is due this morning at 8:31 AM CT (not in yet).",
       "waitingOnYou": [],
-      "runsCompleted": 79,
+      "runsCompleted": 80,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-12T19:15:38.938470-06:00",
       "notes": "",
-      "updatedAt": "2026-11-27T19:20:02-06:00",
+      "updatedAt": "2026-11-30T08:25:51-06:00",
       "avatar": {
         "hat": "crown",
         "head": "#c8d3f5",
@@ -1829,6 +1848,66 @@ const TEAM_DATA = {
         "trim": "#fde68a"
       },
       "minionName": "Alex"
+    },
+    {
+      "id": "coach-bot-girls-basketball",
+      "name": "Coach Bot · Girls Basketball",
+      "zone": "basketball",
+      "className": "Basketball Coach",
+      "role": "Helps Dennis coach his 5th and 6th grade girls basketball team: simple, age-appropriate defenses (man-to-man, zones, traps, and press) and the offenses that beat them, plus practice plans, drills, and play diagrams. Nothing is bought or posted without his OK.",
+      "status": "Needs you",
+      "schedule": "On request",
+      "routines": "None (works on request)",
+      "slots": [],
+      "lastRun": "Sat Nov 28: Starter playbook posted in its chat, covering man-to-man, a 2-3 zone, a 1-2-1-1 trap press, a press break, a 1-3-1 zone offense, trap rules, BOX and STACK inbounds, drills, a first practice plan, and a cheat sheet.",
+      "runTimes": [],
+      "nextRun": "On demand (waiting on your answers)",
+      "latestFinding": "Starter playbook is ready in its chat. Waiting on team details so it can tailor the plan: roster size, experience level, practice length and frequency, what opponents run most, and any league limits on pressing or playing time.",
+      "waitingOnYou": [
+        "Waiting on Dennis"
+      ],
+      "runsCompleted": 1,
+      "created": "2026-11-28",
+      "notes": "New teammate found Nov 28; no status file yet (works on request). Starter playbook reported in chat.",
+      "avatar": {
+        "hat": "helmet",
+        "head": "#ffe8cc",
+        "body": "#b45309",
+        "accent": "#1c1917",
+        "eye": "#fbbf24",
+        "trim": "#ffffff"
+      },
+      "minionName": "Ryan"
+    },
+    {
+      "id": "survivor-bot-family-preparedness",
+      "name": "",
+      "zone": "preparedness",
+      "className": "Preparedness Planner",
+      "role": "Helps Dennis's household of 8 in Austin get ready for a long-term disaster that cuts power and water, with phased plans, shopping lists, and DIY build guides. Options only; Dennis approves and places every purchase himself.",
+      "status": "Needs you",
+      "schedule": "On request",
+      "routines": "None (works on request)",
+      "slots": [],
+      "lastRun": "Sun Nov 29, 1:43 PM CT: Started the phased starter plan (72 hours, 2 weeks, 3+ months), a shopping list with verified links in budget tiers, and DIY build guides with Austin and Texas permit notes, and asked questions to tailor the plan. The plan had not been posted yet.",
+      "runTimes": [],
+      "nextRun": "On demand (waiting on your answers)",
+      "latestFinding": "Starter plan, shopping list, and DIY guides were still being written as of Sunday afternoon.",
+      "waitingOnYou": [
+        "Waiting on Dennis"
+      ],
+      "runsCompleted": 0,
+      "created": "2026-11-29",
+      "notes": "New teammate found Nov 29; no status file yet (works on request). Starter plan was still being written; questions sent to Dennis.",
+      "avatar": {
+        "hat": "hardhat",
+        "head": "#fef3c7",
+        "body": "#3f6212",
+        "accent": "#1a1a1a",
+        "eye": "#84cc16",
+        "trim": "#f59e0b"
+      },
+      "minionName": "Matt"
     }
   ],
   "inbox": [
@@ -1896,9 +1975,25 @@ const TEAM_DATA = {
       "bot": "sleep-affirmations",
       "text": "Waiting on Dennis",
       "since": null
+    },
+    {
+      "bot": "coach-bot-girls-basketball",
+      "text": "Waiting on Dennis",
+      "since": null
+    },
+    {
+      "bot": "survivor-bot-family-preparedness",
+      "text": "Waiting on Dennis",
+      "since": null
     }
   ],
   "feed": [
+    {
+      "bot": "chief-of-staff",
+      "at": "2026-11-30T08:25:51-06:00",
+      "text": "Morning command center refresh: synced 39 bots across 16 zones, built and published the dashboard.",
+      "finding": "Morning refresh Nov 30: Since Friday evening, Stock Investing covered Monday's open. Investing Buzz: No unusual spikes. NVDA back to #1 (298 mentions, near Friday's 277). TSLA 2 to 75 (news-driven: SpaceX merger talk). MU 15 to 55 (+~5% premarket), SPCX 11 to 41 ahead of Dec 8 lockup expiry. Mostly news-driven. Fundamentals heads-up: Memory rebound trending after Kioxia/Nvidia SSD demo: SNDK +16% Fri (fwd P/E 2.8, pre-market), MU +7.6% (fwd P/E 3.7, PEG 0.06); TSLA hype on SpaceX merger talks fails growth bar (PEG 5.45). Technical pre-market: SPY 728.32 (+1.62%) -3.8% vs SMA50; QQQ 650.99 -4.7% vs SMA200; top setups VTV 223.80 held SMA50, WTW 359.85 on 2.2x volume. Portfolio News: Nov 30: WSJ reports Tesla and SpaceX near an all-stock merger deal. VA Deal Scout (Sat Nov 28): New VA assumables at 2.37% (Flower Mound TX), 3.5% (OKC), 3.8% (Pilot Point TX), 3.99% (San Antonio, rough gap) and 4% (San Antonio). Travel Agent: Two-option plan page delivered with a recommendation; awaiting the user's choice. AI Guide Monday briefing: UK AI Security Institute study: optimized attacks raised a GPT-5.4 safety monitor's miss rate from 0.2–0.5% to nearly 23% (Nov 28) Fairway Daughters daily drafts Nov 28–29 made no new draft; nothing posted or spent; still waiting on the Nov 30–Dec 6 calendar, Post M v3, wordmark font, and bag and factory picks. Fairway Daughters daily check routine succeeded Saturday and Sunday evenings; the Japan trip quality check is paused. Trend Scout's weekly report is due this morning at 8:31 AM CT (not in yet)."
+    },
     {
       "bot": "fundamentals-analyst",
       "at": "2026-11-30T08:15:00-06:00",
@@ -1981,23 +2076,17 @@ const TEAM_DATA = {
       "at": "2026-11-28T09:17:00-06:00",
       "text": "Working on brand designs",
       "finding": "Details stay private until launch"
-    },
-    {
-      "bot": "va-deal-scout",
-      "at": "2026-11-28T07:44:46-06:00",
-      "text": "Added 13 new deals; 866 deals tracked across TX and OK",
-      "finding": "866 deals tracked"
     }
   ],
   "briefing": {
     "lines": [
-      "7 of 8 scheduled bots healthy (Kevin · Chief of Staff late) · 13 items need you · 12 setting up",
-      "Next run: Kevin · Chief of Staff · Command center refresh, today 8:10 AM CT",
-      "Latest: Tim · Fundamentals Analyst: Nov 30 pre-market trending heads-up: 9 trending names reviewed; 6 pass…"
+      "7 of 8 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 12 setting up",
+      "Next run: Lance · Trend Scout · Trend scan, today 8:31 AM CT",
+      "Latest: Kevin · Chief of Staff: Morning command center refresh: synced 39 bots across 16 zones, built and published…"
     ],
-    "at": "2026-11-30T08:07:39-06:00"
+    "at": "2026-11-30T08:26:42-06:00"
   },
-  "generatedAt": "2026-11-30T08:07:39-06:00"
+  "generatedAt": "2026-11-30T08:26:42-06:00"
 };
 /* TEAM_DATA:END */
 </script>
