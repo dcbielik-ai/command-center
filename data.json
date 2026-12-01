@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T13:39:04-06:00",
+  "updatedAt": "2026-12-01T14:42:49-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -562,9 +562,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-01T13:42:00-06:00",
+      "lastRunAt": "2026-12-01T14:46:00-06:00",
       "runTimes": [
-        "2026-11-27T08:42:00-06:00",
         "2026-11-27T09:40:00-06:00",
         "2026-11-27T10:41:00-06:00",
         "2026-11-27T11:42:00-06:00",
@@ -593,17 +592,18 @@
         "2026-12-01T10:48:00-06:00",
         "2026-12-01T11:40:00-06:00",
         "2026-12-01T12:45:00-06:00",
-        "2026-12-01T13:42:00-06:00"
+        "2026-12-01T13:42:00-06:00",
+        "2026-12-01T14:46:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-01T14:35:00-06:00",
+      "nextRunAt": "2026-12-01T15:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 476,
+      "runsCompleted": 477,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-16T09:37:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-01T13:42:00-06:00",
+      "updatedAt": "2026-12-01T14:46:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -983,7 +983,6 @@
       "lastRun": "Working on brand designs",
       "lastRunAt": "2026-12-01T09:25:00-06:00",
       "runTimes": [
-        "2026-11-16T09:17:07.977075-06:00",
         "2026-11-16T10:13:15.735537-06:00",
         "2026-11-17T09:18:39.452693-06:00",
         "2026-11-18T09:15:50.286809-06:00",
@@ -1020,7 +1019,7 @@
       "waitingSince": "2026-11-12T20:08:31.768959-06:00",
       "runsCompleted": 59,
       "created": "2026-10-07",
-      "firstSeenAt": "2026-11-16T09:17:07.977075-06:00",
+      "firstSeenAt": "2026-11-16T10:13:15.735537-06:00",
       "notes": "",
       "updatedAt": "2026-12-01T09:25:00-06:00",
       "avatar": {
@@ -1978,6 +1977,12 @@
   "feed": [
     {
       "bot": "portfolio-news",
+      "at": "2026-12-01T14:46:00-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2026-12-01T13:42:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
@@ -2056,21 +2061,15 @@
       "bot": "portfolio-news",
       "at": "2026-12-01T07:40:00-06:00",
       "text": "Sent 1 alert"
-    },
-    {
-      "bot": "investing-buzz",
-      "at": "2026-12-01T07:30:00-06:00",
-      "text": "Tuesday brief Dec 1. Futures higher (S&P ~+0.3-0.7%, Nasdaq-100 ~+0.2-0.9%) after a third straight losing month; tech (XLK) fell ~10% in Nov. Huang closed-door House interview today, public Senate hearing Thu. Cerebras +~21% premarket on Nvidia inference deal; Rubrik -15-20% on weak guide. MRVL, OKTA, MDB report after close; ISM + JOLTS today; Nov jobs Fri.",
-      "finding": "Unusual spike: NVDA chatter 267 to 565 (2x, record for this tracker), news-driven (Huang hearings, +~4% premarket). Also BE 1 to 86 (SpaceX 4.3 GW fuel-cell permit), GOOG/GOOGL 19 to 177 combined (+7% Mon on Musk compute post), AAPL 13 to 67, HOOD 1 to 21 (weekend trading). Mostly news-driven."
     }
   ],
   "briefing": {
     "lines": [
       "8 of 8 scheduled bots healthy · 15 items need you · 12 setting up",
-      "Next run: Phil · Portfolio News · News check, today 2:35 PM CT",
+      "Next run: Phil · Portfolio News · News check, today 3:35 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-01T13:39:04-06:00"
+    "at": "2026-12-01T14:42:49-06:00"
   },
-  "generatedAt": "2026-12-01T13:39:04-06:00"
+  "generatedAt": "2026-12-01T14:42:49-06:00"
 }
