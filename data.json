@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:23:54-06:00",
+  "updatedAt": "2026-11-30T19:42:28-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -604,7 +604,7 @@
       "waitingOnYou": [],
       "runsCompleted": 469,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-13T14:40:00-06:00",
+      "firstSeenAt": "2026-11-13T15:45:00-06:00",
       "notes": "",
       "updatedAt": "2026-11-30T18:37:00-06:00",
       "avatar": {
@@ -666,14 +666,15 @@
       "routines": "Not confirmed yet",
       "slots": [],
       "lastRun": "Completed a deal search",
-      "lastRunAt": "2026-11-30T17:53:15-06:00",
+      "lastRunAt": "2026-11-30T19:58:00-06:00",
       "runTimes": [
         "2026-11-29T23:14:56-06:00",
         "2026-11-29T23:44:42-06:00",
         "2026-11-29T23:50:01-06:00",
         "2026-11-30T09:18:50-06:00",
         "2026-11-30T17:47:20-06:00",
-        "2026-11-30T17:53:15-06:00"
+        "2026-11-30T17:53:15-06:00",
+        "2026-11-30T19:58:00-06:00"
       ],
       "nextRun": "Not scheduled yet",
       "latestFinding": "Deals sent privately",
@@ -681,11 +682,11 @@
         "Waiting on Dennis"
       ],
       "waitingSince": "2026-10-30T09:10:00-05:00",
-      "runsCompleted": 39,
+      "runsCompleted": 40,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-29T23:14:56-06:00",
       "notes": "",
-      "updatedAt": "2026-11-30T17:53:15-06:00",
+      "updatedAt": "2026-11-30T19:58:00-06:00",
       "avatar": {
         "hat": "pilot",
         "head": "#d6f3ff",
@@ -1977,6 +1978,12 @@
   ],
   "feed": [
     {
+      "bot": "travel-agent",
+      "at": "2026-11-30T19:58:00-06:00",
+      "text": "Completed a deal search",
+      "finding": "Deals sent privately"
+    },
+    {
       "bot": "chief-of-staff",
       "at": "2026-11-30T19:23:48-06:00",
       "text": "Evening command center refresh: synced 39 bots across 16 zones, built and published the dashboard.",
@@ -2056,21 +2063,15 @@
       "bot": "portfolio-news",
       "at": "2026-11-30T11:45:00-06:00",
       "text": "Sent 1 alert"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-11-30T10:36:00-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 8 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 12 setting up",
       "Next run: Kevin · Chief of Staff · Japan trip bots quality check, tomorrow 7:00 AM CT",
-      "Latest: Kevin · Chief of Staff: Evening command center refresh: synced 39 bots across 16 zones, built and published…"
+      "Latest: Carl · Travel Agent: Completed a deal search"
     ],
-    "at": "2026-11-30T19:23:54-06:00"
+    "at": "2026-11-30T19:42:28-06:00"
   },
-  "generatedAt": "2026-11-30T19:23:54-06:00"
+  "generatedAt": "2026-11-30T19:42:28-06:00"
 }
