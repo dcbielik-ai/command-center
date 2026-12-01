@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T20:16:22-06:00",
+  "updatedAt": "2026-11-30T21:07:49-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -603,7 +603,7 @@
       "waitingOnYou": [],
       "runsCompleted": 469,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-13T18:43:00-06:00",
+      "firstSeenAt": "2026-11-16T07:39:00-06:00",
       "notes": "",
       "updatedAt": "2026-11-30T18:37:00-06:00",
       "avatar": {
@@ -986,7 +986,7 @@
       "routines": "Not confirmed yet",
       "slots": [],
       "lastRun": "Working on brand designs",
-      "lastRunAt": "2026-11-30T10:22:00-06:00",
+      "lastRunAt": "2026-11-30T21:07:49-06:00",
       "runTimes": [
         "2026-11-14T09:18:16.235497-06:00",
         "2026-11-15T09:24:56.960219-06:00",
@@ -1013,7 +1013,8 @@
         "2026-11-30T09:35:00-06:00",
         "2026-11-30T09:36:00-06:00",
         "2026-11-30T10:22:00-06:00",
-        "2026-11-30T10:25:00-06:00"
+        "2026-11-30T10:25:00-06:00",
+        "2026-11-30T21:07:49-06:00"
       ],
       "nextRun": "Not scheduled yet",
       "latestFinding": "Details stay private until launch",
@@ -1021,11 +1022,11 @@
         "Needs info from you"
       ],
       "waitingSince": "2026-11-12T20:08:31.768959-06:00",
-      "runsCompleted": 58,
+      "runsCompleted": 59,
       "created": "2026-10-07",
       "firstSeenAt": "2026-11-14T09:18:16.235497-06:00",
       "notes": "",
-      "updatedAt": "2026-11-30T10:22:00-06:00",
+      "updatedAt": "2026-11-30T21:07:49-06:00",
       "avatar": {
         "hat": "visor",
         "head": "#ffe6ee",
@@ -1981,6 +1982,12 @@
   ],
   "feed": [
     {
+      "bot": "fairway-daughters",
+      "at": "2026-11-30T21:07:49-06:00",
+      "text": "Working on brand designs",
+      "finding": "Details stay private until launch"
+    },
+    {
       "bot": "travel-agent",
       "at": "2026-11-30T20:16:22-06:00",
       "text": "Completed a deal search",
@@ -2063,20 +2070,15 @@
       "at": "2026-11-30T15:43:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-11-30T14:38:00-06:00",
-      "text": "Sent 1 alert"
     }
   ],
   "briefing": {
     "lines": [
       "8 of 8 scheduled bots healthy · 15 items need you · 12 setting up",
       "Next run: Kevin · Chief of Staff · Japan trip bots quality check, tomorrow 7:00 AM CT",
-      "Latest: Carl · Travel Agent: Completed a deal search"
+      "Latest: Margo · Fairway Daughters: Working on brand designs"
     ],
-    "at": "2026-11-30T20:16:22-06:00"
+    "at": "2026-11-30T21:07:49-06:00"
   },
-  "generatedAt": "2026-11-30T20:16:22-06:00"
+  "generatedAt": "2026-11-30T21:07:49-06:00"
 }
