@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T18:47:50-06:00",
+  "updatedAt": "2026-11-30T19:23:54-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -303,8 +303,8 @@
           ]
         }
       ],
-      "lastRun": "Morning command center refresh: synced 39 bots across 16 zones, built and published the dashboard.",
-      "lastRunAt": "2026-11-30T08:25:51-06:00",
+      "lastRun": "Evening command center refresh: synced 39 bots across 16 zones, built and published the dashboard.",
+      "lastRunAt": "2026-11-30T19:23:48-06:00",
       "runTimes": [
         "2026-11-13T19:14:27-06:00",
         "2026-11-16T08:15:49-06:00",
@@ -327,17 +327,18 @@
         "2026-11-26T19:17:47-06:00",
         "2026-11-27T08:22:45-06:00",
         "2026-11-27T19:20:02-06:00",
-        "2026-11-30T08:25:51-06:00"
+        "2026-11-30T08:25:51-06:00",
+        "2026-11-30T19:23:48-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-11-30T09:00:00-06:00",
-      "latestFinding": "Morning refresh Nov 30: Since Friday evening, Stock Investing covered Monday's open. Investing Buzz: No unusual spikes. NVDA back to #1 (298 mentions, near Friday's 277). TSLA 2 to 75 (news-driven: SpaceX merger talk). MU 15 to 55 (+~5% premarket), SPCX 11 to 41 ahead of Dec 8 lockup expiry. Mostly news-driven. Fundamentals heads-up: Memory rebound trending after Kioxia/Nvidia SSD demo: SNDK +16% Fri (fwd P/E 2.8, pre-market), MU +7.6% (fwd P/E 3.7, PEG 0.06); TSLA hype on SpaceX merger talks fails growth bar (PEG 5.45). Technical pre-market: SPY 728.32 (+1.62%) -3.8% vs SMA50; QQQ 650.99 -4.7% vs SMA200; top setups VTV 223.80 held SMA50, WTW 359.85 on 2.2x volume. Portfolio News: Nov 30: WSJ reports Tesla and SpaceX near an all-stock merger deal. VA Deal Scout (Sat Nov 28): New VA assumables at 2.37% (Flower Mound TX), 3.5% (OKC), 3.8% (Pilot Point TX), 3.99% (San Antonio, rough gap) and 4% (San Antonio). Travel Agent: Two-option plan page delivered with a recommendation; awaiting the user's choice. AI Guide Monday briefing: UK AI Security Institute study: optimized attacks raised a GPT-5.4 safety monitor's miss rate from 0.2–0.5% to nearly 23% (Nov 28) Fairway Daughters daily drafts Nov 28–29 made no new draft; nothing posted or spent; still waiting on the Nov 30–Dec 6 calendar, Post M v3, wordmark font, and bag and factory picks. Fairway Daughters daily check routine succeeded Saturday and Sunday evenings; the Japan trip quality check is paused. Trend Scout's weekly report is due this morning at 8:31 AM CT (not in yet).",
+      "nextRunAt": "2026-12-01T08:10:00-06:00",
+      "latestFinding": "Evening refresh Nov 30: Since this morning, Stock Investing covered the close. Fundamentals after-close brief: 8 names reviewed; Buy HPE, SMTC, DELL; Hold ADI, RBRK, HOOD; red flags SMCI, WDAY (Hold). Technical after-close scan: 683 scanned, 221 buy hits, 1 sell warning (XRP, repeat); nothing alert-worthy. SPY 732.92 (+0.63%), QQQ 658.15 (+1.10%), IWM 273.60 (-0.07%); top setups IEX 231.66 (2.2x vol), EOG 151.52 (2.0x vol), MRK 142.16 (2.8x vol). Nov 30: Bitcoin miners RIOT/IREN/CIFR up roughly 8-9% on AI/HPC demand rally while BTC stays under (The Block). Trend Scout Cyber Monday weekly report saved (no new batch). Biggest new mover: custom photo / pet-photo tees. Three Kings test lapsed. Next report Mon Dec 7, 8:31 AM CT. Fairway Daughters: Post M v3 is live (Nov 30); Post N on hold for crest placement; Monday shop and Pinterest check: neither started, no spend. Travel Agent: verified venue seating layouts and updated the comparison page; still awaiting a trip-plan choice. Quality Desk: re-reviewed a revised social post preview and passed it for private preview. AI Guide midday check: nothing new met the alert bar. Fairway Pinterest readiness check-in succeeded this morning; Fairway Daughters daily check succeeded this evening; the Japan trip quality check is paused. VA Deal Scout is next due Tue Dec 1, 7:42 AM CT. Sports Picks is next due Thursday 10:00 AM CT. Still waiting on Dennis: Fairway (Post N crest; shop and Pinterest not started), Trend Scout (ornaments/Etsy, stockings, batch approvals, photo tees",
       "waitingOnYou": [],
-      "runsCompleted": 80,
+      "runsCompleted": 81,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-13T19:14:27-06:00",
       "notes": "",
-      "updatedAt": "2026-11-30T08:25:51-06:00",
+      "updatedAt": "2026-11-30T19:23:48-06:00",
       "avatar": {
         "hat": "crown",
         "head": "#c8d3f5",
@@ -603,7 +604,7 @@
       "waitingOnYou": [],
       "runsCompleted": 469,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-13T13:45:00-06:00",
+      "firstSeenAt": "2026-11-13T14:40:00-06:00",
       "notes": "",
       "updatedAt": "2026-11-30T18:37:00-06:00",
       "avatar": {
@@ -1976,6 +1977,12 @@
   ],
   "feed": [
     {
+      "bot": "chief-of-staff",
+      "at": "2026-11-30T19:23:48-06:00",
+      "text": "Evening command center refresh: synced 39 bots across 16 zones, built and published the dashboard.",
+      "finding": "Evening refresh Nov 30: Since this morning, Stock Investing covered the close. Fundamentals after-close brief: 8 names reviewed; Buy HPE, SMTC, DELL; Hold ADI, RBRK, HOOD; red flags SMCI, WDAY (Hold). Technical after-close scan: 683 scanned, 221 buy hits, 1 sell warning (XRP, repeat); nothing alert-worthy. SPY 732.92 (+0.63%), QQQ 658.15 (+1.10%), IWM 273.60 (-0.07%); top setups IEX 231.66 (2.2x vol), EOG 151.52 (2.0x vol), MRK 142.16 (2.8x vol). Nov 30: Bitcoin miners RIOT/IREN/CIFR up roughly 8-9% on AI/HPC demand rally while BTC stays under (The Block). Trend Scout Cyber Monday weekly report saved (no new batch). Biggest new mover: custom photo / pet-photo tees. Three Kings test lapsed. Next report Mon Dec 7, 8:31 AM CT. Fairway Daughters: Post M v3 is live (Nov 30); Post N on hold for crest placement; Monday shop and Pinterest check: neither started, no spend. Travel Agent: verified venue seating layouts and updated the comparison page; still awaiting a trip-plan choice. Quality Desk: re-reviewed a revised social post preview and passed it for private preview. AI Guide midday check: nothing new met the alert bar. Fairway Pinterest readiness check-in succeeded this morning; Fairway Daughters daily check succeeded this evening; the Japan trip quality check is paused. VA Deal Scout is next due Tue Dec 1, 7:42 AM CT. Sports Picks is next due Thursday 10:00 AM CT. Still waiting on Dennis: Fairway (Post N crest; shop and Pinterest not started), Trend Scout (ornaments/Etsy, stockings, batch approvals, photo tees"
+    },
+    {
       "bot": "fundamentals-analyst",
       "at": "2026-11-30T18:47:50-06:00",
       "text": "Nov 30 after-close brief: 8 names reviewed; Buy HPE, SMTC, DELL; Hold ADI, RBRK, HOOD; red flags SMCI, WDAY (Hold).",
@@ -2055,21 +2062,15 @@
       "at": "2026-11-30T10:36:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "fairway-daughters",
-      "at": "2026-11-30T10:25:00-06:00",
-      "text": "Working on brand designs",
-      "finding": "Details stay private until launch"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 8 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 12 setting up",
-      "Next run: Kevin · Chief of Staff · Command center refresh, today 7:10 PM CT",
-      "Latest: Tim · Fundamentals Analyst: Nov 30 after-close brief: 8 names reviewed; Buy HPE, SMTC, DELL; Hold ADI, RBRK, HOOD;…"
+      "Next run: Kevin · Chief of Staff · Japan trip bots quality check, tomorrow 7:00 AM CT",
+      "Latest: Kevin · Chief of Staff: Evening command center refresh: synced 39 bots across 16 zones, built and published…"
     ],
-    "at": "2026-11-30T18:47:50-06:00"
+    "at": "2026-11-30T19:23:54-06:00"
   },
-  "generatedAt": "2026-11-30T18:47:50-06:00"
+  "generatedAt": "2026-11-30T19:23:54-06:00"
 }
