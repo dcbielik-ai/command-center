@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T20:12:50-06:00",
+  "updatedAt": "2026-11-30T20:16:22-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -603,7 +603,7 @@
       "waitingOnYou": [],
       "runsCompleted": 469,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-13T17:45:00-06:00",
+      "firstSeenAt": "2026-11-13T18:43:00-06:00",
       "notes": "",
       "updatedAt": "2026-11-30T18:37:00-06:00",
       "avatar": {
@@ -665,7 +665,7 @@
       "routines": "Not confirmed yet",
       "slots": [],
       "lastRun": "Completed a deal search",
-      "lastRunAt": "2026-11-30T20:12:00-06:00",
+      "lastRunAt": "2026-11-30T20:16:22-06:00",
       "runTimes": [
         "2026-11-29T23:14:56-06:00",
         "2026-11-29T23:44:42-06:00",
@@ -676,7 +676,8 @@
         "2026-11-30T19:42:00-06:00",
         "2026-11-30T19:58:00-06:00",
         "2026-11-30T20:12:00-06:00",
-        "2026-11-30T20:16:00-06:00"
+        "2026-11-30T20:16:00-06:00",
+        "2026-11-30T20:16:22-06:00"
       ],
       "nextRun": "Not scheduled yet",
       "latestFinding": "Deals sent privately",
@@ -684,11 +685,11 @@
         "Waiting on Dennis"
       ],
       "waitingSince": "2026-10-30T09:10:00-05:00",
-      "runsCompleted": 41,
+      "runsCompleted": 42,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-29T23:14:56-06:00",
       "notes": "",
-      "updatedAt": "2026-11-30T20:12:00-06:00",
+      "updatedAt": "2026-11-30T20:16:22-06:00",
       "avatar": {
         "hat": "pilot",
         "head": "#d6f3ff",
@@ -1981,6 +1982,12 @@
   "feed": [
     {
       "bot": "travel-agent",
+      "at": "2026-11-30T20:16:22-06:00",
+      "text": "Completed a deal search",
+      "finding": "Deals sent privately"
+    },
+    {
+      "bot": "travel-agent",
       "at": "2026-11-30T20:16:00-06:00",
       "text": "Completed a deal search",
       "finding": "Deals sent privately"
@@ -2061,12 +2068,6 @@
       "bot": "portfolio-news",
       "at": "2026-11-30T14:38:00-06:00",
       "text": "Sent 1 alert"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-11-30T13:38:00-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
@@ -2075,7 +2076,7 @@
       "Next run: Kevin · Chief of Staff · Japan trip bots quality check, tomorrow 7:00 AM CT",
       "Latest: Carl · Travel Agent: Completed a deal search"
     ],
-    "at": "2026-11-30T20:12:50-06:00"
+    "at": "2026-11-30T20:16:22-06:00"
   },
-  "generatedAt": "2026-11-30T20:12:50-06:00"
+  "generatedAt": "2026-11-30T20:16:22-06:00"
 }
