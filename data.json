@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:53:15-06:00",
+  "updatedAt": "2026-11-30T18:35:34-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -563,9 +563,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-11-30T17:40:00-06:00",
+      "lastRunAt": "2026-11-30T18:37:00-06:00",
       "runTimes": [
-        "2026-11-26T12:36:00-06:00",
         "2026-11-26T13:41:00-06:00",
         "2026-11-26T14:38:00-06:00",
         "2026-11-26T15:42:00-06:00",
@@ -594,17 +593,18 @@
         "2026-11-30T14:38:00-06:00",
         "2026-11-30T15:43:00-06:00",
         "2026-11-30T16:46:00-06:00",
-        "2026-11-30T17:40:00-06:00"
+        "2026-11-30T17:40:00-06:00",
+        "2026-11-30T18:37:00-06:00"
       ],
       "nextRun": "Scheduled",
       "nextRunAt": "2026-12-01T07:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 468,
+      "runsCompleted": 469,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-13T12:50:00-06:00",
+      "firstSeenAt": "2026-11-13T13:45:00-06:00",
       "notes": "",
-      "updatedAt": "2026-11-30T17:40:00-06:00",
+      "updatedAt": "2026-11-30T18:37:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -1976,6 +1976,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-11-30T18:37:00-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "travel-agent",
       "at": "2026-11-30T17:53:15-06:00",
       "text": "Completed a deal search",
@@ -2055,21 +2061,15 @@
       "at": "2026-11-30T10:22:00-06:00",
       "text": "Working on brand designs",
       "finding": "Details stay private until launch"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-11-30T09:42:00-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 8 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 12 setting up",
-      "Next run: Kevin · Chief of Staff · Fairway Daughters daily check, today 6:00 PM CT",
-      "Latest: Carl · Travel Agent: Completed a deal search"
+      "Next run: Tim · Fundamentals Analyst · After-close fundamentals brief, today 6:40 PM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-11-30T17:53:15-06:00"
+    "at": "2026-11-30T18:35:34-06:00"
   },
-  "generatedAt": "2026-11-30T17:53:15-06:00"
+  "generatedAt": "2026-11-30T18:35:34-06:00"
 }
