@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T15:39:32-06:00",
+  "updatedAt": "2026-12-02T15:44:50-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -562,9 +562,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-02T14:46:00-06:00",
+      "lastRunAt": "2026-12-02T15:46:00-06:00",
       "runTimes": [
-        "2026-11-30T09:42:00-06:00",
         "2026-11-30T10:36:00-06:00",
         "2026-11-30T11:45:00-06:00",
         "2026-11-30T12:46:00-06:00",
@@ -593,17 +592,18 @@
         "2026-12-02T11:40:00-06:00",
         "2026-12-02T12:40:00-06:00",
         "2026-12-02T13:41:00-06:00",
-        "2026-12-02T14:46:00-06:00"
+        "2026-12-02T14:46:00-06:00",
+        "2026-12-02T15:46:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-02T15:35:00-06:00",
+      "nextRunAt": "2026-12-02T16:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 489,
+      "runsCompleted": 490,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-17T16:44:00-06:00",
+      "firstSeenAt": "2026-11-17T17:38:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-02T14:46:00-06:00",
+      "updatedAt": "2026-12-02T15:46:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -1980,6 +1980,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-02T15:46:00-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "technical-analyst",
       "at": "2026-12-02T15:45:00-06:00",
       "text": "After-close check (Dec 2): 683 scanned, 191 buy hits, 8 sell warnings (BAC, XLM-USD new); no big moves, nothing sent.",
@@ -2060,21 +2066,15 @@
       "at": "2026-12-02T07:45:00-06:00",
       "text": "Pre-market scan (Dec 1 close): 682 scanned, 263 buy hits, 6 sell warnings (none new); brief sent.",
       "finding": "SPY 739.05, QQQ 670.01, IWM 275.52, VIX 19.16; top buys VTV, VLO, HPE, SHOP; sell warnings unchanged: NVDA, LRCX, ADBE, SYF, LYG, ETH."
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-02T07:40:00-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "8 of 8 scheduled bots healthy · 15 items need you · 12 setting up",
       "Next run: Phil · Portfolio News · News check, today 4:35 PM CT",
-      "Latest: Mark · Technical Analyst: After-close check (Dec 2): 683 scanned, 191 buy hits, 8 sell warnings (BAC, XLM-USD…"
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-02T15:39:32-06:00"
+    "at": "2026-12-02T15:44:50-06:00"
   },
-  "generatedAt": "2026-12-02T15:39:32-06:00"
+  "generatedAt": "2026-12-02T15:44:50-06:00"
 }
