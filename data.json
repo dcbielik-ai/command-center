@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:36:59-06:00",
+  "updatedAt": "2026-12-02T09:25:24-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -601,7 +601,7 @@
       "waitingOnYou": [],
       "runsCompleted": 483,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-17T08:41:00-06:00",
+      "firstSeenAt": "2026-11-17T09:40:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-02T08:40:00-06:00",
       "avatar": {
@@ -975,14 +975,13 @@
       "zone": "fairway",
       "className": "Brand Lead",
       "role": "Brand lead for a side venture: runs design direction, the product line, social, and launch planning. Details stay private until launch.",
-      "status": "scheduled",
+      "status": "waiting",
       "schedule": "Not scheduled yet",
       "routines": "Not confirmed yet",
       "slots": [],
       "lastRun": "Working on brand designs",
-      "lastRunAt": "2026-12-01T19:55:00-06:00",
+      "lastRunAt": "2026-12-02T09:26:00-06:00",
       "runTimes": [
-        "2026-11-17T09:18:39.452693-06:00",
         "2026-11-18T09:15:50.286809-06:00",
         "2026-11-18T09:57:11.523066-06:00",
         "2026-11-19T09:18:01.954153-06:00",
@@ -1011,7 +1010,8 @@
         "2026-12-01T18:41:00-06:00",
         "2026-12-01T19:24:00-06:00",
         "2026-12-01T19:26:00-06:00",
-        "2026-12-01T19:55:00-06:00"
+        "2026-12-01T19:55:00-06:00",
+        "2026-12-02T09:26:00-06:00"
       ],
       "nextRun": "Not scheduled yet",
       "latestFinding": "Details stay private until launch",
@@ -1019,11 +1019,11 @@
         "Needs a decision from you"
       ],
       "waitingSince": "2026-11-12T20:08:31.768959-06:00",
-      "runsCompleted": 59,
+      "runsCompleted": 60,
       "created": "2026-10-07",
       "firstSeenAt": "2026-11-17T09:18:39.452693-06:00",
       "notes": "",
-      "updatedAt": "2026-12-01T19:55:00-06:00",
+      "updatedAt": "2026-12-02T09:26:00-06:00",
       "avatar": {
         "hat": "visor",
         "head": "#ffe6ee",
@@ -1980,6 +1980,12 @@
   ],
   "feed": [
     {
+      "bot": "fairway-daughters",
+      "at": "2026-12-02T09:26:00-06:00",
+      "text": "Working on brand designs",
+      "finding": "Details stay private until launch"
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-02T08:40:00-06:00",
       "text": "Completed a news check",
@@ -2062,21 +2068,15 @@
       "at": "2026-12-01T18:41:00-06:00",
       "text": "Working on brand designs",
       "finding": "Details stay private until launch"
-    },
-    {
-      "bot": "quality-desk",
-      "at": "2026-12-01T18:39:47-06:00",
-      "text": "Re-reviewed a revised social post preview; fixes requested.",
-      "finding": "Revised social post preview needs a fix before private review."
     }
   ],
   "briefing": {
     "lines": [
-      "7 of 8 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 12 setting up",
+      "8 of 8 scheduled bots healthy · 15 items need you · 12 setting up",
       "Next run: Phil · Portfolio News · News check, today 9:35 AM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Latest: Margo · Fairway Daughters: Working on brand designs"
     ],
-    "at": "2026-12-02T08:36:59-06:00"
+    "at": "2026-12-02T09:25:24-06:00"
   },
-  "generatedAt": "2026-12-02T08:36:59-06:00"
+  "generatedAt": "2026-12-02T09:25:24-06:00"
 }
