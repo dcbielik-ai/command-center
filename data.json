@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T09:54:29-06:00",
+  "updatedAt": "2026-12-02T10:38:58-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -561,10 +561,9 @@
           ]
         }
       ],
-      "lastRun": "Sent 1 alert",
-      "lastRunAt": "2026-12-02T09:45:00-06:00",
+      "lastRun": "Sent 2 alerts",
+      "lastRunAt": "2026-12-02T10:45:00-06:00",
       "runTimes": [
-        "2026-11-27T16:43:00-06:00",
         "2026-11-27T17:40:00-06:00",
         "2026-11-27T18:42:00-06:00",
         "2026-11-30T07:35:00-06:00",
@@ -593,17 +592,18 @@
         "2026-12-01T18:37:00-06:00",
         "2026-12-02T07:40:00-06:00",
         "2026-12-02T08:40:00-06:00",
-        "2026-12-02T09:45:00-06:00"
+        "2026-12-02T09:45:00-06:00",
+        "2026-12-02T10:45:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-02T10:35:00-06:00",
-      "latestFinding": "Sent 1 alert",
+      "nextRunAt": "2026-12-02T11:35:00-06:00",
+      "latestFinding": "Sent 2 alerts",
       "waitingOnYou": [],
-      "runsCompleted": 484,
+      "runsCompleted": 485,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-17T10:35:00-06:00",
+      "firstSeenAt": "2026-11-17T11:35:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-02T09:45:00-06:00",
+      "updatedAt": "2026-12-02T10:45:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -1980,6 +1980,11 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-02T10:45:00-06:00",
+      "text": "Sent 2 alerts"
+    },
+    {
       "bot": "fairway-daughters",
       "at": "2026-12-02T09:58:00-06:00",
       "text": "Working on brand designs",
@@ -2061,21 +2066,15 @@
       "at": "2026-12-01T19:23:06-06:00",
       "text": "Re-reviewed a revised social post preview; passed for private preview.",
       "finding": "Revised social post preview cleared for private review; owner approval still required."
-    },
-    {
-      "bot": "chief-of-staff",
-      "at": "2026-12-01T19:20:04-06:00",
-      "text": "Evening command center refresh: synced 39 bots across 16 zones, built and published the dashboard.",
-      "finding": "Evening refresh Dec 1: Since this morning, Stock Investing wrapped the regular session. Fundamentals after-close brief: 7 names reviewed post-earnings (MRVL, CRDO, NTAP, MDB, OKTA, GTLB) plus COHR insider buying; Buy MRVL, CRDO (small); Hold COHR, NTAP, MDB, NVDA; Sell OKTA. Top pick MRVL: data center rev +75% YoY, FY28 rev guide raised to (+80%), target (+20%). Technical after-close scan (Dec 1 close): 683 scanned, 271 buy hits, 6 sell warnings; nothing big enough to alert. SPY 739.05 (+0.84%), above 20d 736.48; EOG held 20d at 152.65; 6 death-cross warnings (NVDA, LRCX, ADBE, SYF, LYG, ETH) not decisive. Latest: Marvell Q3 revenue (+52%), Q4 guide ; stock down ~2-4% after hours. Next Portfolio News check Wed Dec 2, 7:35 AM CT. AI Guide midday check: nothing new met the alert bar (CISA Nov 30 alert on AI attack frameworks, Visa fall threats report, Artificial Analysis Safety Index, and Amodei's AI legislation principles noted for Thursday). Fairway Daughters: no new draft (Post N on hold); Post M v3 is live; Post N v3 (crest moved down and toward the armpit per Dennis) is built at ; Quality Desk re-reviewed the revised preview and requested a fix before private review. Pinterest plan still awaits Dennis's OK. Shop not started. Sports Picks is next due Thursday 10:00 AM CT. Trend Scout next report Mon Dec 7, 8:31 AM CT. VA Deal Scout next check Fri Dec 4, 7:42 AM CT. Investing Buzz next brief Wed Dec 2, 7:30 AM CT. Still waiting on Dennis: Fairway (OK or changes on Post N v3; OK on the Pinterest plan), Trend Scout (ornaments/Etsy, stockings, batch approvals, photo tees"
     }
   ],
   "briefing": {
     "lines": [
       "8 of 8 scheduled bots healthy · 15 items need you · 12 setting up",
-      "Next run: Phil · Portfolio News · News check, today 10:35 AM CT",
-      "Latest: Margo · Fairway Daughters: Working on brand designs"
+      "Next run: Phil · Portfolio News · News check, today 11:35 AM CT",
+      "Latest: Phil · Portfolio News: Sent 2 alerts"
     ],
-    "at": "2026-12-02T09:54:29-06:00"
+    "at": "2026-12-02T10:38:58-06:00"
   },
-  "generatedAt": "2026-12-02T09:54:29-06:00"
+  "generatedAt": "2026-12-02T10:38:58-06:00"
 }
