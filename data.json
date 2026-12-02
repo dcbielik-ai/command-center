@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T18:43:54-06:00",
+  "updatedAt": "2026-12-01T19:20:16-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -246,8 +246,8 @@
       "className": "Chief of Staff",
       "role": "Dennis's chief of staff: builds and coordinates the bot team, recruits new bots as the team grows, and runs this Command Center.",
       "status": "Active",
-      "schedule": "Weekdays at 8:10 AM and 7:10 PM CT; Every day around 6:00 PM CT; Every day around 7:00 AM CT (paused); Every Monday around 9:00 AM CT",
-      "routines": "Command center refresh (Weekdays at 8:10 AM and 7:10 PM CT); Fairway Daughters daily check (Every day around 6:00 PM CT); Japan trip bots quality check (Every day around 7:00 AM CT (paused)); Fairway Pinterest readiness check-in (Every Monday around 9:00 AM CT)",
+      "schedule": "Weekdays at 8:10 AM and 7:10 PM CT; Every day around 6:00 PM CT; Every day around 7:00 AM CT, paused; Every Monday around 9:00 AM CT",
+      "routines": "Command center refresh (Weekdays at 8:10 AM and 7:10 PM CT); Fairway Daughters daily check (Every day around 6:00 PM CT); Japan trip bots quality check (Every day around 7:00 AM CT, paused); Fairway Pinterest readiness check-in (Every Monday around 9:00 AM CT)",
       "slots": [
         {
           "label": "Command center refresh",
@@ -303,8 +303,8 @@
           ]
         }
       ],
-      "lastRun": "Morning command center refresh: synced 39 bots across 16 zones, built and published the dashboard.",
-      "lastRunAt": "2026-12-01T08:15:07-06:00",
+      "lastRun": "Evening command center refresh: synced 39 bots across 16 zones, built and published the dashboard.",
+      "lastRunAt": "2026-12-01T19:20:04-06:00",
       "runTimes": [
         "2026-11-16T19:22:42-06:00",
         "2026-11-17T08:20:06-06:00",
@@ -327,17 +327,18 @@
         "2026-11-27T19:20:02-06:00",
         "2026-11-30T08:25:51-06:00",
         "2026-11-30T19:23:48-06:00",
-        "2026-12-01T08:15:07-06:00"
+        "2026-12-01T08:15:07-06:00",
+        "2026-12-01T19:20:04-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-01T19:10:00-06:00",
-      "latestFinding": "Morning refresh Dec 1: Since last evening, Stock Investing ran its pre-market work. Fundamentals heads-up: 10 trending names screened; Buy NVDA, MU, MRVL, VICR; Hold BE; 5 hype-only (CBRS, HUT, INFQ, RBRK, HOOD). Vicor (rev +78.5% Q3, PEG ~0.5-0.8) jumps ~18% on a new hyperscaler VPD patent license; Cerebras +21% pre-market lacks earnings. Technical pre-market scan (as-of Nov 30 close): 682 scanned, 235 buy hits, 0 sell warnings; top setups IEX 231.66 (A+D, 2.2x vol), EOG 151.52 (2.0x vol), MRK 142.16 (2.8x vol); SPY 732.92 RSI 47. Portfolio News sent 1 alert (NVDA gov stake report; MRVL earnings today). Dec 1: NVDA up ~4-5% premarket on a report Trump is considering a US government stake; Marvell reports after the close (Benzinga). Investing Buzz Tuesday brief: futures higher (S&P ~+0.3-0.7%, Nasdaq-100 ~+0.2-0.9%) after a third straight losing month; tech (XLK) fell ~10% in Nov. Huang closed-door House interview today, public Senate hearing Thu. Unusual spike: NVDA chatter 267 to 565 (2x, record for this tracker), news-driven (Huang hearings, +~4% premarket). Also BE 1 to 86, GOOG/GOOGL 19 to 177 combined, AAPL 13 to 67, HOOD 1 to 21. MRVL, OKTA, MDB report after close; ISM + JOLTS today; Nov jobs Fri. VA Deal Scout 3-day check: all 8 Zillow keyword searches loaded with no bot check (304 cards, 39 new); added 11 VA assumable rows and logged 1 price cut (877 rows tracked). New VA assumables at 2.85% (San Antonio, seller-stated gap), 3.99% (Castroville TX) and 2.75% (Waxahachie TX), plus two 5.5% San Antonio-area homes with rough gaps under . Next check Fri Dec 4, 7:42 AM CT. Travel Agent (Mon evening): added a departure-port and one-way comparison with transfers and full trip estimates to the comparison page; awaiting a trip-plan choice. Fairway Daughters (Mon evening): built a drafts-only Pinterest plan (profile bio, 9 boards, cadence, SEO notes, and 15 pin concepts with a contact sheet). No account, pin, follow, or spend. Post M v3 is live; Post N is on hold for crest placement. Shop not started. Sports Picks is next due Thursday 10:00 AM CT. Trend Scout next report Mon Dec 7, 8:31 AM CT. AI Guide midday check is due today at 12:50 PM CT. Fairway Daughters daily check is this evening; the Japan trip quality check is paused. Still waiting on Dennis: Fairway (Post N crest; OK on the Pinterest plan), Trend Scout (ornaments/Etsy, stockings, batch approvals, photo tees",
+      "nextRunAt": "2026-12-02T08:10:00-06:00",
+      "latestFinding": "Evening refresh Dec 1: Since this morning, Stock Investing wrapped the regular session. Fundamentals after-close brief: 7 names reviewed post-earnings (MRVL, CRDO, NTAP, MDB, OKTA, GTLB) plus COHR insider buying; Buy MRVL, CRDO (small); Hold COHR, NTAP, MDB, NVDA; Sell OKTA. Top pick MRVL: data center rev +75% YoY, FY28 rev guide raised to (+80%), target (+20%). Technical after-close scan (Dec 1 close): 683 scanned, 271 buy hits, 6 sell warnings; nothing big enough to alert. SPY 739.05 (+0.84%), above 20d 736.48; EOG held 20d at 152.65; 6 death-cross warnings (NVDA, LRCX, ADBE, SYF, LYG, ETH) not decisive. Latest: Marvell Q3 revenue (+52%), Q4 guide ; stock down ~2-4% after hours. Next Portfolio News check Wed Dec 2, 7:35 AM CT. AI Guide midday check: nothing new met the alert bar (CISA Nov 30 alert on AI attack frameworks, Visa fall threats report, Artificial Analysis Safety Index, and Amodei's AI legislation principles noted for Thursday). Fairway Daughters: no new draft (Post N on hold); Post M v3 is live; Post N v3 (crest moved down and toward the armpit per Dennis) is built at ; Quality Desk re-reviewed the revised preview and requested a fix before private review. Pinterest plan still awaits Dennis's OK. Shop not started. Sports Picks is next due Thursday 10:00 AM CT. Trend Scout next report Mon Dec 7, 8:31 AM CT. VA Deal Scout next check Fri Dec 4, 7:42 AM CT. Investing Buzz next brief Wed Dec 2, 7:30 AM CT. Still waiting on Dennis: Fairway (OK or changes on Post N v3; OK on the Pinterest plan), Trend Scout (ornaments/Etsy, stockings, batch approvals, photo tees",
       "waitingOnYou": [],
-      "runsCompleted": 82,
+      "runsCompleted": 83,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-16T19:22:42-06:00",
       "notes": "",
-      "updatedAt": "2026-12-01T08:15:07-06:00",
+      "updatedAt": "2026-12-01T19:20:04-06:00",
       "avatar": {
         "hat": "crown",
         "head": "#c8d3f5",
@@ -603,7 +604,7 @@
       "waitingOnYou": [],
       "runsCompleted": 481,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-16T15:38:00-06:00",
+      "firstSeenAt": "2026-11-16T16:42:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-01T18:37:00-06:00",
       "avatar": {
@@ -1978,6 +1979,12 @@
   ],
   "feed": [
     {
+      "bot": "chief-of-staff",
+      "at": "2026-12-01T19:20:04-06:00",
+      "text": "Evening command center refresh: synced 39 bots across 16 zones, built and published the dashboard.",
+      "finding": "Evening refresh Dec 1: Since this morning, Stock Investing wrapped the regular session. Fundamentals after-close brief: 7 names reviewed post-earnings (MRVL, CRDO, NTAP, MDB, OKTA, GTLB) plus COHR insider buying; Buy MRVL, CRDO (small); Hold COHR, NTAP, MDB, NVDA; Sell OKTA. Top pick MRVL: data center rev +75% YoY, FY28 rev guide raised to (+80%), target (+20%). Technical after-close scan (Dec 1 close): 683 scanned, 271 buy hits, 6 sell warnings; nothing big enough to alert. SPY 739.05 (+0.84%), above 20d 736.48; EOG held 20d at 152.65; 6 death-cross warnings (NVDA, LRCX, ADBE, SYF, LYG, ETH) not decisive. Latest: Marvell Q3 revenue (+52%), Q4 guide ; stock down ~2-4% after hours. Next Portfolio News check Wed Dec 2, 7:35 AM CT. AI Guide midday check: nothing new met the alert bar (CISA Nov 30 alert on AI attack frameworks, Visa fall threats report, Artificial Analysis Safety Index, and Amodei's AI legislation principles noted for Thursday). Fairway Daughters: no new draft (Post N on hold); Post M v3 is live; Post N v3 (crest moved down and toward the armpit per Dennis) is built at ; Quality Desk re-reviewed the revised preview and requested a fix before private review. Pinterest plan still awaits Dennis's OK. Shop not started. Sports Picks is next due Thursday 10:00 AM CT. Trend Scout next report Mon Dec 7, 8:31 AM CT. VA Deal Scout next check Fri Dec 4, 7:42 AM CT. Investing Buzz next brief Wed Dec 2, 7:30 AM CT. Still waiting on Dennis: Fairway (OK or changes on Post N v3; OK on the Pinterest plan), Trend Scout (ornaments/Etsy, stockings, batch approvals, photo tees"
+    },
+    {
       "bot": "fundamentals-analyst",
       "at": "2026-12-01T18:43:54-06:00",
       "text": "Dec 1 after-close brief: 7 names reviewed post-earnings (MRVL, CRDO, NTAP, MDB, OKTA, GTLB) + COHR insider buying; Buy MRVL, CRDO (small); Hold COHR, NTAP, MDB, NVDA; Sell OKTA.",
@@ -2058,21 +2065,15 @@
       "at": "2026-12-01T10:48:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-01T09:40:00-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
-      "8 of 8 scheduled bots healthy · 15 items need you · 12 setting up",
-      "Next run: Kevin · Chief of Staff · Command center refresh, today 7:10 PM CT",
-      "Latest: Tim · Fundamentals Analyst: Dec 1 after-close brief: 7 names reviewed post-earnings (MRVL, CRDO, NTAP, MDB, OKTA,…"
+      "7 of 8 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 12 setting up",
+      "Next run: Kevin · Chief of Staff · Japan trip bots quality check, tomorrow 7:00 AM CT",
+      "Latest: Kevin · Chief of Staff: Evening command center refresh: synced 39 bots across 16 zones, built and published…"
     ],
-    "at": "2026-12-01T18:43:54-06:00"
+    "at": "2026-12-01T19:20:16-06:00"
   },
-  "generatedAt": "2026-12-01T18:43:54-06:00"
+  "generatedAt": "2026-12-01T19:20:16-06:00"
 }
