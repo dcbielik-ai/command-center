@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:51:37-06:00",
+  "updatedAt": "2026-12-02T07:28:16-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -390,7 +390,6 @@
       "lastRun": "Dec 1 after-close brief: 7 names reviewed post-earnings (MRVL, CRDO, NTAP, MDB, OKTA, GTLB) + COHR insider buying; Buy MRVL, CRDO (small); Hold COHR, NTAP, MDB, NVDA; Sell OKTA.",
       "lastRunAt": "2026-12-01T18:43:54-06:00",
       "runTimes": [
-        "2026-11-16T18:44:00-06:00",
         "2026-11-17T08:03:57-06:00",
         "2026-11-17T18:50:00-06:00",
         "2026-11-18T08:04:56-06:00",
@@ -420,7 +419,7 @@
       "waitingOnYou": [],
       "runsCompleted": 74,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-16T18:44:00-06:00",
+      "firstSeenAt": "2026-11-17T08:03:57-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
       "updatedAt": "2026-12-01T18:43:54-06:00",
       "avatar": {
@@ -1552,8 +1551,8 @@
           ]
         }
       ],
-      "lastRun": "Tuesday brief Dec 1. Futures higher (S&P ~+0.3-0.7%, Nasdaq-100 ~+0.2-0.9%) after a third straight losing month; tech (XLK) fell ~10% in Nov. Huang closed-door House interview today, public Senate hearing Thu. Cerebras +~21% premarket on Nvidia inference deal; Rubrik -15-20% on weak guide. MRVL, OKTA, MDB report after close; ISM + JOLTS today; Nov jobs Fri.",
-      "lastRunAt": "2026-12-01T07:30:00-06:00",
+      "lastRun": "Wednesday brief Dec 2. Warren Buffett died Dec 1 at 96 (BRK ~-1% after hours; Abel stays CEO). Nasdaq-100 futures -0.7 to -1.1% after lawmakers criticized Huang following ~12-hr House interview; Dow futures +0.2-0.5%. MRVL -7-8% and CRDO -11% despite beats; MDB -11%, GTLB +28-30%. ADP 8:15 ET; Nov jobs Fri.",
+      "lastRunAt": "2026-12-02T07:30:00-06:00",
       "runTimes": [
         "2026-11-17T07:30:00-06:00",
         "2026-11-18T07:30:00-06:00",
@@ -1567,17 +1566,18 @@
         "2026-11-27T07:30:00-06:00",
         "2026-11-29T07:30:00-06:00",
         "2026-11-30T07:30:00-06:00",
-        "2026-12-01T07:30:00-06:00"
+        "2026-12-01T07:30:00-06:00",
+        "2026-12-02T07:30:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-02T07:30:00-06:00",
-      "latestFinding": "Unusual spike: NVDA chatter 267 to 565 (2x, record for this tracker), news-driven (Huang hearings, +~4% premarket). Also BE 1 to 86 (SpaceX 4.3 GW fuel-cell permit), GOOG/GOOGL 19 to 177 combined (+7% Mon on Musk compute post), AAPL 13 to 67, HOOD 1 to 21 (weekend trading). Mostly news-driven.",
+      "nextRunAt": "2026-12-03T07:30:00-06:00",
+      "latestFinding": "Unusual spikes: MRVL Reddit chatter 10 to 165 (earnings, news-driven); GOAT ticker 3 to 123 is Buffett 'GOAT' slang, not the ETF (retail tribute chatter). NVDA cooled 562 to 416 but still #1. AMD 36 to 72, MSFT 16 to 55, CRDO 1 to 49 (earnings).",
       "waitingOnYou": [],
-      "runsCompleted": 29,
+      "runsCompleted": 30,
       "created": "2026-10-29",
       "firstSeenAt": "2026-11-17T07:30:00-06:00",
       "notes": "Rolling 30-day lookback. Skip Saturday.",
-      "updatedAt": "2026-12-01T07:40:00-06:00",
+      "updatedAt": "2026-12-02T07:35:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#d4f5e8",
@@ -1982,6 +1982,12 @@
   ],
   "feed": [
     {
+      "bot": "investing-buzz",
+      "at": "2026-12-02T07:30:00-06:00",
+      "text": "Wednesday brief Dec 2. Warren Buffett died Dec 1 at 96 (BRK ~-1% after hours; Abel stays CEO). Nasdaq-100 futures -0.7 to -1.1% after lawmakers criticized Huang following ~12-hr House interview; Dow futures +0.2-0.5%. MRVL -7-8% and CRDO -11% despite beats; MDB -11%, GTLB +28-30%. ADP 8:15 ET; Nov jobs Fri.",
+      "finding": "Unusual spikes: MRVL Reddit chatter 10 to 165 (earnings, news-driven); GOAT ticker 3 to 123 is Buffett 'GOAT' slang, not the ETF (retail tribute chatter). NVDA cooled 562 to 416 but still #1. AMD 36 to 72, MSFT 16 to 55, CRDO 1 to 49 (earnings)."
+    },
+    {
       "bot": "fairway-daughters",
       "at": "2026-12-01T19:55:00-06:00",
       "text": "Working on brand designs",
@@ -2063,21 +2069,15 @@
       "at": "2026-12-01T14:46:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-01T13:42:00-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
-      "7 of 8 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 12 setting up",
-      "Next run: Kevin · Chief of Staff · Japan trip bots quality check, tomorrow 7:00 AM CT",
-      "Latest: Margo · Fairway Daughters: Working on brand designs"
+      "8 of 8 scheduled bots healthy · 15 items need you · 12 setting up",
+      "Next run: Phil · Portfolio News · News check, today 7:35 AM CT",
+      "Latest: Norbert · Investing Buzz: Wednesday brief Dec 2. Warren Buffett died Dec 1 at 96 (BRK ~-1% after hours; Abel…"
     ],
-    "at": "2026-12-01T19:51:37-06:00"
+    "at": "2026-12-02T07:28:16-06:00"
   },
-  "generatedAt": "2026-12-01T19:51:37-06:00"
+  "generatedAt": "2026-12-02T07:28:16-06:00"
 }
