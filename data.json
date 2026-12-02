@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:12:00-06:00",
+  "updatedAt": "2026-12-02T08:20:14-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -303,8 +303,8 @@
           ]
         }
       ],
-      "lastRun": "Evening command center refresh: synced 39 bots across 16 zones, built and published the dashboard.",
-      "lastRunAt": "2026-12-01T19:20:04-06:00",
+      "lastRun": "Morning command center refresh: synced 39 bots across 16 zones, built and published the dashboard.",
+      "lastRunAt": "2026-12-02T08:20:07-06:00",
       "runTimes": [
         "2026-11-17T08:20:06-06:00",
         "2026-11-17T19:18:13-06:00",
@@ -327,17 +327,18 @@
         "2026-11-30T08:25:51-06:00",
         "2026-11-30T19:23:48-06:00",
         "2026-12-01T08:15:07-06:00",
-        "2026-12-01T19:20:04-06:00"
+        "2026-12-01T19:20:04-06:00",
+        "2026-12-02T08:20:07-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-02T08:10:00-06:00",
-      "latestFinding": "Evening refresh Dec 1: Since this morning, Stock Investing wrapped the regular session. Fundamentals after-close brief: 7 names reviewed post-earnings (MRVL, CRDO, NTAP, MDB, OKTA, GTLB) plus COHR insider buying; Buy MRVL, CRDO (small); Hold COHR, NTAP, MDB, NVDA; Sell OKTA. Top pick MRVL: data center rev +75% YoY, FY28 rev guide raised to (+80%), target (+20%). Technical after-close scan (Dec 1 close): 683 scanned, 271 buy hits, 6 sell warnings; nothing big enough to alert. SPY 739.05 (+0.84%), above 20d 736.48; EOG held 20d at 152.65; 6 death-cross warnings (NVDA, LRCX, ADBE, SYF, LYG, ETH) not decisive. Latest: Marvell Q3 revenue (+52%), Q4 guide ; stock down ~2-4% after hours. Next Portfolio News check Wed Dec 2, 7:35 AM CT. AI Guide midday check: nothing new met the alert bar (CISA Nov 30 alert on AI attack frameworks, Visa fall threats report, Artificial Analysis Safety Index, and Amodei's AI legislation principles noted for Thursday). Fairway Daughters: no new draft (Post N on hold); Post M v3 is live; Post N v3 (crest moved down and toward the armpit per Dennis) is built at ; Quality Desk re-reviewed the revised preview and requested a fix before private review. Pinterest plan still awaits Dennis's OK. Shop not started. Sports Picks is next due Thursday 10:00 AM CT. Trend Scout next report Mon Dec 7, 8:31 AM CT. VA Deal Scout next check Fri Dec 4, 7:42 AM CT. Investing Buzz next brief Wed Dec 2, 7:30 AM CT. Still waiting on Dennis: Fairway (OK or changes on Post N v3; OK on the Pinterest plan), Trend Scout (ornaments/Etsy, stockings, batch approvals, photo tees",
+      "nextRunAt": "2026-12-02T19:10:00-06:00",
+      "latestFinding": "Morning refresh Dec 2: Since last evening, Stock Investing ran its pre-market work. Investing Buzz Wednesday brief: Warren Buffett died Dec 1 at 96 (BRK ~-1% after hours; Abel stays CEO). Nasdaq-100 futures -0.7 to -1.1% after lawmakers criticized Huang following a ~12-hour House interview; Dow futures +0.2-0.5%. MRVL -7-8% and CRDO -11% despite beats; MDB -11%, GTLB +28-30%. ADP 8:15 ET; Nov jobs Fri. Unusual spikes: MRVL Reddit chatter 10 to 165; GOAT ticker 3 to 123 is Buffett 'GOAT' slang, not the ETF; NVDA cooled 562 to 416 but still #1. Fundamentals premarket trending heads-up: 11 hyped names screened (MRVL, CRDO, NVDA, MU, SNDK, ALAB, BE, MDB pass growth bar; GTLB, OKTA, RKT don't); Buy MRVL, CRDO (small); Hold NVDA, MU, SNDK, ALAB, BE, MDB. CRDO down ~11% premarket on margin guide despite +101% revenue; target (+42%). Technical pre-market scan (Dec 1 close): 682 scanned, 263 buy hits, 6 sell warnings (none new); brief sent. SPY 739.05, QQQ 670.01, IWM 275.52, VIX 19.16; top buys VTV, VLO, HPE, SHOP; sell warnings unchanged: NVDA, LRCX, ADBE, SYF, LYG, ETH. Latest still Dec 1: Marvell Q3 revenue (+52%), Q4 guide ; stock down ~2-4% after hours. Next Portfolio News check Wed Dec 2, 8:35 AM CT. Fairway Daughters: Post N v4 is live on Instagram ( posted Dec 2 8 AM CT with AI label. Quality Desk passed the revised preview last night for private review. Pinterest plan and shop path still await Dennis's OK. AI Guide next urgent check Wed Dec 2, 12:50 PM CT. Sports Picks next due Thursday 10:00 AM CT. Trend Scout next report Mon Dec 7, 8:31 AM CT. VA Deal Scout next check Fri Dec 4, 7:42 AM CT. Investing Buzz next brief Thu Dec 3, 7:30 AM CT. Still waiting on Dennis: Fairway (OK on the Pinterest plan; shop path decision), Trend Scout (ornaments/Etsy, stockings, batch approvals, photo tees",
       "waitingOnYou": [],
-      "runsCompleted": 83,
+      "runsCompleted": 84,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-17T08:20:06-06:00",
       "notes": "",
-      "updatedAt": "2026-12-01T19:20:04-06:00",
+      "updatedAt": "2026-12-02T08:20:07-06:00",
       "avatar": {
         "hat": "crown",
         "head": "#c8d3f5",
@@ -389,7 +390,6 @@
       "lastRun": "Dec 2 premarket trending heads-up: 11 hyped names screened (MRVL, CRDO, NVDA, MU, SNDK, ALAB, BE, MDB pass growth bar; GTLB, OKTA, RKT don't); Buy MRVL, CRDO (small); Hold NVDA, MU, SNDK, ALAB, BE, MDB.",
       "lastRunAt": "2026-12-02T08:12:00-06:00",
       "runTimes": [
-        "2026-11-17T08:03:57-06:00",
         "2026-11-17T18:50:00-06:00",
         "2026-11-18T08:04:56-06:00",
         "2026-11-18T18:55:00-06:00",
@@ -419,7 +419,7 @@
       "waitingOnYou": [],
       "runsCompleted": 75,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-17T08:03:57-06:00",
+      "firstSeenAt": "2026-11-17T18:50:00-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
       "updatedAt": "2026-12-02T08:12:00-06:00",
       "avatar": {
@@ -602,7 +602,7 @@
       "waitingOnYou": [],
       "runsCompleted": 482,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-17T07:42:00-06:00",
+      "firstSeenAt": "2026-11-17T08:41:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-02T07:40:00-06:00",
       "avatar": {
@@ -1981,6 +1981,12 @@
   ],
   "feed": [
     {
+      "bot": "chief-of-staff",
+      "at": "2026-12-02T08:20:07-06:00",
+      "text": "Morning command center refresh: synced 39 bots across 16 zones, built and published the dashboard.",
+      "finding": "Morning refresh Dec 2: Since last evening, Stock Investing ran its pre-market work. Investing Buzz Wednesday brief: Warren Buffett died Dec 1 at 96 (BRK ~-1% after hours; Abel stays CEO). Nasdaq-100 futures -0.7 to -1.1% after lawmakers criticized Huang following a ~12-hour House interview; Dow futures +0.2-0.5%. MRVL -7-8% and CRDO -11% despite beats; MDB -11%, GTLB +28-30%. ADP 8:15 ET; Nov jobs Fri. Unusual spikes: MRVL Reddit chatter 10 to 165; GOAT ticker 3 to 123 is Buffett 'GOAT' slang, not the ETF; NVDA cooled 562 to 416 but still #1. Fundamentals premarket trending heads-up: 11 hyped names screened (MRVL, CRDO, NVDA, MU, SNDK, ALAB, BE, MDB pass growth bar; GTLB, OKTA, RKT don't); Buy MRVL, CRDO (small); Hold NVDA, MU, SNDK, ALAB, BE, MDB. CRDO down ~11% premarket on margin guide despite +101% revenue; target (+42%). Technical pre-market scan (Dec 1 close): 682 scanned, 263 buy hits, 6 sell warnings (none new); brief sent. SPY 739.05, QQQ 670.01, IWM 275.52, VIX 19.16; top buys VTV, VLO, HPE, SHOP; sell warnings unchanged: NVDA, LRCX, ADBE, SYF, LYG, ETH. Latest still Dec 1: Marvell Q3 revenue (+52%), Q4 guide ; stock down ~2-4% after hours. Next Portfolio News check Wed Dec 2, 8:35 AM CT. Fairway Daughters: Post N v4 is live on Instagram ( posted Dec 2 8 AM CT with AI label. Quality Desk passed the revised preview last night for private review. Pinterest plan and shop path still await Dennis's OK. AI Guide next urgent check Wed Dec 2, 12:50 PM CT. Sports Picks next due Thursday 10:00 AM CT. Trend Scout next report Mon Dec 7, 8:31 AM CT. VA Deal Scout next check Fri Dec 4, 7:42 AM CT. Investing Buzz next brief Thu Dec 3, 7:30 AM CT. Still waiting on Dennis: Fairway (OK on the Pinterest plan; shop path decision), Trend Scout (ornaments/Etsy, stockings, batch approvals, photo tees"
+    },
+    {
       "bot": "fundamentals-analyst",
       "at": "2026-12-02T08:12:00-06:00",
       "text": "Dec 2 premarket trending heads-up: 11 hyped names screened (MRVL, CRDO, NVDA, MU, SNDK, ALAB, BE, MDB pass growth bar; GTLB, OKTA, RKT don't); Buy MRVL, CRDO (small); Hold NVDA, MU, SNDK, ALAB, BE, MDB.",
@@ -2003,6 +2009,12 @@
       "at": "2026-12-02T07:30:00-06:00",
       "text": "Wednesday brief Dec 2. Warren Buffett died Dec 1 at 96 (BRK ~-1% after hours; Abel stays CEO). Nasdaq-100 futures -0.7 to -1.1% after lawmakers criticized Huang following ~12-hr House interview; Dow futures +0.2-0.5%. MRVL -7-8% and CRDO -11% despite beats; MDB -11%, GTLB +28-30%. ADP 8:15 ET; Nov jobs Fri.",
       "finding": "Unusual spikes: MRVL Reddit chatter 10 to 165 (earnings, news-driven); GOAT ticker 3 to 123 is Buffett 'GOAT' slang, not the ETF (retail tribute chatter). NVDA cooled 562 to 416 but still #1. AMD 36 to 72, MSFT 16 to 55, CRDO 1 to 49 (earnings)."
+    },
+    {
+      "bot": "fairway-daughters",
+      "at": "2026-12-01T19:55:00-06:00",
+      "text": "Working on brand designs",
+      "finding": "Details stay private until launch"
     },
     {
       "bot": "fairway-daughters",
@@ -2057,27 +2069,15 @@
       "at": "2026-12-01T18:37:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-01T17:42:00-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-01T16:37:00-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 8 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 12 setting up",
       "Next run: Phil · Portfolio News · News check, today 8:35 AM CT",
-      "Latest: Tim · Fundamentals Analyst: Dec 2 premarket trending heads-up: 11 hyped names screened (MRVL, CRDO, NVDA, MU,…"
+      "Latest: Kevin · Chief of Staff: Morning command center refresh: synced 39 bots across 16 zones, built and published…"
     ],
-    "at": "2026-12-02T08:12:00-06:00"
+    "at": "2026-12-02T08:20:14-06:00"
   },
-  "generatedAt": "2026-12-02T08:12:00-06:00"
+  "generatedAt": "2026-12-02T08:20:14-06:00"
 }
