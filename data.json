@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T18:39:29-06:00",
+  "updatedAt": "2026-12-01T18:43:54-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -386,8 +386,8 @@
           ]
         }
       ],
-      "lastRun": "Dec 1 pre-market heads-up: 10 trending names screened; 5 clear the growth bar (Buy NVDA, MU, MRVL, VICR; Hold BE); 5 hype-only (CBRS, HUT, INFQ, RBRK, HOOD).",
-      "lastRunAt": "2026-12-01T08:10:35-06:00",
+      "lastRun": "Dec 1 after-close brief: 7 names reviewed post-earnings (MRVL, CRDO, NTAP, MDB, OKTA, GTLB) + COHR insider buying; Buy MRVL, CRDO (small); Hold COHR, NTAP, MDB, NVDA; Sell OKTA.",
+      "lastRunAt": "2026-12-01T18:43:54-06:00",
       "runTimes": [
         "2026-11-16T18:44:00-06:00",
         "2026-11-17T08:03:57-06:00",
@@ -410,17 +410,18 @@
         "2026-11-27T18:44:22-06:00",
         "2026-11-30T08:15:00-06:00",
         "2026-11-30T18:47:50-06:00",
-        "2026-12-01T08:10:35-06:00"
+        "2026-12-01T08:10:35-06:00",
+        "2026-12-01T18:43:54-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-01T18:40:00-06:00",
-      "latestFinding": "Nvidia-partner hype (Cerebras +21% pre-market) lacks earnings; Vicor (rev +78.5% Q3, PEG ~0.5-0.8) jumps ~18% on new hyperscaler VPD patent license.",
+      "nextRunAt": "2026-12-02T08:01:00-06:00",
+      "latestFinding": "Top pick MRVL: data center rev +75% YoY, FY28 rev guide raised to ~$22B (+80%), ~21x FY28E EPS; my target $184.75 (+20%).",
       "waitingOnYou": [],
-      "runsCompleted": 73,
+      "runsCompleted": 74,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-16T18:44:00-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
-      "updatedAt": "2026-12-01T08:10:35-06:00",
+      "updatedAt": "2026-12-01T18:43:54-06:00",
       "avatar": {
         "hat": "mortarboard",
         "head": "#b9f5d0",
@@ -602,7 +603,7 @@
       "waitingOnYou": [],
       "runsCompleted": 481,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-16T13:36:00-06:00",
+      "firstSeenAt": "2026-11-16T15:38:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-01T18:37:00-06:00",
       "avatar": {
@@ -1354,21 +1355,22 @@
       "schedule": "On request",
       "routines": "None (works on request)",
       "slots": [],
-      "lastRun": "Re-reviewed a revised social post preview; passed for private preview.",
-      "lastRunAt": "2026-11-30T09:34:47-06:00",
+      "lastRun": "Re-reviewed a revised social post preview; fixes requested.",
+      "lastRunAt": "2026-12-01T18:39:47-06:00",
       "runTimes": [
         "2026-11-12T11:17:09-06:00",
         "2026-11-30T09:21:28-06:00",
-        "2026-11-30T09:34:47-06:00"
+        "2026-11-30T09:34:47-06:00",
+        "2026-12-01T18:39:47-06:00"
       ],
       "nextRun": "On demand",
-      "latestFinding": "Revised social post preview cleared for private review; owner approval still required.",
+      "latestFinding": "Revised social post preview needs a fix before private review.",
       "waitingOnYou": [],
-      "runsCompleted": 49,
+      "runsCompleted": 50,
       "created": "2026-10-20",
       "firstSeenAt": "2026-11-12T11:17:09-06:00",
       "notes": "",
-      "updatedAt": "2026-11-30T09:34:47-06:00",
+      "updatedAt": "2026-12-01T18:39:47-06:00",
       "avatar": {
         "hat": "antenna",
         "head": "#fff4d6",
@@ -1976,10 +1978,22 @@
   ],
   "feed": [
     {
+      "bot": "fundamentals-analyst",
+      "at": "2026-12-01T18:43:54-06:00",
+      "text": "Dec 1 after-close brief: 7 names reviewed post-earnings (MRVL, CRDO, NTAP, MDB, OKTA, GTLB) + COHR insider buying; Buy MRVL, CRDO (small); Hold COHR, NTAP, MDB, NVDA; Sell OKTA.",
+      "finding": "Top pick MRVL: data center rev +75% YoY, FY28 rev guide raised to ~$22B (+80%), ~21x FY28E EPS; my target $184.75 (+20%)."
+    },
+    {
       "bot": "fairway-daughters",
       "at": "2026-12-01T18:41:00-06:00",
       "text": "Working on brand designs",
       "finding": "Details stay private until launch"
+    },
+    {
+      "bot": "quality-desk",
+      "at": "2026-12-01T18:39:47-06:00",
+      "text": "Re-reviewed a revised social post preview; fixes requested.",
+      "finding": "Revised social post preview needs a fix before private review."
     },
     {
       "bot": "portfolio-news",
@@ -2050,27 +2064,15 @@
       "at": "2026-12-01T09:40:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "fairway-daughters",
-      "at": "2026-12-01T09:27:00-06:00",
-      "text": "Working on brand designs",
-      "finding": "Details stay private until launch"
-    },
-    {
-      "bot": "fairway-daughters",
-      "at": "2026-12-01T09:25:00-06:00",
-      "text": "Working on brand designs",
-      "finding": "Details stay private until launch"
     }
   ],
   "briefing": {
     "lines": [
       "8 of 8 scheduled bots healthy · 15 items need you · 12 setting up",
-      "Next run: Tim · Fundamentals Analyst · After-close fundamentals brief, today 6:40 PM CT",
-      "Latest: Margo · Fairway Daughters: Working on brand designs"
+      "Next run: Kevin · Chief of Staff · Command center refresh, today 7:10 PM CT",
+      "Latest: Tim · Fundamentals Analyst: Dec 1 after-close brief: 7 names reviewed post-earnings (MRVL, CRDO, NTAP, MDB, OKTA,…"
     ],
-    "at": "2026-12-01T18:39:29-06:00"
+    "at": "2026-12-01T18:43:54-06:00"
   },
-  "generatedAt": "2026-12-01T18:39:29-06:00"
+  "generatedAt": "2026-12-01T18:43:54-06:00"
 }
