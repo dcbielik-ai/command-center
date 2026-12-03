@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T18:51:53-06:00",
+  "updatedAt": "2026-12-02T19:14:35-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -303,8 +303,8 @@
           ]
         }
       ],
-      "lastRun": "Morning command center refresh: synced 39 bots across 16 zones, built and published the dashboard.",
-      "lastRunAt": "2026-12-02T08:20:07-06:00",
+      "lastRun": "Evening command center refresh: synced 39 bots across 16 zones, built and published the dashboard.",
+      "lastRunAt": "2026-12-02T19:14:19-06:00",
       "runTimes": [
         "2026-11-18T08:20:25-06:00",
         "2026-11-18T19:23:24-06:00",
@@ -326,17 +326,18 @@
         "2026-11-30T19:23:48-06:00",
         "2026-12-01T08:15:07-06:00",
         "2026-12-01T19:20:04-06:00",
-        "2026-12-02T08:20:07-06:00"
+        "2026-12-02T08:20:07-06:00",
+        "2026-12-02T19:14:19-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-02T19:10:00-06:00",
-      "latestFinding": "Morning refresh Dec 2: Since last evening, Stock Investing ran its pre-market work. Investing Buzz Wednesday brief: Warren Buffett died Dec 1 at 96 (BRK ~-1% after hours; Abel stays CEO). Nasdaq-100 futures -0.7 to -1.1% after lawmakers criticized Huang following a ~12-hour House interview; Dow futures +0.2-0.5%. MRVL -7-8% and CRDO -11% despite beats; MDB -11%, GTLB +28-30%. ADP 8:15 ET; Nov jobs Fri. Unusual spikes: MRVL Reddit chatter 10 to 165; GOAT ticker 3 to 123 is Buffett 'GOAT' slang, not the ETF; NVDA cooled 562 to 416 but still #1. Fundamentals premarket trending heads-up: 11 hyped names screened (MRVL, CRDO, NVDA, MU, SNDK, ALAB, BE, MDB pass growth bar; GTLB, OKTA, RKT don't); Buy MRVL, CRDO (small); Hold NVDA, MU, SNDK, ALAB, BE, MDB. CRDO down ~11% premarket on margin guide despite +101% revenue; target (+42%). Technical pre-market scan (Dec 1 close): 682 scanned, 263 buy hits, 6 sell warnings (none new); brief sent. SPY 739.05, QQQ 670.01, IWM 275.52, VIX 19.16; top buys VTV, VLO, HPE, SHOP; sell warnings unchanged: NVDA, LRCX, ADBE, SYF, LYG, ETH. Latest still Dec 1: Marvell Q3 revenue (+52%), Q4 guide ; stock down ~2-4% after hours. Next Portfolio News check Wed Dec 2, 8:35 AM CT. Fairway Daughters: Post N v4 is live on Instagram ( posted Dec 2 8 AM CT with AI label. Quality Desk passed the revised preview last night for private review. Pinterest plan and shop path still await Dennis's OK. AI Guide next urgent check Wed Dec 2, 12:50 PM CT. Sports Picks next due Thursday 10:00 AM CT. Trend Scout next report Mon Dec 7, 8:31 AM CT. VA Deal Scout next check Fri Dec 4, 7:42 AM CT. Investing Buzz next brief Thu Dec 3, 7:30 AM CT. Still waiting on Dennis: Fairway (OK on the Pinterest plan; shop path decision), Trend Scout (ornaments/Etsy, stockings, batch approvals, photo tees",
+      "nextRunAt": "2026-12-03T08:10:00-06:00",
+      "latestFinding": "Evening refresh Dec 2: Since this morning, Stock Investing ran its after-close work. Fundamentals after-close brief: 6 picks (Buy MRVL, CRDO, COHR, FIVE; Hold SNOW, CRM) plus red flags on C3.ai (guidance withdrawn), Blue Bird (FY27 EBITDA guide roughly halved) and American Eagle. MRVL: Q3 revenue +52% to , Q4 guide , FY28 revenue outlook >; ~17.6x FY28E EPS of ; target (+42%). Technical after-close check: 683 scanned, 191 buy hits, 8 sell warnings (BAC, XLM-USD new); no big moves, nothing sent. SPY 738.86 (-0.03%), QQQ 666.26 (-0.56%), IWM 276.97 (+0.53%); no 2x-volume A+ breakouts; only AES at 6.4x volume (flat). no alerts sent. Latest: Dec 2 DOJ subpoenaed Nvidia as witness in China chip-smuggling probe; Amazon priced convertible notes. Next Portfolio News check Thu Dec 3, 7:35 AM CT. AI Guide midday urgent check: nothing new met the alert bar (Character.AI chat-data sale already flagged; Docker Sandboxes AI API-key flaw CVE-2026-136998, CISA AI attack-framework warning, and FBI fake-investor alert noted for Thursday). Next AI briefing Thu Dec 3, 7:50 AM CT. Fairway Daughters this morning sent next week's @fairwaydaughters calendar (Dec 7-13, 7 posts, except optional girls mini-me look) for feedback. Still open: Post N call (fix up to / swap / pause), Pinterest plan OK, shop path. Nothing running, nothing posted or spent. Chief of Staff Fairway Daughters daily check ran at 6:21 PM CT. Sports Picks next due Thursday 10:00 AM CT. Trend Scout next report Mon Dec 7, 8:31 AM CT. VA Deal Scout next check Fri Dec 4, 7:42 AM CT. Investing Buzz next brief Thu Dec 3, 7:30 AM CT. Still waiting on Dennis: Fairway (feedback on Dec 7-13 calendar including OK/no on girls look; Post N fix/swap/pause; Pinterest plan; shop path), Trend Scout (ornaments/Etsy, stockings, batch approvals, photo tees",
       "waitingOnYou": [],
-      "runsCompleted": 84,
+      "runsCompleted": 85,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-18T08:20:25-06:00",
       "notes": "",
-      "updatedAt": "2026-12-02T08:20:07-06:00",
+      "updatedAt": "2026-12-02T19:14:19-06:00",
       "avatar": {
         "hat": "crown",
         "head": "#c8d3f5",
@@ -1552,7 +1553,6 @@
       "lastRun": "Wednesday brief Dec 2. Warren Buffett died Dec 1 at 96 (BRK ~-1% after hours; Abel stays CEO). Nasdaq-100 futures -0.7 to -1.1% after lawmakers criticized Huang following ~12-hr House interview; Dow futures +0.2-0.5%. MRVL -7-8% and CRDO -11% despite beats; MDB -11%, GTLB +28-30%. ADP 8:15 ET; Nov jobs Fri.",
       "lastRunAt": "2026-12-02T07:30:00-06:00",
       "runTimes": [
-        "2026-11-18T07:30:00-06:00",
         "2026-11-19T07:30:00-06:00",
         "2026-11-20T07:30:00-06:00",
         "2026-11-22T07:30:00-06:00",
@@ -1572,7 +1572,7 @@
       "waitingOnYou": [],
       "runsCompleted": 30,
       "created": "2026-10-29",
-      "firstSeenAt": "2026-11-18T07:30:00-06:00",
+      "firstSeenAt": "2026-11-19T07:30:00-06:00",
       "notes": "Rolling 30-day lookback. Skip Saturday.",
       "updatedAt": "2026-12-02T07:35:00-06:00",
       "avatar": {
@@ -1979,6 +1979,12 @@
   ],
   "feed": [
     {
+      "bot": "chief-of-staff",
+      "at": "2026-12-02T19:14:19-06:00",
+      "text": "Evening command center refresh: synced 39 bots across 16 zones, built and published the dashboard.",
+      "finding": "Evening refresh Dec 2: Since this morning, Stock Investing ran its after-close work. Fundamentals after-close brief: 6 picks (Buy MRVL, CRDO, COHR, FIVE; Hold SNOW, CRM) plus red flags on C3.ai (guidance withdrawn), Blue Bird (FY27 EBITDA guide roughly halved) and American Eagle. MRVL: Q3 revenue +52% to , Q4 guide , FY28 revenue outlook >; ~17.6x FY28E EPS of ; target (+42%). Technical after-close check: 683 scanned, 191 buy hits, 8 sell warnings (BAC, XLM-USD new); no big moves, nothing sent. SPY 738.86 (-0.03%), QQQ 666.26 (-0.56%), IWM 276.97 (+0.53%); no 2x-volume A+ breakouts; only AES at 6.4x volume (flat). no alerts sent. Latest: Dec 2 DOJ subpoenaed Nvidia as witness in China chip-smuggling probe; Amazon priced convertible notes. Next Portfolio News check Thu Dec 3, 7:35 AM CT. AI Guide midday urgent check: nothing new met the alert bar (Character.AI chat-data sale already flagged; Docker Sandboxes AI API-key flaw CVE-2026-136998, CISA AI attack-framework warning, and FBI fake-investor alert noted for Thursday). Next AI briefing Thu Dec 3, 7:50 AM CT. Fairway Daughters this morning sent next week's @fairwaydaughters calendar (Dec 7-13, 7 posts, except optional girls mini-me look) for feedback. Still open: Post N call (fix up to / swap / pause), Pinterest plan OK, shop path. Nothing running, nothing posted or spent. Chief of Staff Fairway Daughters daily check ran at 6:21 PM CT. Sports Picks next due Thursday 10:00 AM CT. Trend Scout next report Mon Dec 7, 8:31 AM CT. VA Deal Scout next check Fri Dec 4, 7:42 AM CT. Investing Buzz next brief Thu Dec 3, 7:30 AM CT. Still waiting on Dennis: Fairway (feedback on Dec 7-13 calendar including OK/no on girls look; Post N fix/swap/pause; Pinterest plan; shop path), Trend Scout (ornaments/Etsy, stockings, batch approvals, photo tees"
+    },
+    {
       "bot": "fundamentals-analyst",
       "at": "2026-12-02T18:55:00-06:00",
       "text": "Dec 2 after-close brief: 6 picks (Buy MRVL, CRDO, COHR, FIVE; Hold SNOW, CRM) plus red flags on C3.ai (guidance withdrawn), Blue Bird (FY27 EBITDA guide roughly halved) and American Eagle.",
@@ -2059,21 +2065,15 @@
       "bot": "portfolio-news",
       "at": "2026-12-02T09:45:00-06:00",
       "text": "Sent 1 alert"
-    },
-    {
-      "bot": "fairway-daughters",
-      "at": "2026-12-02T09:26:00-06:00",
-      "text": "Working on brand designs",
-      "finding": "Details stay private until launch"
     }
   ],
   "briefing": {
     "lines": [
-      "8 of 8 scheduled bots healthy · 15 items need you · 12 setting up",
-      "Next run: Kevin · Chief of Staff · Command center refresh, today 7:10 PM CT",
-      "Latest: Tim · Fundamentals Analyst: Dec 2 after-close brief: 6 picks (Buy MRVL, CRDO, COHR, FIVE; Hold SNOW, CRM) plus red…"
+      "7 of 8 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 12 setting up",
+      "Next run: Kevin · Chief of Staff · Japan trip bots quality check, tomorrow 7:00 AM CT",
+      "Latest: Kevin · Chief of Staff: Evening command center refresh: synced 39 bots across 16 zones, built and published…"
     ],
-    "at": "2026-12-02T18:51:53-06:00"
+    "at": "2026-12-02T19:14:35-06:00"
   },
-  "generatedAt": "2026-12-02T18:51:53-06:00"
+  "generatedAt": "2026-12-02T19:14:35-06:00"
 }
