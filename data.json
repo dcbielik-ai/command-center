@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T12:35:32-06:00",
+  "updatedAt": "2026-12-03T12:38:25-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -389,7 +389,6 @@
       "lastRun": "Dec 3 pre-market heads-up: cyber/quantum rally on NSA-CISA AI-encryption warning, crypto selloff, CRM guide miss; 2 of 11 trending names pass (Buy MU, Hold FTNT).",
       "lastRunAt": "2026-12-03T08:09:47-06:00",
       "runTimes": [
-        "2026-11-18T18:55:00-06:00",
         "2026-11-19T08:15:00-06:00",
         "2026-11-19T18:46:00-06:00",
         "2026-11-20T08:08:00-06:00",
@@ -418,7 +417,7 @@
       "waitingOnYou": [],
       "runsCompleted": 77,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-18T18:55:00-06:00",
+      "firstSeenAt": "2026-11-19T08:15:00-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
       "updatedAt": "2026-12-03T08:09:47-06:00",
       "avatar": {
@@ -561,9 +560,8 @@
         }
       ],
       "lastRun": "Sent 1 alert",
-      "lastRunAt": "2026-12-03T11:45:00-06:00",
+      "lastRunAt": "2026-12-03T12:42:00-06:00",
       "runTimes": [
-        "2026-11-30T18:37:00-06:00",
         "2026-12-01T07:40:00-06:00",
         "2026-12-01T08:46:00-06:00",
         "2026-12-01T09:40:00-06:00",
@@ -592,17 +590,18 @@
         "2026-12-03T08:40:00-06:00",
         "2026-12-03T09:45:00-06:00",
         "2026-12-03T10:45:00-06:00",
-        "2026-12-03T11:45:00-06:00"
+        "2026-12-03T11:45:00-06:00",
+        "2026-12-03T12:42:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-03T12:35:00-06:00",
+      "nextRunAt": "2026-12-03T13:35:00-06:00",
       "latestFinding": "Sent 1 alert",
       "waitingOnYou": [],
-      "runsCompleted": 498,
+      "runsCompleted": 499,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-19T07:45:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-03T11:45:00-06:00",
+      "updatedAt": "2026-12-03T12:42:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -1987,6 +1986,11 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-03T12:42:00-06:00",
+      "text": "Sent 1 alert"
+    },
+    {
       "bot": "travel-agent",
       "at": "2026-12-03T12:35:32-06:00",
       "text": "Completed a deal search",
@@ -2067,21 +2071,15 @@
       "at": "2026-12-03T08:15:26-06:00",
       "text": "Morning command center refresh: synced 39 bots across 16 zones, built and published the dashboard.",
       "finding": "Morning refresh Dec 3: Since last evening, Stock Investing ran its pre-market work. Fundamentals pre-market heads-up: cyber/quantum rally on NSA-CISA AI-encryption warning, crypto selloff, CRM guide miss; 2 of 11 trending names pass (Buy MU, Hold FTNT). MU: Goldman upgrade to Buy; FQ4 revenue +379% YoY to , EPS ; ~4.2x FY27E EPS of ; target (+43% vs premarket). Technical pre-market scan (as-of Dec 2 close): 681 scanned, 191 buy hits, 8 sell warnings (BAC, XRP, XLM new vs Dec 1); brief sent. Top setups MRK 142.72 (SMA20 142.98 test, 2.8x vol), SHOP 142.56, VTV 225.14 at 50-day; sells: LYG, SYF, NVDA, BAC, XRP, ADBE, ETH, XLM. Next Technical after-close check Thu Dec 3, 3:38 PM CT. Latest: Dec 3 Bitcoin fell ~13% in 24h to (miners exposed); Goldman upgraded Micron to Buy; Nvidia -3.6% premarket ahead of Huang Senate hearing. Next Portfolio News check Thu Dec 3, 8:35 AM CT. Investing Buzz Thursday brief Dec 3: futures -1.2 to -1.4% on Anthropic post-quantum encryption paper scare (bitcoin -10-14% to ) and NVDA weakness ahead of Huang's Senate Banking testimony today. CRM -10% AH on weak Q4 guide; SNOW +7-10% on beat/raise; cyber (NET, PANW, CRWD) and quantum names up; AI -17-19%. Unusual spikes: CRM Reddit chatter 1 to 85 (earnings, news-driven); SNOW 5 to 60 (earnings); MSTR 23 to 93 (bitcoin drop on encryption scare); LAES 19 to 72 (+36% Wed, Euronext listing, PQC angle - retail momentum). NVDA up 423 to 550, still #1. MRVL cooled 165 to 35. Next Investing Buzz brief Fri Dec 4, 7:30 AM CT. AI Guide Thursday briefing delivered: OpenAI Dots to ChatGPT Plus and ChatGPTforce, Gemini 4 Live and free Gemini Tasks worldwide, Claude on Apple Watch, Amazon Ergo, Anthropic's training delay, OpenAI's superintelligence limits and the MONITOR Act, the EU deepfake ban, and teen chatbot policy gaps. Latest: Anthropic delays pretraining of its next frontier model to January to strengthen security and alignment (Nov 30). Next AI urgent check Thu Dec 3, 12:50 PM CT. Fairway Daughters is still waiting on feedback on next week's @fairwaydaughters calendar (Dec 7-13, 7 posts, except optional girls mini-me look). Still open: Post N call (fix up to / swap / pause), Pinterest plan OK, shop path. Nothing running, nothing posted or spent. Sports Picks next due Thursday 10:00 AM CT. Trend Scout next report Mon Dec 7, 8:31 AM CT. VA Deal Scout next check Fri Dec 4, 7:42 AM CT. Still waiting on Dennis: Fairway (feedback on Dec 7-13 calendar including OK/no on girls look; Post N fix/swap/pause; Pinterest plan; shop path), Trend Scout (ornaments/Etsy, stockings, batch approvals, photo tees"
-    },
-    {
-      "bot": "fundamentals-analyst",
-      "at": "2026-12-03T08:09:47-06:00",
-      "text": "Dec 3 pre-market heads-up: cyber/quantum rally on NSA-CISA AI-encryption warning, crypto selloff, CRM guide miss; 2 of 11 trending names pass (Buy MU, Hold FTNT).",
-      "finding": "MU: Goldman upgrade to Buy; FQ4 revenue +379% YoY to $54.2B, EPS $32.85; ~4.2x FY27E EPS of $174.62; my target $1,048 (+43% vs ~$733 premarket)."
     }
   ],
   "briefing": {
     "lines": [
       "8 of 8 scheduled bots healthy · 15 items need you · 12 setting up",
       "Next run: John · AI Guide · Scam watch, today 12:50 PM CT",
-      "Latest: Carl · Travel Agent: Completed a deal search"
+      "Latest: Phil · Portfolio News: Sent 1 alert"
     ],
-    "at": "2026-12-03T12:35:32-06:00"
+    "at": "2026-12-03T12:38:25-06:00"
   },
-  "generatedAt": "2026-12-03T12:35:32-06:00"
+  "generatedAt": "2026-12-03T12:38:25-06:00"
 }
