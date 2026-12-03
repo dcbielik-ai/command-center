@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T19:14:35-06:00",
+  "updatedAt": "2026-12-03T07:32:40-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -601,7 +601,7 @@
       "waitingOnYou": [],
       "runsCompleted": 493,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-18T07:38:00-06:00",
+      "firstSeenAt": "2026-11-18T08:36:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-02T18:44:00-06:00",
       "avatar": {
@@ -1550,8 +1550,8 @@
           ]
         }
       ],
-      "lastRun": "Wednesday brief Dec 2. Warren Buffett died Dec 1 at 96 (BRK ~-1% after hours; Abel stays CEO). Nasdaq-100 futures -0.7 to -1.1% after lawmakers criticized Huang following ~12-hr House interview; Dow futures +0.2-0.5%. MRVL -7-8% and CRDO -11% despite beats; MDB -11%, GTLB +28-30%. ADP 8:15 ET; Nov jobs Fri.",
-      "lastRunAt": "2026-12-02T07:30:00-06:00",
+      "lastRun": "Thursday brief Dec 3. Futures -1.2 to -1.4% on Anthropic post-quantum encryption paper scare (bitcoin -10-14% to ) and NVDA weakness ahead of Huang's Senate Banking testimony today. CRM -10% AH on weak Q4 guide; SNOW +7-10% on beat/raise; cyber (NET, PANW, CRWD) and quantum names up; AI -17-19%.",
+      "lastRunAt": "2026-12-03T07:31:00-06:00",
       "runTimes": [
         "2026-11-19T07:30:00-06:00",
         "2026-11-20T07:30:00-06:00",
@@ -1564,17 +1564,18 @@
         "2026-11-29T07:30:00-06:00",
         "2026-11-30T07:30:00-06:00",
         "2026-12-01T07:30:00-06:00",
-        "2026-12-02T07:30:00-06:00"
+        "2026-12-02T07:30:00-06:00",
+        "2026-12-03T07:31:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-03T07:30:00-06:00",
-      "latestFinding": "Unusual spikes: MRVL Reddit chatter 10 to 165 (earnings, news-driven); GOAT ticker 3 to 123 is Buffett 'GOAT' slang, not the ETF (retail tribute chatter). NVDA cooled 562 to 416 but still #1. AMD 36 to 72, MSFT 16 to 55, CRDO 1 to 49 (earnings).",
+      "nextRunAt": "2026-12-04T07:30:00-06:00",
+      "latestFinding": "Unusual spikes: CRM Reddit chatter 1 to 85 (earnings, news-driven); SNOW 5 to 60 (earnings); MSTR 23 to 93 (bitcoin drop on encryption scare); LAES 19 to 72 (+36% Wed, Euronext listing, PQC angle - retail momentum). NVDA up 423 to 550, still #1. MRVL cooled 165 to 35.",
       "waitingOnYou": [],
-      "runsCompleted": 30,
+      "runsCompleted": 31,
       "created": "2026-10-29",
       "firstSeenAt": "2026-11-19T07:30:00-06:00",
       "notes": "Rolling 30-day lookback. Skip Saturday.",
-      "updatedAt": "2026-12-02T07:35:00-06:00",
+      "updatedAt": "2026-12-03T07:40:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#d4f5e8",
@@ -1979,6 +1980,12 @@
   ],
   "feed": [
     {
+      "bot": "investing-buzz",
+      "at": "2026-12-03T07:31:00-06:00",
+      "text": "Thursday brief Dec 3. Futures -1.2 to -1.4% on Anthropic post-quantum encryption paper scare (bitcoin -10-14% to ) and NVDA weakness ahead of Huang's Senate Banking testimony today. CRM -10% AH on weak Q4 guide; SNOW +7-10% on beat/raise; cyber (NET, PANW, CRWD) and quantum names up; AI -17-19%.",
+      "finding": "Unusual spikes: CRM Reddit chatter 1 to 85 (earnings, news-driven); SNOW 5 to 60 (earnings); MSTR 23 to 93 (bitcoin drop on encryption scare); LAES 19 to 72 (+36% Wed, Euronext listing, PQC angle - retail momentum). NVDA up 423 to 550, still #1. MRVL cooled 165 to 35."
+    },
+    {
       "bot": "chief-of-staff",
       "at": "2026-12-02T19:14:19-06:00",
       "text": "Evening command center refresh: synced 39 bots across 16 zones, built and published the dashboard.",
@@ -2060,20 +2067,15 @@
       "at": "2026-12-02T09:58:00-06:00",
       "text": "Working on brand designs",
       "finding": "Details stay private until launch"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-02T09:45:00-06:00",
-      "text": "Sent 1 alert"
     }
   ],
   "briefing": {
     "lines": [
-      "7 of 8 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 12 setting up",
-      "Next run: Kevin · Chief of Staff · Japan trip bots quality check, tomorrow 7:00 AM CT",
-      "Latest: Kevin · Chief of Staff: Evening command center refresh: synced 39 bots across 16 zones, built and published…"
+      "8 of 8 scheduled bots healthy · 15 items need you · 12 setting up",
+      "Next run: Phil · Portfolio News · News check, today 7:35 AM CT",
+      "Latest: Norbert · Investing Buzz: Thursday brief Dec 3. Futures -1.2 to -1.4% on Anthropic post-quantum encryption paper…"
     ],
-    "at": "2026-12-02T19:14:35-06:00"
+    "at": "2026-12-03T07:32:40-06:00"
   },
-  "generatedAt": "2026-12-02T19:14:35-06:00"
+  "generatedAt": "2026-12-03T07:32:40-06:00"
 }
