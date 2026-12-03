@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:36:36-06:00",
+  "updatedAt": "2026-12-03T07:43:03-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -389,7 +389,6 @@
       "lastRun": "Dec 2 after-close brief: 6 picks (Buy MRVL, CRDO, COHR, FIVE; Hold SNOW, CRM) plus red flags on C3.ai (guidance withdrawn), Blue Bird (FY27 EBITDA guide roughly halved) and American Eagle.",
       "lastRunAt": "2026-12-02T18:55:00-06:00",
       "runTimes": [
-        "2026-11-18T08:04:56-06:00",
         "2026-11-18T18:55:00-06:00",
         "2026-11-19T08:15:00-06:00",
         "2026-11-19T18:46:00-06:00",
@@ -418,7 +417,7 @@
       "waitingOnYou": [],
       "runsCompleted": 76,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-18T08:04:56-06:00",
+      "firstSeenAt": "2026-11-18T18:55:00-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
       "updatedAt": "2026-12-02T18:55:00-06:00",
       "avatar": {
@@ -468,8 +467,8 @@
           ]
         }
       ],
-      "lastRun": "After-close check (Dec 2): 683 scanned, 191 buy hits, 8 sell warnings (BAC, XLM-USD new); no big moves, nothing sent.",
-      "lastRunAt": "2026-12-02T15:45:00-06:00",
+      "lastRun": "Pre-market scan (as-of Dec 2 close): 681 scanned, 191 buy hits, 8 sell warnings (BAC, XRP, XLM new vs Dec 1); brief sent.",
+      "lastRunAt": "2026-12-03T07:45:00-06:00",
       "runTimes": [
         "2026-11-18T15:46:00-06:00",
         "2026-11-19T07:46:00-06:00",
@@ -491,17 +490,18 @@
         "2026-12-01T07:50:00-06:00",
         "2026-12-01T15:50:00-06:00",
         "2026-12-02T07:45:00-06:00",
-        "2026-12-02T15:45:00-06:00"
+        "2026-12-02T15:45:00-06:00",
+        "2026-12-03T07:45:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-03T07:38:00-06:00",
-      "latestFinding": "SPY 738.86 (-0.03%), QQQ 666.26 (-0.56%), IWM 276.97 (+0.53%); no 2x-volume A+ breakouts; only AES at 6.4x volume (flat).",
+      "nextRunAt": "2026-12-03T15:38:00-06:00",
+      "latestFinding": "Top setups MRK 142.72 (SMA20 142.98 test, 2.8x vol), SHOP 142.56, VTV 225.14 at 50-day; sells: LYG, SYF, NVDA, BAC, XRP, ADBE, ETH, XLM.",
       "waitingOnYou": [],
-      "runsCompleted": 83,
+      "runsCompleted": 84,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-18T15:46:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-02T15:45:00-06:00",
+      "updatedAt": "2026-12-03T07:45:00-06:00",
       "avatar": {
         "hat": "antenna",
         "head": "#bfe9ff",
@@ -1979,6 +1979,12 @@
   ],
   "feed": [
     {
+      "bot": "technical-analyst",
+      "at": "2026-12-03T07:45:00-06:00",
+      "text": "Pre-market scan (as-of Dec 2 close): 681 scanned, 191 buy hits, 8 sell warnings (BAC, XRP, XLM new vs Dec 1); brief sent.",
+      "finding": "Top setups MRK 142.72 (SMA20 142.98 test, 2.8x vol), SHOP 142.56, VTV 225.14 at 50-day; sells: LYG, SYF, NVDA, BAC, XRP, ADBE, ETH, XLM."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-03T07:40:00-06:00",
       "text": "Sent 1 alert"
@@ -2060,20 +2066,15 @@
       "at": "2026-12-02T11:40:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-02T10:45:00-06:00",
-      "text": "Sent 2 alerts"
     }
   ],
   "briefing": {
     "lines": [
       "8 of 8 scheduled bots healthy · 15 items need you · 12 setting up",
-      "Next run: Mark · Technical Analyst · Pre-market technical scan, today 7:38 AM CT",
-      "Latest: Phil · Portfolio News: Sent 1 alert"
+      "Next run: John · AI Guide · AI briefing, today 7:50 AM CT",
+      "Latest: Mark · Technical Analyst: Pre-market scan (as-of Dec 2 close): 681 scanned, 191 buy hits, 8 sell warnings (BAC,…"
     ],
-    "at": "2026-12-03T07:36:36-06:00"
+    "at": "2026-12-03T07:43:03-06:00"
   },
-  "generatedAt": "2026-12-03T07:36:36-06:00"
+  "generatedAt": "2026-12-03T07:43:03-06:00"
 }
