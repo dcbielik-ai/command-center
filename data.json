@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T09:41:33-06:00",
+  "updatedAt": "2026-12-03T10:01:49-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -601,7 +601,7 @@
       "waitingOnYou": [],
       "runsCompleted": 496,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-18T11:44:00-06:00",
+      "firstSeenAt": "2026-11-18T12:43:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-03T09:45:00-06:00",
       "avatar": {
@@ -1477,20 +1477,21 @@
         }
       ],
       "lastRun": "Working on sports research",
-      "lastRunAt": "2026-11-26T10:10:00-06:00",
+      "lastRunAt": "2026-12-03T10:01:49-06:00",
       "runTimes": [
         "2026-11-19T10:05:00-06:00",
         "2026-11-19T10:10:00-06:00",
-        "2026-11-26T10:10:00-06:00"
+        "2026-11-26T10:10:00-06:00",
+        "2026-12-03T10:01:49-06:00"
       ],
       "nextRun": "On demand",
       "latestFinding": "Details stay private",
       "waitingOnYou": [],
-      "runsCompleted": 10,
+      "runsCompleted": 11,
       "created": "2026-10-24",
       "firstSeenAt": "2026-11-19T10:05:00-06:00",
       "notes": "",
-      "updatedAt": "2026-11-26T10:10:00-06:00",
+      "updatedAt": "2026-12-03T10:01:49-06:00",
       "avatar": {
         "hat": "helmet",
         "head": "#ffe2c8",
@@ -1981,6 +1982,12 @@
   ],
   "feed": [
     {
+      "bot": "sports-picks",
+      "at": "2026-12-03T10:01:49-06:00",
+      "text": "Working on sports research",
+      "finding": "Details stay private"
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-03T09:45:00-06:00",
       "text": "Sent 1 alert"
@@ -2061,21 +2068,15 @@
       "at": "2026-12-02T16:42:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-02T15:46:00-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "8 of 8 scheduled bots healthy · 15 items need you · 12 setting up",
-      "Next run: Tom · Sports Picks · Research session, today 10:00 AM CT",
-      "Latest: Phil · Portfolio News: Sent 1 alert"
+      "Next run: Phil · Portfolio News · News check, today 10:35 AM CT",
+      "Latest: Tom · Sports Picks: Working on sports research"
     ],
-    "at": "2026-12-03T09:41:33-06:00"
+    "at": "2026-12-03T10:01:49-06:00"
   },
-  "generatedAt": "2026-12-03T09:41:33-06:00"
+  "generatedAt": "2026-12-03T10:01:49-06:00"
 }
