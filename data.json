@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T10:41:59-06:00",
+  "updatedAt": "2026-12-03T10:55:20-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -601,7 +601,7 @@
       "waitingOnYou": [],
       "runsCompleted": 497,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-18T14:40:00-06:00",
+      "firstSeenAt": "2026-11-18T15:40:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-03T10:45:00-06:00",
       "avatar": {
@@ -663,7 +663,7 @@
       "routines": "Not confirmed yet",
       "slots": [],
       "lastRun": "Completed a deal search",
-      "lastRunAt": "2026-12-03T10:35:11-06:00",
+      "lastRunAt": "2026-12-03T10:55:19-06:00",
       "runTimes": [
         "2026-11-29T23:14:56-06:00",
         "2026-11-29T23:44:42-06:00",
@@ -676,7 +676,8 @@
         "2026-11-30T20:12:00-06:00",
         "2026-11-30T20:16:00-06:00",
         "2026-11-30T20:16:22-06:00",
-        "2026-12-03T10:35:11-06:00"
+        "2026-12-03T10:35:11-06:00",
+        "2026-12-03T10:55:19-06:00"
       ],
       "nextRun": "Not scheduled yet",
       "latestFinding": "Deals sent privately",
@@ -684,11 +685,11 @@
         "Waiting on Dennis"
       ],
       "waitingSince": "2026-10-30T09:10:00-05:00",
-      "runsCompleted": 43,
+      "runsCompleted": 44,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-29T23:14:56-06:00",
       "notes": "",
-      "updatedAt": "2026-12-03T10:35:11-06:00",
+      "updatedAt": "2026-12-03T10:55:19-06:00",
       "avatar": {
         "hat": "pilot",
         "head": "#d6f3ff",
@@ -1983,6 +1984,12 @@
   ],
   "feed": [
     {
+      "bot": "travel-agent",
+      "at": "2026-12-03T10:55:19-06:00",
+      "text": "Completed a deal search",
+      "finding": "Deals sent privately"
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-03T10:45:00-06:00",
       "text": "Completed a news check",
@@ -2063,21 +2070,15 @@
       "at": "2026-12-02T19:14:19-06:00",
       "text": "Evening command center refresh: synced 39 bots across 16 zones, built and published the dashboard.",
       "finding": "Evening refresh Dec 2: Since this morning, Stock Investing ran its after-close work. Fundamentals after-close brief: 6 picks (Buy MRVL, CRDO, COHR, FIVE; Hold SNOW, CRM) plus red flags on C3.ai (guidance withdrawn), Blue Bird (FY27 EBITDA guide roughly halved) and American Eagle. MRVL: Q3 revenue +52% to , Q4 guide , FY28 revenue outlook >; ~17.6x FY28E EPS of ; target (+42%). Technical after-close check: 683 scanned, 191 buy hits, 8 sell warnings (BAC, XLM-USD new); no big moves, nothing sent. SPY 738.86 (-0.03%), QQQ 666.26 (-0.56%), IWM 276.97 (+0.53%); no 2x-volume A+ breakouts; only AES at 6.4x volume (flat). no alerts sent. Latest: Dec 2 DOJ subpoenaed Nvidia as witness in China chip-smuggling probe; Amazon priced convertible notes. Next Portfolio News check Thu Dec 3, 7:35 AM CT. AI Guide midday urgent check: nothing new met the alert bar (Character.AI chat-data sale already flagged; Docker Sandboxes AI API-key flaw CVE-2026-136998, CISA AI attack-framework warning, and FBI fake-investor alert noted for Thursday). Next AI briefing Thu Dec 3, 7:50 AM CT. Fairway Daughters this morning sent next week's @fairwaydaughters calendar (Dec 7-13, 7 posts, except optional girls mini-me look) for feedback. Still open: Post N call (fix up to / swap / pause), Pinterest plan OK, shop path. Nothing running, nothing posted or spent. Chief of Staff Fairway Daughters daily check ran at 6:21 PM CT. Sports Picks next due Thursday 10:00 AM CT. Trend Scout next report Mon Dec 7, 8:31 AM CT. VA Deal Scout next check Fri Dec 4, 7:42 AM CT. Investing Buzz next brief Thu Dec 3, 7:30 AM CT. Still waiting on Dennis: Fairway (feedback on Dec 7-13 calendar including OK/no on girls look; Post N fix/swap/pause; Pinterest plan; shop path), Trend Scout (ornaments/Etsy, stockings, batch approvals, photo tees"
-    },
-    {
-      "bot": "fundamentals-analyst",
-      "at": "2026-12-02T18:55:00-06:00",
-      "text": "Dec 2 after-close brief: 6 picks (Buy MRVL, CRDO, COHR, FIVE; Hold SNOW, CRM) plus red flags on C3.ai (guidance withdrawn), Blue Bird (FY27 EBITDA guide roughly halved) and American Eagle.",
-      "finding": "MRVL: Q3 revenue +52% to $3.155B, Q4 guide $3.9B, FY28 revenue outlook >$22B; ~17.6x FY28E EPS of $8.75; my target $218.75 (+42%)."
     }
   ],
   "briefing": {
     "lines": [
       "8 of 8 scheduled bots healthy · 15 items need you · 12 setting up",
       "Next run: Phil · Portfolio News · News check, today 11:35 AM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Latest: Carl · Travel Agent: Completed a deal search"
     ],
-    "at": "2026-12-03T10:41:59-06:00"
+    "at": "2026-12-03T10:55:20-06:00"
   },
-  "generatedAt": "2026-12-03T10:41:59-06:00"
+  "generatedAt": "2026-12-03T10:55:20-06:00"
 }
