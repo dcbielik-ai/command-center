@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:40:48-06:00",
+  "updatedAt": "2026-12-03T12:11:14-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -600,7 +600,7 @@
       "waitingOnYou": [],
       "runsCompleted": 498,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-18T16:40:00-06:00",
+      "firstSeenAt": "2026-11-18T17:40:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-03T11:45:00-06:00",
       "avatar": {
@@ -662,7 +662,7 @@
       "routines": "Not confirmed yet",
       "slots": [],
       "lastRun": "Completed a deal search",
-      "lastRunAt": "2026-12-03T11:06:11-06:00",
+      "lastRunAt": "2026-12-03T12:11:14-06:00",
       "runTimes": [
         "2026-11-29T23:14:56-06:00",
         "2026-11-29T23:44:42-06:00",
@@ -677,7 +677,8 @@
         "2026-11-30T20:16:22-06:00",
         "2026-12-03T10:35:11-06:00",
         "2026-12-03T10:55:19-06:00",
-        "2026-12-03T11:06:11-06:00"
+        "2026-12-03T11:06:11-06:00",
+        "2026-12-03T12:11:14-06:00"
       ],
       "nextRun": "Not scheduled yet",
       "latestFinding": "Deals sent privately",
@@ -685,11 +686,11 @@
         "Waiting on Dennis"
       ],
       "waitingSince": "2026-10-30T09:10:00-05:00",
-      "runsCompleted": 45,
+      "runsCompleted": 46,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-29T23:14:56-06:00",
       "notes": "",
-      "updatedAt": "2026-12-03T11:06:11-06:00",
+      "updatedAt": "2026-12-03T12:11:14-06:00",
       "avatar": {
         "hat": "pilot",
         "head": "#d6f3ff",
@@ -1984,6 +1985,12 @@
   ],
   "feed": [
     {
+      "bot": "travel-agent",
+      "at": "2026-12-03T12:11:14-06:00",
+      "text": "Completed a deal search",
+      "finding": "Deals sent privately"
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-03T11:45:00-06:00",
       "text": "Sent 1 alert"
@@ -2064,20 +2071,15 @@
       "at": "2026-12-03T07:45:00-06:00",
       "text": "Pre-market scan (as-of Dec 2 close): 681 scanned, 191 buy hits, 8 sell warnings (BAC, XRP, XLM new vs Dec 1); brief sent.",
       "finding": "Top setups MRK 142.72 (SMA20 142.98 test, 2.8x vol), SHOP 142.56, VTV 225.14 at 50-day; sells: LYG, SYF, NVDA, BAC, XRP, ADBE, ETH, XLM."
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-03T07:40:00-06:00",
-      "text": "Sent 1 alert"
     }
   ],
   "briefing": {
     "lines": [
       "8 of 8 scheduled bots healthy · 15 items need you · 12 setting up",
       "Next run: Phil · Portfolio News · News check, today 12:35 PM CT",
-      "Latest: Phil · Portfolio News: Sent 1 alert"
+      "Latest: Carl · Travel Agent: Completed a deal search"
     ],
-    "at": "2026-12-03T11:40:48-06:00"
+    "at": "2026-12-03T12:11:14-06:00"
   },
-  "generatedAt": "2026-12-03T11:40:48-06:00"
+  "generatedAt": "2026-12-03T12:11:14-06:00"
 }
