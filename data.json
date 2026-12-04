@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:19:15-06:00",
+  "updatedAt": "2026-12-04T09:36:14-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -561,10 +561,9 @@
           ]
         }
       ],
-      "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-04T08:50:00-06:00",
+      "lastRun": "Sent 1 alert",
+      "lastRunAt": "2026-12-04T09:42:00-06:00",
       "runTimes": [
-        "2026-12-01T15:46:00-06:00",
         "2026-12-01T16:37:00-06:00",
         "2026-12-01T17:42:00-06:00",
         "2026-12-01T18:37:00-06:00",
@@ -593,17 +592,18 @@
         "2026-12-03T17:45:00-06:00",
         "2026-12-03T18:45:00-06:00",
         "2026-12-04T07:45:00-06:00",
-        "2026-12-04T08:50:00-06:00"
+        "2026-12-04T08:50:00-06:00",
+        "2026-12-04T09:42:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-04T09:35:00-06:00",
-      "latestFinding": "Alerts delivered privately",
+      "nextRunAt": "2026-12-04T10:35:00-06:00",
+      "latestFinding": "Sent 1 alert",
       "waitingOnYou": [],
-      "runsCompleted": 507,
+      "runsCompleted": 508,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-19T15:40:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-04T08:50:00-06:00",
+      "updatedAt": "2026-12-04T09:42:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2014,6 +2014,11 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-04T09:42:00-06:00",
+      "text": "Sent 1 alert"
+    },
+    {
       "bot": "fairway-daughters",
       "at": "2026-12-04T09:20:00-06:00",
       "text": "Working on brand designs",
@@ -2094,21 +2099,15 @@
       "at": "2026-12-03T15:45:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "technical-analyst",
-      "at": "2026-12-03T15:45:00-06:00",
-      "text": "After-close scan (Dec 3 close): 682 scanned, 219 buy hits, 9 sell warnings (new: MSTR, DXCM, COIN, COF); alert sent.",
-      "finding": "DXCM -15.9% broke 200-day on 4.3x vol (71.54); MSTR -15.5% (70.96) and COIN -9.9% (97.38) death-cross breakdowns on 2.9-4.6x vol; SPY +0.04%, QQQ +0.89%."
     }
   ],
   "briefing": {
     "lines": [
       "8 of 8 scheduled bots healthy · 15 items need you · 13 setting up",
-      "Next run: Phil · Portfolio News · News check, today 9:35 AM CT",
-      "Latest: Margo · Fairway Daughters: Working on brand designs"
+      "Next run: Phil · Portfolio News · News check, today 10:35 AM CT",
+      "Latest: Phil · Portfolio News: Sent 1 alert"
     ],
-    "at": "2026-12-04T09:19:15-06:00"
+    "at": "2026-12-04T09:36:14-06:00"
   },
-  "generatedAt": "2026-12-04T09:19:15-06:00"
+  "generatedAt": "2026-12-04T09:36:14-06:00"
 }
