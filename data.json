@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:32:24-06:00",
+  "updatedAt": "2026-12-04T07:37:30-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -558,10 +558,9 @@
           ]
         }
       ],
-      "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-03T18:45:00-06:00",
+      "lastRun": "Sent 1 alert",
+      "lastRunAt": "2026-12-04T07:45:00-06:00",
       "runTimes": [
-        "2026-12-01T13:42:00-06:00",
         "2026-12-01T14:46:00-06:00",
         "2026-12-01T15:46:00-06:00",
         "2026-12-01T16:37:00-06:00",
@@ -590,17 +589,18 @@
         "2026-12-03T15:45:00-06:00",
         "2026-12-03T16:46:00-06:00",
         "2026-12-03T17:45:00-06:00",
-        "2026-12-03T18:45:00-06:00"
+        "2026-12-03T18:45:00-06:00",
+        "2026-12-04T07:45:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-04T07:35:00-06:00",
-      "latestFinding": "Alerts delivered privately",
+      "nextRunAt": "2026-12-04T08:35:00-06:00",
+      "latestFinding": "Sent 1 alert",
       "waitingOnYou": [],
-      "runsCompleted": 505,
+      "runsCompleted": 506,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-19T10:40:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-03T18:45:00-06:00",
+      "updatedAt": "2026-12-04T07:45:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -1480,7 +1480,6 @@
       "lastRun": "Working on sports research",
       "lastRunAt": "2026-12-03T10:02:29-06:00",
       "runTimes": [
-        "2026-11-19T10:10:00-06:00",
         "2026-11-26T10:10:00-06:00",
         "2026-12-03T10:01:49-06:00",
         "2026-12-03T10:02:29-06:00"
@@ -1490,7 +1489,7 @@
       "waitingOnYou": [],
       "runsCompleted": 12,
       "created": "2026-10-24",
-      "firstSeenAt": "2026-11-19T10:10:00-06:00",
+      "firstSeenAt": "2026-11-26T10:10:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-03T10:02:29-06:00",
       "avatar": {
@@ -2011,6 +2010,11 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-04T07:45:00-06:00",
+      "text": "Sent 1 alert"
+    },
+    {
       "bot": "investing-buzz",
       "at": "2026-12-04T07:31:00-06:00",
       "text": "Friday brief Dec 4. Nasdaq-100 futures -1.7 to -1.9%, S&P -0.5 to -0.7%, Dow flat after WSJ report OpenAI missed internal Q4 revenue targets ( run rate, flat vs 2 months ago). NVDA/AMD/MU -3 to -5% premarket; neoclouds CRWV/NBIS/IREN -6 to -8%; SentinelOne +10-12% on earnings. November jobs report 7:30 AM CT (consensus ~80K).",
@@ -2090,21 +2094,15 @@
       "at": "2026-12-03T12:35:32-06:00",
       "text": "Completed a deal search",
       "finding": "Deals sent privately"
-    },
-    {
-      "bot": "travel-agent",
-      "at": "2026-12-03T12:26:12-06:00",
-      "text": "Completed a deal search",
-      "finding": "Deals sent privately"
     }
   ],
   "briefing": {
     "lines": [
       "8 of 8 scheduled bots healthy · 15 items need you · 13 setting up",
-      "Next run: Phil · Portfolio News · News check, today 7:35 AM CT",
-      "Latest: Norbert · Investing Buzz: Friday brief Dec 4. Nasdaq-100 futures -1.7 to -1.9%, S&P -0.5 to -0.7%, Dow flat…"
+      "Next run: Mark · Technical Analyst · Pre-market technical scan, today 7:38 AM CT",
+      "Latest: Phil · Portfolio News: Sent 1 alert"
     ],
-    "at": "2026-12-04T07:32:24-06:00"
+    "at": "2026-12-04T07:37:30-06:00"
   },
-  "generatedAt": "2026-12-04T07:32:24-06:00"
+  "generatedAt": "2026-12-04T07:37:30-06:00"
 }
