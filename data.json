@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:43:17-06:00",
+  "updatedAt": "2026-12-04T07:48:14-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -466,8 +466,8 @@
           ]
         }
       ],
-      "lastRun": "After-close scan (Dec 3 close): 682 scanned, 219 buy hits, 9 sell warnings (new: MSTR, DXCM, COIN, COF); alert sent.",
-      "lastRunAt": "2026-12-03T15:45:00-06:00",
+      "lastRun": "Pre-market scan (Dec 3 close): 681 scanned, 215 buy hits, 9 sell warnings (new: MSTR, DXCM, COIN, COF, HBAR); brief sent.",
+      "lastRunAt": "2026-12-04T07:48:00-06:00",
       "runTimes": [
         "2026-11-19T15:46:00-06:00",
         "2026-11-20T07:45:00-06:00",
@@ -489,17 +489,18 @@
         "2026-12-02T07:45:00-06:00",
         "2026-12-02T15:45:00-06:00",
         "2026-12-03T07:45:00-06:00",
-        "2026-12-03T15:45:00-06:00"
+        "2026-12-03T15:45:00-06:00",
+        "2026-12-04T07:48:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-04T07:38:00-06:00",
-      "latestFinding": "DXCM -15.9% broke 200-day on 4.3x vol (71.54); MSTR -15.5% (70.96) and COIN -9.9% (97.38) death-cross breakdowns on 2.9-4.6x vol; SPY +0.04%, QQQ +0.89%.",
+      "nextRunAt": "2026-12-07T07:38:00-06:00",
+      "latestFinding": "Top buys: ZEC-USD +22.8% on 2.8x vol (943.50), FFIV +18.1% on 3.4x vol (391.90), BIIB 4.8x vol (308.25); SPY 739.18 sits above 200d, under 50d.",
       "waitingOnYou": [],
-      "runsCompleted": 85,
+      "runsCompleted": 86,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-19T15:46:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-03T15:45:00-06:00",
+      "updatedAt": "2026-12-04T07:48:00-06:00",
       "avatar": {
         "hat": "antenna",
         "head": "#bfe9ff",
@@ -598,7 +599,7 @@
       "waitingOnYou": [],
       "runsCompleted": 506,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-19T11:43:00-06:00",
+      "firstSeenAt": "2026-11-19T12:38:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-04T07:45:00-06:00",
       "avatar": {
@@ -2011,6 +2012,12 @@
   ],
   "feed": [
     {
+      "bot": "technical-analyst",
+      "at": "2026-12-04T07:48:00-06:00",
+      "text": "Pre-market scan (Dec 3 close): 681 scanned, 215 buy hits, 9 sell warnings (new: MSTR, DXCM, COIN, COF, HBAR); brief sent.",
+      "finding": "Top buys: ZEC-USD +22.8% on 2.8x vol (943.50), FFIV +18.1% on 3.4x vol (391.90), BIIB 4.8x vol (308.25); SPY 739.18 sits above 200d, under 50d."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-04T07:45:00-06:00",
       "text": "Sent 1 alert"
@@ -2090,20 +2097,15 @@
       "at": "2026-12-03T12:44:43-06:00",
       "text": "Completed a deal search",
       "finding": "Deals sent privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-03T12:42:00-06:00",
-      "text": "Sent 1 alert"
     }
   ],
   "briefing": {
     "lines": [
       "8 of 8 scheduled bots healthy · 15 items need you · 13 setting up",
       "Next run: Tim · Fundamentals Analyst · Daily trending stocks heads-up, today 8:01 AM CT",
-      "Latest: Phil · Portfolio News: Sent 1 alert"
+      "Latest: Mark · Technical Analyst: Pre-market scan (Dec 3 close): 681 scanned, 215 buy hits, 9 sell warnings (new: MSTR,…"
     ],
-    "at": "2026-12-04T07:43:17-06:00"
+    "at": "2026-12-04T07:48:14-06:00"
   },
-  "generatedAt": "2026-12-04T07:43:17-06:00"
+  "generatedAt": "2026-12-04T07:48:14-06:00"
 }
