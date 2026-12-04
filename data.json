@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T15:40:06-06:00",
+  "updatedAt": "2026-12-04T15:45:21-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -466,8 +466,8 @@
           ]
         }
       ],
-      "lastRun": "Pre-market scan (Dec 3 close): 681 scanned, 215 buy hits, 9 sell warnings (new: MSTR, DXCM, COIN, COF, HBAR); brief sent.",
-      "lastRunAt": "2026-12-04T07:48:00-06:00",
+      "lastRun": "After-close check (Dec 4): 681 scanned, 159 buy hits, 7 sell warnings; QQQ -2.64% alert sent.",
+      "lastRunAt": "2026-12-04T15:50:00-06:00",
       "runTimes": [
         "2026-11-20T07:45:00-06:00",
         "2026-11-20T15:45:00-06:00",
@@ -489,17 +489,18 @@
         "2026-12-02T15:45:00-06:00",
         "2026-12-03T07:45:00-06:00",
         "2026-12-03T15:45:00-06:00",
-        "2026-12-04T07:48:00-06:00"
+        "2026-12-04T07:48:00-06:00",
+        "2026-12-04T15:50:00-06:00"
       ],
       "nextRun": "",
       "nextRunAt": "2026-12-07T07:38:00-06:00",
-      "latestFinding": "Top buys: ZEC-USD +22.8% on 2.8x vol (943.50), FFIV +18.1% on 3.4x vol (391.90), BIIB 4.8x vol (308.25); SPY 739.18 sits above 200d, under 50d.",
+      "latestFinding": "QQQ -2.64% to 654.41, SPY -1.50% to 728.08, IWM -0.33%; FFIV confirmed above 20d on 2.5x vol (395.90); MSTR -9.2% to 64.40.",
       "waitingOnYou": [],
-      "runsCompleted": 86,
+      "runsCompleted": 87,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-20T07:45:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-04T07:48:00-06:00",
+      "updatedAt": "2026-12-04T15:50:00-06:00",
       "avatar": {
         "hat": "antenna",
         "head": "#bfe9ff",
@@ -598,7 +599,7 @@
       "waitingOnYou": [],
       "runsCompleted": 514,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-20T07:36:00-06:00",
+      "firstSeenAt": "2026-11-20T08:44:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-04T15:41:00-06:00",
       "avatar": {
@@ -2011,6 +2012,12 @@
   ],
   "feed": [
     {
+      "bot": "technical-analyst",
+      "at": "2026-12-04T15:50:00-06:00",
+      "text": "After-close check (Dec 4): 681 scanned, 159 buy hits, 7 sell warnings; QQQ -2.64% alert sent.",
+      "finding": "QQQ -2.64% to 654.41, SPY -1.50% to 728.08, IWM -0.33%; FFIV confirmed above 20d on 2.5x vol (395.90); MSTR -9.2% to 64.40."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-04T15:41:00-06:00",
       "text": "Completed a news check",
@@ -2090,21 +2097,15 @@
       "bot": "portfolio-news",
       "at": "2026-12-04T07:45:00-06:00",
       "text": "Sent 1 alert"
-    },
-    {
-      "bot": "va-deal-scout",
-      "at": "2026-12-04T07:43:17-06:00",
-      "text": "Added 18 new deals; 895 deals tracked across TX and OK",
-      "finding": "895 deals tracked"
     }
   ],
   "briefing": {
     "lines": [
       "8 of 8 scheduled bots healthy · 15 items need you · 13 setting up",
       "Next run: Phil · Portfolio News · News check, today 4:35 PM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Latest: Mark · Technical Analyst: After-close check (Dec 4): 681 scanned, 159 buy hits, 7 sell warnings; QQQ -2.64%…"
     ],
-    "at": "2026-12-04T15:40:06-06:00"
+    "at": "2026-12-04T15:45:21-06:00"
   },
-  "generatedAt": "2026-12-04T15:40:06-06:00"
+  "generatedAt": "2026-12-04T15:45:21-06:00"
 }
