@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:48:35-06:00",
+  "updatedAt": "2026-12-03T19:18:47-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -62,13 +62,13 @@
       "Korea Wellness Trip": "Sam",
       "Sleep Affirmations": "Alex",
       "Coach Bot · Girls Basketball": "Ryan",
-      "Survivor Bot · Family Preparedness": "Matt"
+      "Survivor Bot · Family Preparedness": "Matt",
+      "Health Bot": "Nick"
     },
     "looks": {
       "Margo": "girl"
     },
     "pool": [
-      "Nick",
       "Ben",
       "Adam",
       "Luke",
@@ -303,8 +303,8 @@
           ]
         }
       ],
-      "lastRun": "Morning command center refresh: synced 39 bots across 16 zones, built and published the dashboard.",
-      "lastRunAt": "2026-12-03T08:15:26-06:00",
+      "lastRun": "Evening command center refresh: synced 40 bots across 16 zones, built and published the dashboard, and added Health Bot to Command HQ.",
+      "lastRunAt": "2026-12-03T19:18:43-06:00",
       "runTimes": [
         "2026-11-19T19:22:33-06:00",
         "2026-11-20T08:20:10-06:00",
@@ -325,17 +325,18 @@
         "2026-12-01T19:20:04-06:00",
         "2026-12-02T08:20:07-06:00",
         "2026-12-02T19:14:19-06:00",
-        "2026-12-03T08:15:26-06:00"
+        "2026-12-03T08:15:26-06:00",
+        "2026-12-03T19:18:43-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-03T19:10:00-06:00",
-      "latestFinding": "Morning refresh Dec 3: Since last evening, Stock Investing ran its pre-market work. Fundamentals pre-market heads-up: cyber/quantum rally on NSA-CISA AI-encryption warning, crypto selloff, CRM guide miss; 2 of 11 trending names pass (Buy MU, Hold FTNT). MU: Goldman upgrade to Buy; FQ4 revenue +379% YoY to , EPS ; ~4.2x FY27E EPS of ; target (+43% vs premarket). Technical pre-market scan (as-of Dec 2 close): 681 scanned, 191 buy hits, 8 sell warnings (BAC, XRP, XLM new vs Dec 1); brief sent. Top setups MRK 142.72 (SMA20 142.98 test, 2.8x vol), SHOP 142.56, VTV 225.14 at 50-day; sells: LYG, SYF, NVDA, BAC, XRP, ADBE, ETH, XLM. Next Technical after-close check Thu Dec 3, 3:38 PM CT. Latest: Dec 3 Bitcoin fell ~13% in 24h to (miners exposed); Goldman upgraded Micron to Buy; Nvidia -3.6% premarket ahead of Huang Senate hearing. Next Portfolio News check Thu Dec 3, 8:35 AM CT. Investing Buzz Thursday brief Dec 3: futures -1.2 to -1.4% on Anthropic post-quantum encryption paper scare (bitcoin -10-14% to ) and NVDA weakness ahead of Huang's Senate Banking testimony today. CRM -10% AH on weak Q4 guide; SNOW +7-10% on beat/raise; cyber (NET, PANW, CRWD) and quantum names up; AI -17-19%. Unusual spikes: CRM Reddit chatter 1 to 85 (earnings, news-driven); SNOW 5 to 60 (earnings); MSTR 23 to 93 (bitcoin drop on encryption scare); LAES 19 to 72 (+36% Wed, Euronext listing, PQC angle - retail momentum). NVDA up 423 to 550, still #1. MRVL cooled 165 to 35. Next Investing Buzz brief Fri Dec 4, 7:30 AM CT. AI Guide Thursday briefing delivered: OpenAI Dots to ChatGPT Plus and ChatGPTforce, Gemini 4 Live and free Gemini Tasks worldwide, Claude on Apple Watch, Amazon Ergo, Anthropic's training delay, OpenAI's superintelligence limits and the MONITOR Act, the EU deepfake ban, and teen chatbot policy gaps. Latest: Anthropic delays pretraining of its next frontier model to January to strengthen security and alignment (Nov 30). Next AI urgent check Thu Dec 3, 12:50 PM CT. Fairway Daughters is still waiting on feedback on next week's @fairwaydaughters calendar (Dec 7-13, 7 posts, except optional girls mini-me look). Still open: Post N call (fix up to / swap / pause), Pinterest plan OK, shop path. Nothing running, nothing posted or spent. Sports Picks next due Thursday 10:00 AM CT. Trend Scout next report Mon Dec 7, 8:31 AM CT. VA Deal Scout next check Fri Dec 4, 7:42 AM CT. Still waiting on Dennis: Fairway (feedback on Dec 7-13 calendar including OK/no on girls look; Post N fix/swap/pause; Pinterest plan; shop path), Trend Scout (ornaments/Etsy, stockings, batch approvals, photo tees",
+      "nextRunAt": "2026-12-04T08:10:00-06:00",
+      "latestFinding": "Evening refresh Dec 3: Since this morning, Stock Investing finished its after-close work. Fundamentals after-close: Argan new Buy (Q3 rev +64%, target , +19%); MU stays Buy; FTNT cut to Sell after 11% jump; GWRE, PATH, VEEV fell on weak guidance. AGX: Q3 EPS vs est, revenue +64% to , /share cash & investments; ~21x FY28 EPS at AH; risk: backlog down to from . Next Fundamentals heads-up Fri Dec 4, 8:01 AM CT. Technical after-close scan (Dec 3 close): 682 scanned, 219 buy hits, 9 sell warnings (new: MSTR, DXCM, COIN, COF); alert sent. DXCM -15.9% broke 200-day on 4.3x vol (71.54); MSTR -15.5% (70.96) and COIN -9.9% (97.38) death-cross breakdowns on 2.9-4.6x vol; SPY +0.04%, QQQ +0.89%. Next Technical pre-market scan Fri Dec 4, 7:38 AM CT. last check found nothing new big and sent no alerts. Latest: Dec 3 EU preliminarily found Meta in breach of the Digital Services Act over scam ads; Meta fell about 2.9% (European Commission). Next Portfolio News check Fri Dec 4, 7:35 AM CT. Investing Buzz already delivered its Thursday morning brief; next Fri Dec 4, 7:30 AM CT. AI Guide midday urgent safety check: nothing new met the alert bar (BBB AI holiday-shopping scam warnings, FBI fake-investor alert, and Character.AI chat-data sale already covered). Latest: Anthropic delays pretraining of its next frontier model to January to strengthen security and alignment (Nov 30). Next AI urgent check Fri Dec 4, 12:50 PM CT. Fairway Daughters daily post routine Dec 3: no new draft, no repeat reminder (reminded Dec 2). Nothing posted or spent. Still waiting on feedback on next week's @fairwaydaughters calendar (Dec 7-13, including OK/no on the girls mini-me look), the Post N call (fix up to / swap / pause), Pinterest plan OK, and shop path. Sports Picks posted the championship-weekend CFB/NFL card and the UFC Riyadh card (Sat Dec 5). Graded Nov 26-28: 2-3, all 4 parlays lost, -5.2u. Picks: Lions -5, Toledo -7.5, low-value Boise State -17.5, coin-flip Jaguars +3. Running record: 29-19-1, parlays 12-20, ~+44.8u on 81u (~+55% ROI). Next Sports Picks card Thu Dec 10, 10:00 AM CT. nothing was booked. VA Deal Scout next check Fri Dec 4, 7:42 AM CT. Trend Scout next report Mon Dec 7, 8:31 AM CT. Added new teammate Health Bot (id ) to Command HQ; no description or status file yet. Still waiting on Dennis: Fairway (feedback on Dec 7-13 calendar including OK/no on girls look; Post N fix/swap/pause; Pinterest plan; shop path), Travel Agent (pick a trip-plan option on the updated trip plan page), Trend Scout (ornaments/Etsy, stockings, batch approvals, photo tees",
       "waitingOnYou": [],
-      "runsCompleted": 86,
+      "runsCompleted": 87,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-19T19:22:33-06:00",
       "notes": "",
-      "updatedAt": "2026-12-03T08:15:26-06:00",
+      "updatedAt": "2026-12-03T19:18:43-06:00",
       "avatar": {
         "hat": "crown",
         "head": "#c8d3f5",
@@ -597,7 +598,7 @@
       "waitingOnYou": [],
       "runsCompleted": 505,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-19T09:40:00-06:00",
+      "firstSeenAt": "2026-11-19T10:40:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-03T18:45:00-06:00",
       "avatar": {
@@ -1901,6 +1902,34 @@
         "trim": "#f59e0b"
       },
       "minionName": "Matt"
+    },
+    {
+      "id": "health-bot",
+      "name": "Health Bot",
+      "zone": "hq",
+      "className": "Health",
+      "role": "Health Bot teammate. No description set yet.",
+      "status": "Setting up",
+      "schedule": "Not scheduled yet",
+      "routines": "None (works on request)",
+      "slots": [],
+      "lastRun": "No runs yet",
+      "runTimes": [],
+      "nextRun": "On demand",
+      "latestFinding": "No findings yet",
+      "waitingOnYou": [],
+      "runsCompleted": 0,
+      "created": "2026-12-02",
+      "notes": "New teammate found Dec 3; no description or status file yet.",
+      "avatar": {
+        "hat": "beanie",
+        "head": "#ffe0f0",
+        "body": "#d946ef",
+        "accent": "#1f1f1f",
+        "eye": "#ffd447",
+        "trim": "#ffffff"
+      },
+      "minionName": "Nick"
     }
   ],
   "inbox": [
@@ -1982,6 +2011,12 @@
   ],
   "feed": [
     {
+      "bot": "chief-of-staff",
+      "at": "2026-12-03T19:18:43-06:00",
+      "text": "Evening command center refresh: synced 40 bots across 16 zones, built and published the dashboard, and added Health Bot to Command HQ.",
+      "finding": "Evening refresh Dec 3: Since this morning, Stock Investing finished its after-close work. Fundamentals after-close: Argan new Buy (Q3 rev +64%, target , +19%); MU stays Buy; FTNT cut to Sell after 11% jump; GWRE, PATH, VEEV fell on weak guidance. AGX: Q3 EPS vs est, revenue +64% to , /share cash & investments; ~21x FY28 EPS at AH; risk: backlog down to from . Next Fundamentals heads-up Fri Dec 4, 8:01 AM CT. Technical after-close scan (Dec 3 close): 682 scanned, 219 buy hits, 9 sell warnings (new: MSTR, DXCM, COIN, COF); alert sent. DXCM -15.9% broke 200-day on 4.3x vol (71.54); MSTR -15.5% (70.96) and COIN -9.9% (97.38) death-cross breakdowns on 2.9-4.6x vol; SPY +0.04%, QQQ +0.89%. Next Technical pre-market scan Fri Dec 4, 7:38 AM CT. last check found nothing new big and sent no alerts. Latest: Dec 3 EU preliminarily found Meta in breach of the Digital Services Act over scam ads; Meta fell about 2.9% (European Commission). Next Portfolio News check Fri Dec 4, 7:35 AM CT. Investing Buzz already delivered its Thursday morning brief; next Fri Dec 4, 7:30 AM CT. AI Guide midday urgent safety check: nothing new met the alert bar (BBB AI holiday-shopping scam warnings, FBI fake-investor alert, and Character.AI chat-data sale already covered). Latest: Anthropic delays pretraining of its next frontier model to January to strengthen security and alignment (Nov 30). Next AI urgent check Fri Dec 4, 12:50 PM CT. Fairway Daughters daily post routine Dec 3: no new draft, no repeat reminder (reminded Dec 2). Nothing posted or spent. Still waiting on feedback on next week's @fairwaydaughters calendar (Dec 7-13, including OK/no on the girls mini-me look), the Post N call (fix up to / swap / pause), Pinterest plan OK, and shop path. Sports Picks posted the championship-weekend CFB/NFL card and the UFC Riyadh card (Sat Dec 5). Graded Nov 26-28: 2-3, all 4 parlays lost, -5.2u. Picks: Lions -5, Toledo -7.5, low-value Boise State -17.5, coin-flip Jaguars +3. Running record: 29-19-1, parlays 12-20, ~+44.8u on 81u (~+55% ROI). Next Sports Picks card Thu Dec 10, 10:00 AM CT. nothing was booked. VA Deal Scout next check Fri Dec 4, 7:42 AM CT. Trend Scout next report Mon Dec 7, 8:31 AM CT. Added new teammate Health Bot (id ) to Command HQ; no description or status file yet. Still waiting on Dennis: Fairway (feedback on Dec 7-13 calendar including OK/no on girls look; Post N fix/swap/pause; Pinterest plan; shop path), Travel Agent (pick a trip-plan option on the updated trip plan page), Trend Scout (ornaments/Etsy, stockings, batch approvals, photo tees"
+    },
+    {
       "bot": "fundamentals-analyst",
       "at": "2026-12-03T18:58:00-06:00",
       "text": "Dec 3 after-close: Argan new Buy (Q3 rev +64%, my target $401, +19%); MU stays Buy; FTNT cut to Sell after 11% jump; GWRE, PATH, VEEV fell on weak guidance.",
@@ -2061,20 +2096,15 @@
       "at": "2026-12-03T12:11:14-06:00",
       "text": "Completed a deal search",
       "finding": "Deals sent privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-03T11:45:00-06:00",
-      "text": "Sent 1 alert"
     }
   ],
   "briefing": {
     "lines": [
-      "8 of 8 scheduled bots healthy · 15 items need you · 12 setting up",
-      "Next run: Kevin · Chief of Staff · Command center refresh, today 7:10 PM CT",
-      "Latest: Tim · Fundamentals Analyst: Dec 3 after-close: Argan new Buy (Q3 rev +64%, my target $401, +19%); MU stays Buy;…"
+      "7 of 8 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 13 setting up",
+      "Next run: Kevin · Chief of Staff · Japan trip bots quality check, tomorrow 7:00 AM CT",
+      "Latest: Kevin · Chief of Staff: Evening command center refresh: synced 40 bots across 16 zones, built and published…"
     ],
-    "at": "2026-12-03T18:48:35-06:00"
+    "at": "2026-12-03T19:18:47-06:00"
   },
-  "generatedAt": "2026-12-03T18:48:35-06:00"
+  "generatedAt": "2026-12-03T19:18:47-06:00"
 }
