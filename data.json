@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T16:43:56-06:00",
+  "updatedAt": "2026-12-04T17:35:16-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -388,7 +388,6 @@
       "lastRun": "Dec 4 pre-market heads-up: futures sliding on OpenAI revenue-miss report; NVDA, MU, SNDK pass growth bar as Buys, AMD and ORCL Hold; VEEV, PATH, DOCU, S, NBIS, CRWV are hype without the fundamentals.",
       "lastRunAt": "2026-12-04T08:12:00-06:00",
       "runTimes": [
-        "2026-11-20T08:08:00-06:00",
         "2026-11-20T19:00:00-06:00",
         "2026-11-23T08:08:00-06:00",
         "2026-11-23T18:42:00-06:00",
@@ -416,7 +415,7 @@
       "waitingOnYou": [],
       "runsCompleted": 79,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-20T08:08:00-06:00",
+      "firstSeenAt": "2026-11-20T19:00:00-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
       "updatedAt": "2026-12-04T08:12:00-06:00",
       "avatar": {
@@ -559,9 +558,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-04T16:45:00-06:00",
+      "lastRunAt": "2026-12-04T17:37:00-06:00",
       "runTimes": [
-        "2026-12-02T11:40:00-06:00",
         "2026-12-02T12:40:00-06:00",
         "2026-12-02T13:41:00-06:00",
         "2026-12-02T14:46:00-06:00",
@@ -590,17 +588,18 @@
         "2026-12-04T13:44:00-06:00",
         "2026-12-04T14:45:00-06:00",
         "2026-12-04T15:41:00-06:00",
-        "2026-12-04T16:45:00-06:00"
+        "2026-12-04T16:45:00-06:00",
+        "2026-12-04T17:37:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-04T17:35:00-06:00",
+      "nextRunAt": "2026-12-04T18:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 515,
+      "runsCompleted": 516,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-20T08:44:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-04T16:45:00-06:00",
+      "updatedAt": "2026-12-04T17:37:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2012,6 +2011,12 @@
   "feed": [
     {
       "bot": "portfolio-news",
+      "at": "2026-12-04T17:37:00-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2026-12-04T16:45:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
@@ -2091,21 +2096,15 @@
       "at": "2026-12-04T08:12:00-06:00",
       "text": "Dec 4 pre-market heads-up: futures sliding on OpenAI revenue-miss report; NVDA, MU, SNDK pass growth bar as Buys, AMD and ORCL Hold; VEEV, PATH, DOCU, S, NBIS, CRWV are hype without the fundamentals.",
       "finding": "MU: latest quarter revenue +379% and EPS +1,059% YoY; ~4x FY2027 consensus EPS of $174.62 at ~$725 pre-market (); Goldman upgrade to Buy, $1,100 target."
-    },
-    {
-      "bot": "technical-analyst",
-      "at": "2026-12-04T07:48:00-06:00",
-      "text": "Pre-market scan (Dec 3 close): 681 scanned, 215 buy hits, 9 sell warnings (new: MSTR, DXCM, COIN, COF, HBAR); brief sent.",
-      "finding": "Top buys: ZEC-USD +22.8% on 2.8x vol (943.50), FFIV +18.1% on 3.4x vol (391.90), BIIB 4.8x vol (308.25); SPY 739.18 sits above 200d, under 50d."
     }
   ],
   "briefing": {
     "lines": [
       "8 of 8 scheduled bots healthy · 15 items need you · 13 setting up",
-      "Next run: Phil · Portfolio News · News check, today 5:35 PM CT",
+      "Next run: Kevin · Chief of Staff · Fairway Daughters daily check, today 6:00 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-04T16:43:56-06:00"
+    "at": "2026-12-04T17:35:16-06:00"
   },
-  "generatedAt": "2026-12-04T16:43:56-06:00"
+  "generatedAt": "2026-12-04T17:35:16-06:00"
 }
