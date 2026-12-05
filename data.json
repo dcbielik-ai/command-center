@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T18:36:52-06:00",
+  "updatedAt": "2026-12-04T18:50:54-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -384,8 +384,8 @@
           ]
         }
       ],
-      "lastRun": "Dec 4 pre-market heads-up: futures sliding on OpenAI revenue-miss report; NVDA, MU, SNDK pass growth bar as Buys, AMD and ORCL Hold; VEEV, PATH, DOCU, S, NBIS, CRWV are hype without the fundamentals.",
-      "lastRunAt": "2026-12-04T08:12:00-06:00",
+      "lastRun": "Dec 4 after-close brief: AI sell-off (Nasdaq -2.37%). CRDO Buy (+46% to my $149), MRVL borderline Buy, GWRE cut to Hold on guidance cut; S, IOT, DOCU, MU Hold; red flags NVDA (late 10-Q, control weakness), ORCL, FRHC (SEC fraud charges, Sell).",
+      "lastRunAt": "2026-12-04T18:55:00-06:00",
       "runTimes": [
         "2026-11-20T19:00:00-06:00",
         "2026-11-23T08:08:00-06:00",
@@ -406,17 +406,18 @@
         "2026-12-02T18:55:00-06:00",
         "2026-12-03T08:09:47-06:00",
         "2026-12-03T18:58:00-06:00",
-        "2026-12-04T08:12:00-06:00"
+        "2026-12-04T08:12:00-06:00",
+        "2026-12-04T18:55:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-04T18:40:00-06:00",
-      "latestFinding": "MU: latest quarter revenue +379% and EPS +1,059% YoY; ~4x FY2027 consensus EPS of $174.62 at ~$725 pre-market (); Goldman upgrade to Buy, $1,100 target.",
+      "nextRunAt": "2026-12-07T08:01:00-06:00",
+      "latestFinding": "NVDA filed NT 10-Q citing board probe of CEO and an ineffective control environment; stock -7.8% to $138.81, -3.5% after hours (SEC NT 10-Q, Reuters).",
       "waitingOnYou": [],
-      "runsCompleted": 79,
+      "runsCompleted": 80,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-20T19:00:00-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
-      "updatedAt": "2026-12-04T08:12:00-06:00",
+      "updatedAt": "2026-12-04T18:55:00-06:00",
       "avatar": {
         "hat": "mortarboard",
         "head": "#b9f5d0",
@@ -596,7 +597,7 @@
       "waitingOnYou": [],
       "runsCompleted": 517,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-20T08:44:00-06:00",
+      "firstSeenAt": "2026-11-20T09:45:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-04T18:38:00-06:00",
       "avatar": {
@@ -2009,6 +2010,12 @@
   ],
   "feed": [
     {
+      "bot": "fundamentals-analyst",
+      "at": "2026-12-04T18:55:00-06:00",
+      "text": "Dec 4 after-close brief: AI sell-off (Nasdaq -2.37%). CRDO Buy (+46% to my $149), MRVL borderline Buy, GWRE cut to Hold on guidance cut; S, IOT, DOCU, MU Hold; red flags NVDA (late 10-Q, control weakness), ORCL, FRHC (SEC fraud charges, Sell).",
+      "finding": "NVDA filed NT 10-Q citing board probe of CEO and an ineffective control environment; stock -7.8% to $138.81, -3.5% after hours (SEC NT 10-Q, Reuters)."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-04T18:38:00-06:00",
       "text": "Completed a news check",
@@ -2089,21 +2096,15 @@
       "at": "2026-12-04T08:50:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "chief-of-staff",
-      "at": "2026-12-04T08:20:58-06:00",
-      "text": "Morning command center refresh: synced 40 bots across 16 zones, built and published the dashboard. No new teammates.",
-      "finding": "Morning refresh Dec 4: Since last evening, Stock Investing and Real Estate ran their morning work. Fundamentals pre-market heads-up: futures sliding on an OpenAI revenue-miss report; NVDA, MU, SNDK pass the growth bar as Buys; AMD and ORCL Hold; VEEV, PATH, DOCU, S, NBIS, CRWV are hype without the fundamentals. MU: latest quarter revenue +379% and EPS +1,059% YoY; ~4x FY2027 consensus EPS of at pre-market ; Goldman upgrade to Buy, target. Next Fundamentals after-close brief Fri Dec 4, 6:40 PM CT. Technical pre-market scan (Dec 3 close): 681 scanned, 215 buy hits, 9 sell warnings (new: MSTR, DXCM, COIN, COF, HBAR); brief sent. Top buys: ZEC-USD +22.8% on 2.8x vol (943.50), FFIV +18.1% on 3.4x vol (391.90), BIIB 4.8x vol (308.25); SPY 739.18 sits above 200d, under 50d. Next Technical pre-market scan Mon Dec 7, 7:38 AM CT. Latest: Dec 4 report that OpenAI is ~20% below its Q4 revenue target hit AI stocks premarket: NVDA about -4.5%, AMD about -5%, IREN -5-8% (Yahoo Finance/). Next Portfolio News check Fri Dec 4, 8:35 AM CT. Investing Buzz Friday brief: Nasdaq-100 futures -1.7 to -1.9%, S&P -0.5 to -0.7%, Dow flat after a WSJ report OpenAI missed internal Q4 revenue targets ( run rate, flat vs 2 months ago). NVDA/AMD/MU -3 to -5% premarket; neoclouds CRWV/NBIS/IREN -6 to -8%; SentinelOne +10-12% on earnings. November jobs report 7:30 AM CT (consensus ~80K). Unusual spikes: SNDK Reddit chatter 37 to 114 (+12.3% Thu on Goldman/NAND supply, news-driven); NVDA 536 to 735 (Huang Senate grilling + OpenAI report); AMD 55 to 94; NBIS 23 to 44; CRWD 13 to 28 and META 12 to 26. SPCX 17 to 35 ahead of Dec 8 lockup expiry. WSB mood bearish -0.42. Next Investing Buzz brief Sun Dec 6, 7:30 AM CT. VA Deal Scout 3-day check: all 8 Zillow keyword searches loaded with no bot check (312 cards, 100 new); added 18 VA assumable rows and logged 5 price changes (895 rows tracked). New VA assumables at 2.25% (Norman OK and Converse TX), 2.37% (Quinlan TX) and 2.75% (Corpus Christi TX, rough gap); 2.37% Flower Mound TX cut ; a 4.5% Montgomery TX home has a rough gap. Next VA Deal Scout check Mon Dec 7, 7:42 AM CT. No new teammate bots since last evening's refresh (still 40 bots across 16 zones). No scheduled bot was missing a status file or stale beyond two days. AI Guide next urgent check Fri Dec 4, 12:50 PM CT. Trend Scout next report Mon Dec 7, 8:31 AM CT. Sports Picks next card Thu Dec 10, 10:00 AM CT. Still waiting on Dennis: Fairway (feedback on Dec 7-13 calendar including OK/no on girls look; Post N fix/swap/pause; Pinterest plan; shop path), Travel Agent (pick a trip-plan option on the updated trip plan page), Trend Scout (ornaments/Etsy, stockings, batch approvals, photo tees"
     }
   ],
   "briefing": {
     "lines": [
       "8 of 8 scheduled bots healthy · 15 items need you · 13 setting up",
-      "Next run: Tim · Fundamentals Analyst · After-close fundamentals brief, today 6:40 PM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Next run: Kevin · Chief of Staff · Command center refresh, today 7:10 PM CT",
+      "Latest: Tim · Fundamentals Analyst: Dec 4 after-close brief: AI sell-off (Nasdaq -2.37%). CRDO Buy (+46% to my $149), MRVL…"
     ],
-    "at": "2026-12-04T18:36:52-06:00"
+    "at": "2026-12-04T18:50:54-06:00"
   },
-  "generatedAt": "2026-12-04T18:36:52-06:00"
+  "generatedAt": "2026-12-04T18:50:54-06:00"
 }
