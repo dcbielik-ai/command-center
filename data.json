@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:35:16-06:00",
+  "updatedAt": "2026-12-04T18:36:52-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -306,7 +306,6 @@
       "lastRun": "Morning command center refresh: synced 40 bots across 16 zones, built and published the dashboard. No new teammates.",
       "lastRunAt": "2026-12-04T08:20:58-06:00",
       "runTimes": [
-        "2026-11-20T08:20:10-06:00",
         "2026-11-20T19:15:20-06:00",
         "2026-11-23T08:16:30-06:00",
         "2026-11-23T19:16:13-06:00",
@@ -334,7 +333,7 @@
       "waitingOnYou": [],
       "runsCompleted": 88,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-20T08:20:10-06:00",
+      "firstSeenAt": "2026-11-20T19:15:20-06:00",
       "notes": "",
       "updatedAt": "2026-12-04T08:20:58-06:00",
       "avatar": {
@@ -558,9 +557,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-04T17:37:00-06:00",
+      "lastRunAt": "2026-12-04T18:38:00-06:00",
       "runTimes": [
-        "2026-12-02T12:40:00-06:00",
         "2026-12-02T13:41:00-06:00",
         "2026-12-02T14:46:00-06:00",
         "2026-12-02T15:46:00-06:00",
@@ -589,17 +587,18 @@
         "2026-12-04T14:45:00-06:00",
         "2026-12-04T15:41:00-06:00",
         "2026-12-04T16:45:00-06:00",
-        "2026-12-04T17:37:00-06:00"
+        "2026-12-04T17:37:00-06:00",
+        "2026-12-04T18:38:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-04T18:35:00-06:00",
+      "nextRunAt": "2026-12-07T07:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 516,
+      "runsCompleted": 517,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-20T08:44:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-04T17:37:00-06:00",
+      "updatedAt": "2026-12-04T18:38:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2011,6 +2010,12 @@
   "feed": [
     {
       "bot": "portfolio-news",
+      "at": "2026-12-04T18:38:00-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2026-12-04T17:37:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
@@ -2090,21 +2095,15 @@
       "at": "2026-12-04T08:20:58-06:00",
       "text": "Morning command center refresh: synced 40 bots across 16 zones, built and published the dashboard. No new teammates.",
       "finding": "Morning refresh Dec 4: Since last evening, Stock Investing and Real Estate ran their morning work. Fundamentals pre-market heads-up: futures sliding on an OpenAI revenue-miss report; NVDA, MU, SNDK pass the growth bar as Buys; AMD and ORCL Hold; VEEV, PATH, DOCU, S, NBIS, CRWV are hype without the fundamentals. MU: latest quarter revenue +379% and EPS +1,059% YoY; ~4x FY2027 consensus EPS of at pre-market ; Goldman upgrade to Buy, target. Next Fundamentals after-close brief Fri Dec 4, 6:40 PM CT. Technical pre-market scan (Dec 3 close): 681 scanned, 215 buy hits, 9 sell warnings (new: MSTR, DXCM, COIN, COF, HBAR); brief sent. Top buys: ZEC-USD +22.8% on 2.8x vol (943.50), FFIV +18.1% on 3.4x vol (391.90), BIIB 4.8x vol (308.25); SPY 739.18 sits above 200d, under 50d. Next Technical pre-market scan Mon Dec 7, 7:38 AM CT. Latest: Dec 4 report that OpenAI is ~20% below its Q4 revenue target hit AI stocks premarket: NVDA about -4.5%, AMD about -5%, IREN -5-8% (Yahoo Finance/). Next Portfolio News check Fri Dec 4, 8:35 AM CT. Investing Buzz Friday brief: Nasdaq-100 futures -1.7 to -1.9%, S&P -0.5 to -0.7%, Dow flat after a WSJ report OpenAI missed internal Q4 revenue targets ( run rate, flat vs 2 months ago). NVDA/AMD/MU -3 to -5% premarket; neoclouds CRWV/NBIS/IREN -6 to -8%; SentinelOne +10-12% on earnings. November jobs report 7:30 AM CT (consensus ~80K). Unusual spikes: SNDK Reddit chatter 37 to 114 (+12.3% Thu on Goldman/NAND supply, news-driven); NVDA 536 to 735 (Huang Senate grilling + OpenAI report); AMD 55 to 94; NBIS 23 to 44; CRWD 13 to 28 and META 12 to 26. SPCX 17 to 35 ahead of Dec 8 lockup expiry. WSB mood bearish -0.42. Next Investing Buzz brief Sun Dec 6, 7:30 AM CT. VA Deal Scout 3-day check: all 8 Zillow keyword searches loaded with no bot check (312 cards, 100 new); added 18 VA assumable rows and logged 5 price changes (895 rows tracked). New VA assumables at 2.25% (Norman OK and Converse TX), 2.37% (Quinlan TX) and 2.75% (Corpus Christi TX, rough gap); 2.37% Flower Mound TX cut ; a 4.5% Montgomery TX home has a rough gap. Next VA Deal Scout check Mon Dec 7, 7:42 AM CT. No new teammate bots since last evening's refresh (still 40 bots across 16 zones). No scheduled bot was missing a status file or stale beyond two days. AI Guide next urgent check Fri Dec 4, 12:50 PM CT. Trend Scout next report Mon Dec 7, 8:31 AM CT. Sports Picks next card Thu Dec 10, 10:00 AM CT. Still waiting on Dennis: Fairway (feedback on Dec 7-13 calendar including OK/no on girls look; Post N fix/swap/pause; Pinterest plan; shop path), Travel Agent (pick a trip-plan option on the updated trip plan page), Trend Scout (ornaments/Etsy, stockings, batch approvals, photo tees"
-    },
-    {
-      "bot": "fundamentals-analyst",
-      "at": "2026-12-04T08:12:00-06:00",
-      "text": "Dec 4 pre-market heads-up: futures sliding on OpenAI revenue-miss report; NVDA, MU, SNDK pass growth bar as Buys, AMD and ORCL Hold; VEEV, PATH, DOCU, S, NBIS, CRWV are hype without the fundamentals.",
-      "finding": "MU: latest quarter revenue +379% and EPS +1,059% YoY; ~4x FY2027 consensus EPS of $174.62 at ~$725 pre-market (); Goldman upgrade to Buy, $1,100 target."
     }
   ],
   "briefing": {
     "lines": [
       "8 of 8 scheduled bots healthy · 15 items need you · 13 setting up",
-      "Next run: Kevin · Chief of Staff · Fairway Daughters daily check, today 6:00 PM CT",
+      "Next run: Tim · Fundamentals Analyst · After-close fundamentals brief, today 6:40 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-04T17:35:16-06:00"
+    "at": "2026-12-04T18:36:52-06:00"
   },
-  "generatedAt": "2026-12-04T17:35:16-06:00"
+  "generatedAt": "2026-12-04T18:36:52-06:00"
 }
