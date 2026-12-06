@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:40:57-06:00",
+  "updatedAt": "2026-12-06T09:24:14-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -598,7 +598,7 @@
       "waitingOnYou": [],
       "runsCompleted": 517,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-20T12:43:00-06:00",
+      "firstSeenAt": "2026-11-20T13:38:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-04T18:38:00-06:00",
       "avatar": {
@@ -985,9 +985,8 @@
       "routines": "Not confirmed yet",
       "slots": [],
       "lastRun": "Working on brand designs",
-      "lastRunAt": "2026-12-05T09:16:00-06:00",
+      "lastRunAt": "2026-12-06T09:24:00-06:00",
       "runTimes": [
-        "2026-11-21T09:18:03.271894-06:00",
         "2026-11-22T09:23:00-06:00",
         "2026-11-23T09:24:00-06:00",
         "2026-11-23T10:25:00-06:00",
@@ -1016,7 +1015,8 @@
         "2026-12-02T09:58:00-06:00",
         "2026-12-03T09:25:00-06:00",
         "2026-12-04T09:20:00-06:00",
-        "2026-12-05T09:16:00-06:00"
+        "2026-12-05T09:16:00-06:00",
+        "2026-12-06T09:24:00-06:00"
       ],
       "nextRun": "Not scheduled yet",
       "latestFinding": "Details stay private until launch",
@@ -1024,11 +1024,11 @@
         "Waiting on Dennis"
       ],
       "waitingSince": "2026-11-12T20:08:31.768959-06:00",
-      "runsCompleted": 64,
+      "runsCompleted": 65,
       "created": "2026-10-07",
       "firstSeenAt": "2026-11-21T09:18:03.271894-06:00",
       "notes": "",
-      "updatedAt": "2026-12-05T09:16:00-06:00",
+      "updatedAt": "2026-12-06T09:24:00-06:00",
       "avatar": {
         "hat": "visor",
         "head": "#ffe6ee",
@@ -2013,6 +2013,12 @@
   ],
   "feed": [
     {
+      "bot": "fairway-daughters",
+      "at": "2026-12-06T09:24:00-06:00",
+      "text": "Working on brand designs",
+      "finding": "Details stay private until launch"
+    },
+    {
       "bot": "investing-buzz",
       "at": "2026-12-06T07:34:00-06:00",
       "text": "Sunday brief Dec 6. Fri close: S&P -1.47% (7,297), Nasdaq -2.37%, Dow -0.77% on surprise -6K November payrolls + AI selloff (~$1T erased). NVDA -7.8%, AMD/AVGO ~-8%, MSTR -9.2% as BTC . Nvidia filed late-10-Q notice citing material weaknesses in internal controls. Futures reopen 5 PM CT; 23/5 stock trading starts 8 PM CT tonight. Week: Fed (25bp hike expected) Wed, AVGO/ADBE Wed PM, CPI Thu, LULU Tue PM, govt funding deadline Fri.",
@@ -2094,21 +2100,15 @@
       "at": "2026-12-04T12:40:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-04T11:46:00-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 8 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 13 setting up",
       "Next run: John · AI Guide · Scam watch, today 12:50 PM CT",
-      "Latest: Norbert · Investing Buzz: Sunday brief Dec 6. Fri close: S&P -1.47% (7,297), Nasdaq -2.37%, Dow -0.77% on…"
+      "Latest: Margo · Fairway Daughters: Working on brand designs"
     ],
-    "at": "2026-12-06T07:40:57-06:00"
+    "at": "2026-12-06T09:24:14-06:00"
   },
-  "generatedAt": "2026-12-06T07:40:57-06:00"
+  "generatedAt": "2026-12-06T09:24:14-06:00"
 }
