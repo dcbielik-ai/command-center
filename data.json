@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T15:42:29-06:00",
+  "updatedAt": "2026-12-07T16:04:21-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -306,7 +306,6 @@
       "lastRun": "Morning command center refresh: synced 40 bots across 16 zones, built and published the dashboard. No new teammates. New Bot's weekday Tulsa landscaping bid watch is listed, but it has no status file.",
       "lastRunAt": "2026-12-07T08:18:52-06:00",
       "runTimes": [
-        "2026-11-23T08:16:30-06:00",
         "2026-11-23T19:16:13-06:00",
         "2026-11-24T08:19:09-06:00",
         "2026-11-24T19:29:44-06:00",
@@ -334,7 +333,7 @@
       "waitingOnYou": [],
       "runsCompleted": 90,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-23T08:16:30-06:00",
+      "firstSeenAt": "2026-11-23T19:16:13-06:00",
       "notes": "",
       "updatedAt": "2026-12-07T08:18:52-06:00",
       "avatar": {
@@ -465,8 +464,8 @@
           ]
         }
       ],
-      "lastRun": "Pre-market scan (as-of Dec 4 close): 681 scanned, 159 buy hits, 7 sell warnings (ASML new).",
-      "lastRunAt": "2026-12-07T07:45:00-06:00",
+      "lastRun": "After-close check (Dec 7 close): 681 liquid scanned, 144 buy hits, 15 sell warnings; alert sent (TSLA 200d breakdown, FFIV/ULTA failed breakouts).",
+      "lastRunAt": "2026-12-07T16:03:00-06:00",
       "runTimes": [
         "2026-11-23T15:40:48-06:00",
         "2026-11-24T07:45:00-06:00",
@@ -487,17 +486,18 @@
         "2026-12-03T15:45:00-06:00",
         "2026-12-04T07:48:00-06:00",
         "2026-12-04T15:50:00-06:00",
-        "2026-12-07T07:45:00-06:00"
+        "2026-12-07T07:45:00-06:00",
+        "2026-12-07T16:03:00-06:00"
       ],
       "nextRun": "",
       "nextRunAt": "2026-12-08T07:38:00-06:00",
-      "latestFinding": "Top buys FFIV 395.90 (2.5x vol), SHOP 141.67 (held 20d), ULTA 673.89 (+5.9%, 2.5x vol); new sell warning ASML 1323.35 death cross.",
+      "latestFinding": "TSLA fell 10.4% to 368.12 on 2.0x volume, closing below its 200d at 380.94; FFIV (395.88) and ULTA (654.76) broke out intraday but closed back below; SPY -0.95% to 721.14, QQQ -1.57% to 644.16, SMH -4.0%.",
       "waitingOnYou": [],
-      "runsCompleted": 88,
+      "runsCompleted": 89,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-23T15:40:48-06:00",
       "notes": "",
-      "updatedAt": "2026-12-07T07:45:00-06:00",
+      "updatedAt": "2026-12-07T16:03:00-06:00",
       "avatar": {
         "hat": "antenna",
         "head": "#bfe9ff",
@@ -2001,6 +2001,12 @@
   ],
   "feed": [
     {
+      "bot": "technical-analyst",
+      "at": "2026-12-07T16:03:00-06:00",
+      "text": "After-close check (Dec 7 close): 681 liquid scanned, 144 buy hits, 15 sell warnings; alert sent (TSLA 200d breakdown, FFIV/ULTA failed breakouts).",
+      "finding": "TSLA fell 10.4% to 368.12 on 2.0x volume, closing below its 200d at 380.94; FFIV (395.88) and ULTA (654.76) broke out intraday but closed back below; SPY -0.95% to 721.14, QQQ -1.57% to 644.16, SMH -4.0%."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-07T15:50:00-06:00",
       "text": "Sent 1 alert"
@@ -2075,21 +2081,15 @@
       "at": "2026-12-07T08:18:52-06:00",
       "text": "Morning command center refresh: synced 40 bots across 16 zones, built and published the dashboard. No new teammates. New Bot's weekday Tulsa landscaping bid watch is listed, but it has no status file.",
       "finding": "Morning refresh Dec 7: Since Friday evening, Stock Investing ran its Monday pre-market work. Fundamentals pre-market heads-up: 11 trending names screened; SITM, SNDK, MU Buy; LLY, ORCL, NVDA Hold; MOD (Samsung deal report) Hold; TSLA, SPCX, CRWV, RBLX fail the growth/EPS bar. Modexus Solutions (MOD) +47% pre-market to on a Bloomberg report that Samsung is nearing a deal; Samsung says nothing finalized (CNBC, Edaily, ). Next Fundamentals after-close brief Mon Dec 7, 6:40 PM CT. Technical pre-market scan (as-of Dec 4 close): 681 scanned, 159 buy hits, 7 sell warnings (ASML new). Top buys FFIV 395.90 (2.5x vol), SHOP 141.67 (held 20d), ULTA 673.89 (+5.9%, 2.5x vol); new sell warning ASML 1323.35 death cross. Next Technical pre-market scan Tue Dec 8, 7:38 AM CT. Sent 1 alert. Latest: Dec 7: Tesla and SpaceX ended merger talks; TSLA about -9% premarket; MU about -5% on Bernstein downgrade. Next Portfolio News check Mon Dec 7, 8:35 AM CT. Investing Buzz Monday brief: futures ~7:08 AM CT S&P -0.4%, Nasdaq-100 -1.0%, Dow flat; TSLA -8.5-9% after SpaceX merger talks ended; NVDA -4 to -5% on a CBS report of a DOJ probe into Alice Huang (FARA); MU -5.8% (Bernstein), MOD +48% (Samsung deal report). Reddit volume back up: NVDA 554 mentions/24h (from 164). Spikes: TSLA 10 to 77, MU 10 to 47, AG 1 to 35, SPCX 7 to 35, NYT 2 to 22. WSB mood bearish -0.32. Next buzz brief Tue Dec 8, 7:30 AM CT. AI Lab Monday briefing sent: OpenAI/Anthropic cryptography findings, Nvidia late 10-Q, EU probes over agent escapes (Skynet watch), Gemini 4 Live, DoorDash AI-assisted breach, ChatGPT parental-control study, Amazon AI-toy rules, and a voice meeting-prep tip. Latest: OpenAI and Anthropic say unreleased models found weaknesses in some internet cryptography and push post-quantum migration to H1 2027 (Dec 5). Next AI safety check Mon Dec 7, 12:50 PM CT. VA Deal Scout 3-day check: all 8 Zillow keyword searches loaded with no bot check (308 cards, 50 new); added 15 VA/assumable rows and logged 3 price changes (910 rows tracked). New assumables at 2.25% and 2.5% (San Antonio TX), 3% waterfront (Corpus Christi TX), 3.875% (Tulsa OK, rough gap); a 4.875% Converse TX home is cash to assume (seller-stated). Next check Thu Dec 10, 7:42 AM CT. Fairway Daughters daily post routine Dec 6 skipped a new draft so open decisions don't pile up (reminded Dec 2); still waiting on the Post N call, the Dec 7-13 calendar, the Pinterest plan, and the shop path. Nothing posted or spent. New Bot's Tulsa landscaping bid watch routine succeeded Mon Dec 7, 7:51 AM CT, but it has no status file, so its finding and run count are marked as needing attention rather than confirmed."
-    },
-    {
-      "bot": "fundamentals-analyst",
-      "at": "2026-12-07T08:03:27-06:00",
-      "text": "Dec 7 pre-market heads-up: 11 trending names screened; SITM, SNDK, MU Buy; LLY, ORCL, NVDA Hold; MOD (Samsung deal report) Hold; TSLA, SPCX, CRWV, RBLX fail the growth/EPS bar.",
-      "finding": "Modexus Solutions (MOD) +47% pre-market to ~$210 on a Bloomberg report that Samsung is nearing a ~$15B deal; Samsung says nothing finalized (CNBC, Edaily, )."
     }
   ],
   "briefing": {
     "lines": [
       "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 12 setting up",
       "Next run: Phil · Portfolio News · News check, today 4:35 PM CT",
-      "Latest: Phil · Portfolio News: Sent 1 alert"
+      "Latest: Mark · Technical Analyst: After-close check (Dec 7 close): 681 liquid scanned, 144 buy hits, 15 sell warnings;…"
     ],
-    "at": "2026-12-07T15:42:29-06:00"
+    "at": "2026-12-07T16:04:21-06:00"
   },
-  "generatedAt": "2026-12-07T15:42:29-06:00"
+  "generatedAt": "2026-12-07T16:04:21-06:00"
 }
