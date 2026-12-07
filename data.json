@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:43:12-06:00",
+  "updatedAt": "2026-12-07T07:54:42-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -598,7 +598,7 @@
       "waitingOnYou": [],
       "runsCompleted": 518,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-20T16:45:00-06:00",
+      "firstSeenAt": "2026-11-20T17:40:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-07T07:45:00-06:00",
       "avatar": {
@@ -894,8 +894,8 @@
           ]
         }
       ],
-      "lastRun": "Sent a safety alert",
-      "lastRunAt": "2026-12-06T12:59:00-06:00",
+      "lastRun": "Sent an AI briefing",
+      "lastRunAt": "2026-12-07T07:58:00-06:00",
       "runTimes": [
         "2026-11-21T12:56:00-06:00",
         "2026-11-22T12:52:00-06:00",
@@ -917,17 +917,18 @@
         "2026-12-03T12:56:00-06:00",
         "2026-12-04T13:02:00-06:00",
         "2026-12-05T12:57:00-06:00",
-        "2026-12-06T12:59:00-06:00"
+        "2026-12-06T12:59:00-06:00",
+        "2026-12-07T07:58:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-07T07:50:00-06:00",
-      "latestFinding": "Safety details shared privately",
+      "nextRunAt": "2026-12-07T12:50:00-06:00",
+      "latestFinding": "Briefing delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 78,
+      "runsCompleted": 79,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-21T12:56:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-06T12:59:00-06:00",
+      "updatedAt": "2026-12-07T07:58:00-06:00",
       "avatar": {
         "hat": "dish",
         "head": "#dfe6ff",
@@ -2015,6 +2016,12 @@
   ],
   "feed": [
     {
+      "bot": "ai-guide",
+      "at": "2026-12-07T07:58:00-06:00",
+      "text": "Sent an AI briefing",
+      "finding": "Briefing delivered privately"
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-07T07:45:00-06:00",
       "text": "Sent 1 alert"
@@ -2096,21 +2103,15 @@
       "at": "2026-12-04T16:45:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "technical-analyst",
-      "at": "2026-12-04T15:50:00-06:00",
-      "text": "After-close check (Dec 4): 681 scanned, 159 buy hits, 7 sell warnings; QQQ -2.64% alert sent.",
-      "finding": "QQQ -2.64% to 654.41, SPY -1.50% to 728.08, IWM -0.33%; FFIV confirmed above 20d on 2.5x vol (395.90); MSTR -9.2% to 64.40."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 8 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 13 setting up",
-      "Next run: John · AI Guide · AI briefing, today 7:50 AM CT",
-      "Latest: Phil · Portfolio News: Sent 1 alert"
+      "Next run: Tim · Fundamentals Analyst · Daily trending stocks heads-up, today 8:01 AM CT",
+      "Latest: John · AI Guide: Sent an AI briefing"
     ],
-    "at": "2026-12-07T07:43:12-06:00"
+    "at": "2026-12-07T07:54:42-06:00"
   },
-  "generatedAt": "2026-12-07T07:43:12-06:00"
+  "generatedAt": "2026-12-07T07:54:42-06:00"
 }
