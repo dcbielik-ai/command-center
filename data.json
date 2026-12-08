@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:31:07-06:00",
+  "updatedAt": "2026-12-08T07:43:52-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -466,8 +466,8 @@
           ]
         }
       ],
-      "lastRun": "After-close check (Dec 7 close): 681 liquid scanned, 144 buy hits, 15 sell warnings; alert sent (TSLA 200d breakdown, FFIV/ULTA failed breakouts).",
-      "lastRunAt": "2026-12-07T16:03:00-06:00",
+      "lastRun": "Pre-market scan (Dec 7 close): 681 liquid scanned, 143 buy hits, 16 sell warnings; brief sent (top: DG, PNW, ESS, DRI, VRTX).",
+      "lastRunAt": "2026-12-08T07:43:52-06:00",
       "runTimes": [
         "2026-11-23T15:40:48-06:00",
         "2026-11-24T07:45:00-06:00",
@@ -489,17 +489,18 @@
         "2026-12-04T07:48:00-06:00",
         "2026-12-04T15:50:00-06:00",
         "2026-12-07T07:45:00-06:00",
-        "2026-12-07T16:03:00-06:00"
+        "2026-12-07T16:03:00-06:00",
+        "2026-12-08T07:43:52-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-08T07:38:00-06:00",
-      "latestFinding": "TSLA fell 10.4% to 368.12 on 2.0x volume, closing below its 200d at 380.94; FFIV (395.88) and ULTA (654.76) broke out intraday but closed back below; SPY -0.95% to 721.14, QQQ -1.57% to 644.16, SMH -4.0%.",
+      "nextRunAt": "2026-12-08T15:38:00-06:00",
+      "latestFinding": "SPY -0.95% to 721.14 and QQQ -1.57% to 644.16, both under their 20d and 200d; VIX 23.26; HBAR (0.0491) newly on the confirmed sell list, 16 total.",
       "waitingOnYou": [],
-      "runsCompleted": 89,
+      "runsCompleted": 90,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-23T15:40:48-06:00",
       "notes": "",
-      "updatedAt": "2026-12-07T16:03:00-06:00",
+      "updatedAt": "2026-12-08T07:43:52-06:00",
       "avatar": {
         "hat": "antenna",
         "head": "#bfe9ff",
@@ -598,7 +599,7 @@
       "waitingOnYou": [],
       "runsCompleted": 529,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-23T12:37:00-06:00",
+      "firstSeenAt": "2026-11-23T13:37:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-07T18:46:35-06:00",
       "avatar": {
@@ -2002,6 +2003,12 @@
   ],
   "feed": [
     {
+      "bot": "technical-analyst",
+      "at": "2026-12-08T07:43:52-06:00",
+      "text": "Pre-market scan (Dec 7 close): 681 liquid scanned, 143 buy hits, 16 sell warnings; brief sent (top: DG, PNW, ESS, DRI, VRTX).",
+      "finding": "SPY -0.95% to 721.14 and QQQ -1.57% to 644.16, both under their 20d and 200d; VIX 23.26; HBAR (0.0491) newly on the confirmed sell list, 16 total."
+    },
+    {
       "bot": "investing-buzz",
       "at": "2026-12-08T07:30:00-06:00",
       "text": "Tuesday brief Dec 8. Mon close: S&P -1.0% (7,222), Nasdaq -1.5%, Dow -0.7%; TSLA -10.4% (SpaceX merger off), NVDA -5.7% (4-day loss >16%). Futures Tue: S&P +0.4%, Nasdaq-100 +0.7%; NVDA +2.4% premarket, chips bouncing. Movers: USANA +18%, Cogent -20% (FDA REMS), Toll Brothers -9%. Fed decision Wed (25bp hike priced), Huang testimony Dec 10, AVGO/CPI Thu, ORCL Dec 14.",
@@ -2079,20 +2086,15 @@
       "bot": "portfolio-news",
       "at": "2026-12-07T11:48:00-06:00",
       "text": "Sent 1 alert"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-07T10:46:00-06:00",
-      "text": "Sent 1 alert"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 12 setting up",
-      "Next run: Phil · Portfolio News · News check, today 7:35 AM CT",
-      "Latest: Norbert · Investing Buzz: Tuesday brief Dec 8. Mon close: S&P -1.0% (7,222), Nasdaq -1.5%, Dow -0.7%; TSLA…"
+      "Next run: Tim · Fundamentals Analyst · Daily trending stocks heads-up, today 8:01 AM CT",
+      "Latest: Mark · Technical Analyst: Pre-market scan (Dec 7 close): 681 liquid scanned, 143 buy hits, 16 sell warnings;…"
     ],
-    "at": "2026-12-08T07:31:07-06:00"
+    "at": "2026-12-08T07:43:52-06:00"
   },
-  "generatedAt": "2026-12-08T07:31:07-06:00"
+  "generatedAt": "2026-12-08T07:43:52-06:00"
 }
