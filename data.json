@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:15:17-06:00",
+  "updatedAt": "2026-12-08T08:44:54-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -471,7 +471,6 @@
       "lastRun": "Pre-market scan (Dec 7 close): 681 liquid scanned, 143 buy hits, 16 sell warnings; brief sent (top: DG, PNW, ESS, DRI, VRTX).",
       "lastRunAt": "2026-12-08T07:43:52-06:00",
       "runTimes": [
-        "2026-11-23T15:40:48-06:00",
         "2026-11-24T07:45:00-06:00",
         "2026-11-24T15:47:00-06:00",
         "2026-11-25T07:50:00-06:00",
@@ -500,7 +499,7 @@
       "waitingOnYou": [],
       "runsCompleted": 90,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-23T15:40:48-06:00",
+      "firstSeenAt": "2026-11-24T07:45:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-08T07:43:52-06:00",
       "avatar": {
@@ -562,9 +561,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-08T07:46:50-06:00",
+      "lastRunAt": "2026-12-08T08:44:50-06:00",
       "runTimes": [
-        "2026-12-03T14:40:00-06:00",
         "2026-12-03T15:45:00-06:00",
         "2026-12-03T16:46:00-06:00",
         "2026-12-03T17:45:00-06:00",
@@ -593,17 +591,18 @@
         "2026-12-07T16:49:09-06:00",
         "2026-12-07T17:39:30-06:00",
         "2026-12-07T18:40:27-06:00",
-        "2026-12-08T07:46:50-06:00"
+        "2026-12-08T07:46:50-06:00",
+        "2026-12-08T08:44:50-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-08T08:35:00-06:00",
+      "nextRunAt": "2026-12-08T09:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 530,
+      "runsCompleted": 531,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-23T15:42:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-08T07:46:50-06:00",
+      "updatedAt": "2026-12-08T08:44:50-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2004,6 +2003,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-08T08:44:50-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "chief-of-staff",
       "at": "2026-12-08T08:15:15-06:00",
       "text": "Morning command center refresh: synced 40 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
@@ -2084,20 +2089,15 @@
       "bot": "portfolio-news",
       "at": "2026-12-07T14:48:00-06:00",
       "text": "Sent 0 alerts"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-07T13:40:00-06:00",
-      "text": "Sent 1 alert"
     }
   ],
   "briefing": {
     "lines": [
       "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 12 setting up",
-      "Next run: Phil · Portfolio News · News check, today 8:35 AM CT",
-      "Latest: Kevin · Chief of Staff: Morning command center refresh: synced 40 bots across 16 zones, built and published…"
+      "Next run: Phil · Portfolio News · News check, today 9:35 AM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-08T08:15:17-06:00"
+    "at": "2026-12-08T08:44:54-06:00"
   },
-  "generatedAt": "2026-12-08T08:15:17-06:00"
+  "generatedAt": "2026-12-08T08:44:54-06:00"
 }
