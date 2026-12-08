@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:43:52-06:00",
+  "updatedAt": "2026-12-08T07:46:57-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -560,9 +560,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-07T18:40:27-06:00",
+      "lastRunAt": "2026-12-08T07:46:50-06:00",
       "runTimes": [
-        "2026-12-03T13:44:00-06:00",
         "2026-12-03T14:40:00-06:00",
         "2026-12-03T15:45:00-06:00",
         "2026-12-03T16:46:00-06:00",
@@ -591,17 +590,18 @@
         "2026-12-07T15:50:00-06:00",
         "2026-12-07T16:49:09-06:00",
         "2026-12-07T17:39:30-06:00",
-        "2026-12-07T18:40:27-06:00"
+        "2026-12-07T18:40:27-06:00",
+        "2026-12-08T07:46:50-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-08T07:35:00-06:00",
+      "nextRunAt": "2026-12-08T08:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 529,
+      "runsCompleted": 530,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-23T13:37:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-07T18:46:35-06:00",
+      "updatedAt": "2026-12-08T07:46:50-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -888,7 +888,6 @@
       "lastRun": "Sent a safety alert",
       "lastRunAt": "2026-12-07T12:58:00-06:00",
       "runTimes": [
-        "2026-11-23T12:59:00-06:00",
         "2026-11-24T12:56:00-06:00",
         "2026-11-25T12:56:00-06:00",
         "2026-11-26T07:54:01-06:00",
@@ -915,7 +914,7 @@
       "waitingOnYou": [],
       "runsCompleted": 80,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-23T12:59:00-06:00",
+      "firstSeenAt": "2026-11-24T12:56:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-07T12:58:00-06:00",
       "avatar": {
@@ -2003,6 +2002,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-08T07:46:50-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "technical-analyst",
       "at": "2026-12-08T07:43:52-06:00",
       "text": "Pre-market scan (Dec 7 close): 681 liquid scanned, 143 buy hits, 16 sell warnings; brief sent (top: DG, PNW, ESS, DRI, VRTX).",
@@ -2081,20 +2086,15 @@
       "bot": "portfolio-news",
       "at": "2026-12-07T12:40:00-06:00",
       "text": "Sent 1 alert"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-07T11:48:00-06:00",
-      "text": "Sent 1 alert"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 12 setting up",
       "Next run: Tim · Fundamentals Analyst · Daily trending stocks heads-up, today 8:01 AM CT",
-      "Latest: Mark · Technical Analyst: Pre-market scan (Dec 7 close): 681 liquid scanned, 143 buy hits, 16 sell warnings;…"
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-08T07:43:52-06:00"
+    "at": "2026-12-08T07:46:57-06:00"
   },
-  "generatedAt": "2026-12-08T07:43:52-06:00"
+  "generatedAt": "2026-12-08T07:46:57-06:00"
 }
