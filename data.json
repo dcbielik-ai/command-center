@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:30:50-06:00",
+  "updatedAt": "2026-12-08T07:31:07-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -598,7 +598,7 @@
       "waitingOnYou": [],
       "runsCompleted": 529,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-23T11:40:00-06:00",
+      "firstSeenAt": "2026-11-23T12:37:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-07T18:46:35-06:00",
       "avatar": {
@@ -1563,7 +1563,7 @@
       ],
       "nextRun": "",
       "nextRunAt": "2026-12-09T07:30:00-06:00",
-      "latestFinding": "Reddit NVDA mentions doubled to 1,098/24h (from 518), the highest this brief has tracked. Spikes: SPY 85 to 238, TSLA 69 to 164, RDDT 1 to 26, ORCL 7 to 31, AVGO 9 to 29. WSB mood: exhausted dip-buying and 'end of fundamentals' memes.",
+      "latestFinding": "Reddit NVDA mentions doubled to 1,098/24h (from 518). Spikes: SPY 85 to 238, TSLA 69 to 164, RDDT 1 to 26, ORCL 7 to 31, AVGO 9 to 29. WSB mood: exhausted dip-buying and 'end of fundamentals' memes.",
       "waitingOnYou": [],
       "runsCompleted": 35,
       "created": "2026-10-29",
@@ -2008,6 +2008,12 @@
       "finding": "Reddit NVDA mentions doubled to 1,098/24h (from 518), the highest this brief has tracked. Spikes: SPY 85 to 238, TSLA 69 to 164, RDDT 1 to 26, ORCL 7 to 31, AVGO 9 to 29. WSB mood: exhausted dip-buying and 'end of fundamentals' memes."
     },
     {
+      "bot": "investing-buzz",
+      "at": "2026-12-08T07:30:00-06:00",
+      "text": "Tuesday brief Dec 8. Mon close: S&P -1.0% (7,222), Nasdaq -1.5%, Dow -0.7%; TSLA -10.4% (SpaceX merger off), NVDA -5.7% (4-day loss >16%). Futures Tue: S&P +0.4%, Nasdaq-100 +0.7%; NVDA +2.4% premarket, chips bouncing. Movers: USANA +18%, Cogent -20% (FDA REMS), Toll Brothers -9%. Fed decision Wed (25bp hike priced), Huang testimony Dec 10, AVGO/CPI Thu, ORCL Dec 14.",
+      "finding": "Reddit NVDA mentions doubled to 1,098/24h (from 518). Spikes: SPY 85 to 238, TSLA 69 to 164, RDDT 1 to 26, ORCL 7 to 31, AVGO 9 to 29. WSB mood: exhausted dip-buying and 'end of fundamentals' memes."
+    },
+    {
       "bot": "chief-of-staff",
       "at": "2026-12-07T19:26:57-06:00",
       "text": "Evening command center refresh: synced 40 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
@@ -2078,12 +2084,6 @@
       "bot": "portfolio-news",
       "at": "2026-12-07T10:46:00-06:00",
       "text": "Sent 1 alert"
-    },
-    {
-      "bot": "fairway-daughters",
-      "at": "2026-12-07T10:25:00-06:00",
-      "text": "Working on brand designs",
-      "finding": "Details stay private until launch"
     }
   ],
   "briefing": {
@@ -2092,7 +2092,7 @@
       "Next run: Phil · Portfolio News · News check, today 7:35 AM CT",
       "Latest: Norbert · Investing Buzz: Tuesday brief Dec 8. Mon close: S&P -1.0% (7,222), Nasdaq -1.5%, Dow -0.7%; TSLA…"
     ],
-    "at": "2026-12-08T07:30:50-06:00"
+    "at": "2026-12-08T07:31:07-06:00"
   },
-  "generatedAt": "2026-12-08T07:30:50-06:00"
+  "generatedAt": "2026-12-08T07:31:07-06:00"
 }
