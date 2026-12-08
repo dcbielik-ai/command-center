@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:40:01-06:00",
+  "updatedAt": "2026-12-08T15:50:06-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -388,7 +388,6 @@
       "lastRun": "Dec 8 pre-market heads-up: Buy META (new), MU, SNDK; Hold NVDA (10-Q due Dec 9), T, JNJ, UBER, OLLI, MELI, CRWD, AZO; Avoid COGT; Sell TOL, BKV.",
       "lastRunAt": "2026-12-08T08:06:36-06:00",
       "runTimes": [
-        "2026-11-24T08:10:00-06:00",
         "2026-11-24T19:00:00-06:00",
         "2026-11-25T08:09:46-06:00",
         "2026-11-25T18:50:00-06:00",
@@ -416,7 +415,7 @@
       "waitingOnYou": [],
       "runsCompleted": 83,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-24T08:10:00-06:00",
+      "firstSeenAt": "2026-11-24T19:00:00-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
       "updatedAt": "2026-12-08T08:06:36-06:00",
       "avatar": {
@@ -466,8 +465,8 @@
           ]
         }
       ],
-      "lastRun": "Pre-market scan (Dec 7 close): 681 liquid scanned, 143 buy hits, 16 sell warnings; brief sent (top: DG, PNW, ESS, DRI, VRTX).",
-      "lastRunAt": "2026-12-08T07:43:52-06:00",
+      "lastRun": "After-close check (Dec 8): 681 liquid scanned, 145 buy hits, 18 sell warnings; alert sent (NDAQ breakout on 2.0x volume, AZO reversal on 2.2x).",
+      "lastRunAt": "2026-12-08T15:50:00-06:00",
       "runTimes": [
         "2026-11-24T15:47:00-06:00",
         "2026-11-25T07:50:00-06:00",
@@ -488,17 +487,18 @@
         "2026-12-04T15:50:00-06:00",
         "2026-12-07T07:45:00-06:00",
         "2026-12-07T16:03:00-06:00",
-        "2026-12-08T07:43:52-06:00"
+        "2026-12-08T07:43:52-06:00",
+        "2026-12-08T15:50:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-08T15:38:00-06:00",
-      "latestFinding": "SPY -0.95% to 721.14 and QQQ -1.57% to 644.16, both under their 20d and 200d; VIX 23.26; HBAR (0.0491) newly on the confirmed sell list, 16 total.",
+      "nextRunAt": "2026-12-09T07:38:00-06:00",
+      "latestFinding": "SPY +0.45% to 724.36 and QQQ +0.86% to 649.73, both still under their 20d and 200d; NDAQ broke out to 116.02 (52w high) on 2.0x volume; AZO fell 6.7% to 3,018.95 on 2.2x, below its 50d and 200d.",
       "waitingOnYou": [],
-      "runsCompleted": 90,
+      "runsCompleted": 91,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-24T15:47:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-08T07:43:52-06:00",
+      "updatedAt": "2026-12-08T15:50:00-06:00",
       "avatar": {
         "hat": "antenna",
         "head": "#bfe9ff",
@@ -2001,6 +2001,12 @@
   ],
   "feed": [
     {
+      "bot": "technical-analyst",
+      "at": "2026-12-08T15:50:00-06:00",
+      "text": "After-close check (Dec 8): 681 liquid scanned, 145 buy hits, 18 sell warnings; alert sent (NDAQ breakout on 2.0x volume, AZO reversal on 2.2x).",
+      "finding": "SPY +0.45% to 724.36 and QQQ +0.86% to 649.73, both still under their 20d and 200d; NDAQ broke out to 116.02 (52w high) on 2.0x volume; AZO fell 6.7% to 3,018.95 on 2.2x, below its 50d and 200d."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-08T15:40:01-06:00",
       "text": "Completed a news check",
@@ -2083,21 +2089,15 @@
       "at": "2026-12-08T07:43:52-06:00",
       "text": "Pre-market scan (Dec 7 close): 681 liquid scanned, 143 buy hits, 16 sell warnings; brief sent (top: DG, PNW, ESS, DRI, VRTX).",
       "finding": "SPY -0.95% to 721.14 and QQQ -1.57% to 644.16, both under their 20d and 200d; VIX 23.26; HBAR (0.0491) newly on the confirmed sell list, 16 total."
-    },
-    {
-      "bot": "investing-buzz",
-      "at": "2026-12-08T07:30:00-06:00",
-      "text": "Tuesday brief Dec 8. Mon close: S&P -1.0% (7,222), Nasdaq -1.5%, Dow -0.7%; TSLA -10.4% (SpaceX merger off), NVDA -5.7% (4-day loss >16%). Futures Tue: S&P +0.4%, Nasdaq-100 +0.7%; NVDA +2.4% premarket, chips bouncing. Movers: USANA +18%, Cogent -20% (FDA REMS), Toll Brothers -9%. Fed decision Wed (25bp hike priced), Huang testimony Dec 10, AVGO/CPI Thu, ORCL Dec 14.",
-      "finding": "Reddit NVDA mentions doubled to 1,098/24h (from 518), the highest this brief has tracked. Spikes: SPY 85 to 238, TSLA 69 to 164, RDDT 1 to 26, ORCL 7 to 31, AVGO 9 to 29. WSB mood: exhausted dip-buying and 'end of fundamentals' memes."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 12 setting up",
       "Next run: Phil · Portfolio News · News check, today 4:35 PM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Latest: Mark · Technical Analyst: After-close check (Dec 8): 681 liquid scanned, 145 buy hits, 18 sell warnings; alert…"
     ],
-    "at": "2026-12-08T15:40:01-06:00"
+    "at": "2026-12-08T15:50:06-06:00"
   },
-  "generatedAt": "2026-12-08T15:40:01-06:00"
+  "generatedAt": "2026-12-08T15:50:06-06:00"
 }
