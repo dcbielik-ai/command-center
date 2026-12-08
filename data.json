@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T17:42:36-06:00",
+  "updatedAt": "2026-12-07T18:44:00-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -384,8 +384,8 @@
           ]
         }
       ],
-      "lastRun": "Dec 7 pre-market heads-up: 11 trending names screened; SITM, SNDK, MU Buy; LLY, ORCL, NVDA Hold; MOD (Samsung deal report) Hold; TSLA, SPCX, CRWV, RBLX fail the growth/EPS bar.",
-      "lastRunAt": "2026-12-07T08:03:27-06:00",
+      "lastRun": "Dec 7 after-close: Buy CRDO, MRVL, MU (up from Hold), SITM, SNDK; Hold MOD, NVDA, ORCL, LLY, GWRE, IOT, DOCU, S, FUN, BHF; Sell TOL (new), BKV, CRWV, FRHC.",
+      "lastRunAt": "2026-12-07T18:43:59-06:00",
       "runTimes": [
         "2026-11-23T18:42:00-06:00",
         "2026-11-24T08:10:00-06:00",
@@ -406,17 +406,18 @@
         "2026-12-03T18:58:00-06:00",
         "2026-12-04T08:12:00-06:00",
         "2026-12-04T18:55:00-06:00",
-        "2026-12-07T08:03:27-06:00"
+        "2026-12-07T08:03:27-06:00",
+        "2026-12-07T18:43:59-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-07T18:40:00-06:00",
-      "latestFinding": "Modexus Solutions (MOD) +47% pre-market to ~$210 on a Bloomberg report that Samsung is nearing a ~$15B deal; Samsung says nothing finalized (CNBC, Edaily, ).",
+      "nextRunAt": "2026-12-08T08:01:00-06:00",
+      "latestFinding": "Toll Brothers' FY27 guidance (8,500–9,500 deliveries at about $1.0M each, roughly $8.5–9.6B) is far below the $11.70B consensus revenue estimate after a Q4 EPS miss ($4.11 vs $4.88), sending shares down 9.5% after hours (GlobeNewswire release, ).",
       "waitingOnYou": [],
-      "runsCompleted": 81,
+      "runsCompleted": 82,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-23T18:42:00-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
-      "updatedAt": "2026-12-07T08:03:27-06:00",
+      "updatedAt": "2026-12-07T18:43:59-06:00",
       "avatar": {
         "hat": "mortarboard",
         "head": "#b9f5d0",
@@ -1014,7 +1015,7 @@
       "waitingSince": "2026-11-12T20:08:31.768959-06:00",
       "runsCompleted": 67,
       "created": "2026-10-07",
-      "firstSeenAt": "2026-11-23T09:24:00-06:00",
+      "firstSeenAt": "2026-11-23T10:25:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-07T10:25:00-06:00",
       "avatar": {
@@ -2000,6 +2001,12 @@
   ],
   "feed": [
     {
+      "bot": "fundamentals-analyst",
+      "at": "2026-12-07T18:43:59-06:00",
+      "text": "Dec 7 after-close: Buy CRDO, MRVL, MU (up from Hold), SITM, SNDK; Hold MOD, NVDA, ORCL, LLY, GWRE, IOT, DOCU, S, FUN, BHF; Sell TOL (new), BKV, CRWV, FRHC.",
+      "finding": "Toll Brothers' FY27 guidance (8,500–9,500 deliveries at about $1.0M each, roughly $8.5–9.6B) is far below the $11.70B consensus revenue estimate after a Q4 EPS miss ($4.11 vs $4.88), sending shares down 9.5% after hours (GlobeNewswire release, )."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-07T17:39:30-06:00",
       "text": "Completed a news check",
@@ -2075,21 +2082,15 @@
       "at": "2026-12-07T09:05:00-06:00",
       "text": "Completed a run",
       "finding": "Details stay private until launch"
-    },
-    {
-      "bot": "trend-scout",
-      "at": "2026-12-07T08:48:00-06:00",
-      "text": "Completed a run",
-      "finding": "Details stay private until launch"
     }
   ],
   "briefing": {
     "lines": [
       "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 12 setting up",
-      "Next run: Kevin · Chief of Staff · Fairway Daughters daily check, today 6:00 PM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Next run: Kevin · Chief of Staff · Command center refresh, today 7:10 PM CT",
+      "Latest: Tim · Fundamentals Analyst: Dec 7 after-close: Buy CRDO, MRVL, MU (up from Hold), SITM, SNDK; Hold MOD, NVDA,…"
     ],
-    "at": "2026-12-07T17:42:36-06:00"
+    "at": "2026-12-07T18:44:00-06:00"
   },
-  "generatedAt": "2026-12-07T17:42:36-06:00"
+  "generatedAt": "2026-12-07T18:44:00-06:00"
 }
