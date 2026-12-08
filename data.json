@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:46:11-06:00",
+  "updatedAt": "2026-12-08T14:44:36-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -559,9 +559,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-08T13:46:00-06:00",
+      "lastRunAt": "2026-12-08T14:44:00-06:00",
       "runTimes": [
-        "2026-12-04T08:50:00-06:00",
         "2026-12-04T09:42:00-06:00",
         "2026-12-04T10:40:00-06:00",
         "2026-12-04T11:46:00-06:00",
@@ -590,17 +589,18 @@
         "2026-12-08T10:45:43-06:00",
         "2026-12-08T11:41:38-06:00",
         "2026-12-08T12:46:53-06:00",
-        "2026-12-08T13:46:00-06:00"
+        "2026-12-08T13:46:00-06:00",
+        "2026-12-08T14:44:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-08T14:35:00-06:00",
+      "nextRunAt": "2026-12-08T15:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 536,
+      "runsCompleted": 537,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-24T07:38:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-08T13:46:00-06:00",
+      "updatedAt": "2026-12-08T14:44:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2003,6 +2003,12 @@
   "feed": [
     {
       "bot": "portfolio-news",
+      "at": "2026-12-08T14:44:00-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2026-12-08T13:46:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
@@ -2084,21 +2090,15 @@
       "at": "2026-12-08T07:30:00-06:00",
       "text": "Tuesday brief Dec 8. Mon close: S&P -1.0% (7,222), Nasdaq -1.5%, Dow -0.7%; TSLA -10.4% (SpaceX merger off), NVDA -5.7% (4-day loss >16%). Futures Tue: S&P +0.4%, Nasdaq-100 +0.7%; NVDA +2.4% premarket, chips bouncing. Movers: USANA +18%, Cogent -20% (FDA REMS), Toll Brothers -9%. Fed decision Wed (25bp hike priced), Huang testimony Dec 10, AVGO/CPI Thu, ORCL Dec 14.",
       "finding": "Reddit NVDA mentions doubled to 1,098/24h (from 518). Spikes: SPY 85 to 238, TSLA 69 to 164, RDDT 1 to 26, ORCL 7 to 31, AVGO 9 to 29. WSB mood: exhausted dip-buying and 'end of fundamentals' memes."
-    },
-    {
-      "bot": "chief-of-staff",
-      "at": "2026-12-07T19:26:57-06:00",
-      "text": "Evening command center refresh: synced 40 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
-      "finding": "Evening refresh Dec 7: Since this morning, Stock Investing ran its after-close work. Fundamentals after-close: Buy CRDO, MRVL, MU (up from Hold), SITM, SNDK; Sell TOL (new), BKV, CRWV, FRHC. Toll Brothers' FY27 guidance came in far below consensus after a Q4 EPS miss (vs ), shares down 9.5% after hours. Technical after-close: 681 scanned, 144 buy hits, 15 sell warnings; alert sent on TSLA closing below its 200-day (368.12, -10.4%) and failed FFIV/ULTA breakouts; SPY -0.95%, QQQ -1.57%, SMH -4.0%. Portfolio News ran through the day (529 checks total); latest: Nvidia fell about 5.7% on reports of a secret China agreement and a shareholder lawsuit; last check sent no alert. AI Lab midday safety check: nothing met the alert bar. The Shop: Trend Scout's Monday report says Christmas print-on-demand closes this week and pivots to Valentine's couple photo gifts (list by Dec 31). Fairway Daughters' Monday readiness check: Pinterest drafts ready, no account; shop not started; nothing posted or spent. New Bot (Tulsa bid watch) still has no status file, so it stays marked as needing attention."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 12 setting up",
-      "Next run: Phil · Portfolio News · News check, today 2:35 PM CT",
+      "Next run: Phil · Portfolio News · News check, today 3:35 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-08T13:46:11-06:00"
+    "at": "2026-12-08T14:44:36-06:00"
   },
-  "generatedAt": "2026-12-08T13:46:11-06:00"
+  "generatedAt": "2026-12-08T14:44:36-06:00"
 }
