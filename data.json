@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:44:36-06:00",
+  "updatedAt": "2026-12-08T15:40:01-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -469,7 +469,6 @@
       "lastRun": "Pre-market scan (Dec 7 close): 681 liquid scanned, 143 buy hits, 16 sell warnings; brief sent (top: DG, PNW, ESS, DRI, VRTX).",
       "lastRunAt": "2026-12-08T07:43:52-06:00",
       "runTimes": [
-        "2026-11-24T07:45:00-06:00",
         "2026-11-24T15:47:00-06:00",
         "2026-11-25T07:50:00-06:00",
         "2026-11-25T15:50:00-06:00",
@@ -497,7 +496,7 @@
       "waitingOnYou": [],
       "runsCompleted": 90,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-24T07:45:00-06:00",
+      "firstSeenAt": "2026-11-24T15:47:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-08T07:43:52-06:00",
       "avatar": {
@@ -559,9 +558,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-08T14:44:00-06:00",
+      "lastRunAt": "2026-12-08T15:40:01-06:00",
       "runTimes": [
-        "2026-12-04T09:42:00-06:00",
         "2026-12-04T10:40:00-06:00",
         "2026-12-04T11:46:00-06:00",
         "2026-12-04T12:40:00-06:00",
@@ -590,17 +588,18 @@
         "2026-12-08T11:41:38-06:00",
         "2026-12-08T12:46:53-06:00",
         "2026-12-08T13:46:00-06:00",
-        "2026-12-08T14:44:00-06:00"
+        "2026-12-08T14:44:00-06:00",
+        "2026-12-08T15:40:01-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-08T15:35:00-06:00",
+      "nextRunAt": "2026-12-08T16:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 537,
+      "runsCompleted": 538,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-24T07:38:00-06:00",
+      "firstSeenAt": "2026-11-24T08:39:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-08T14:44:00-06:00",
+      "updatedAt": "2026-12-08T15:40:01-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2003,6 +2002,12 @@
   "feed": [
     {
       "bot": "portfolio-news",
+      "at": "2026-12-08T15:40:01-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2026-12-08T14:44:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
@@ -2084,21 +2089,15 @@
       "at": "2026-12-08T07:30:00-06:00",
       "text": "Tuesday brief Dec 8. Mon close: S&P -1.0% (7,222), Nasdaq -1.5%, Dow -0.7%; TSLA -10.4% (SpaceX merger off), NVDA -5.7% (4-day loss >16%). Futures Tue: S&P +0.4%, Nasdaq-100 +0.7%; NVDA +2.4% premarket, chips bouncing. Movers: USANA +18%, Cogent -20% (FDA REMS), Toll Brothers -9%. Fed decision Wed (25bp hike priced), Huang testimony Dec 10, AVGO/CPI Thu, ORCL Dec 14.",
       "finding": "Reddit NVDA mentions doubled to 1,098/24h (from 518), the highest this brief has tracked. Spikes: SPY 85 to 238, TSLA 69 to 164, RDDT 1 to 26, ORCL 7 to 31, AVGO 9 to 29. WSB mood: exhausted dip-buying and 'end of fundamentals' memes."
-    },
-    {
-      "bot": "investing-buzz",
-      "at": "2026-12-08T07:30:00-06:00",
-      "text": "Tuesday brief Dec 8. Mon close: S&P -1.0% (7,222), Nasdaq -1.5%, Dow -0.7%; TSLA -10.4% (SpaceX merger off), NVDA -5.7% (4-day loss >16%). Futures Tue: S&P +0.4%, Nasdaq-100 +0.7%; NVDA +2.4% premarket, chips bouncing. Movers: USANA +18%, Cogent -20% (FDA REMS), Toll Brothers -9%. Fed decision Wed (25bp hike priced), Huang testimony Dec 10, AVGO/CPI Thu, ORCL Dec 14.",
-      "finding": "Reddit NVDA mentions doubled to 1,098/24h (from 518). Spikes: SPY 85 to 238, TSLA 69 to 164, RDDT 1 to 26, ORCL 7 to 31, AVGO 9 to 29. WSB mood: exhausted dip-buying and 'end of fundamentals' memes."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 12 setting up",
-      "Next run: Phil · Portfolio News · News check, today 3:35 PM CT",
+      "Next run: Phil · Portfolio News · News check, today 4:35 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-08T14:44:36-06:00"
+    "at": "2026-12-08T15:40:01-06:00"
   },
-  "generatedAt": "2026-12-08T14:44:36-06:00"
+  "generatedAt": "2026-12-08T15:40:01-06:00"
 }
