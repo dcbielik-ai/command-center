@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:26:57-06:00",
+  "updatedAt": "2026-12-08T07:30:50-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -598,7 +598,7 @@
       "waitingOnYou": [],
       "runsCompleted": 529,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-23T10:40:00-06:00",
+      "firstSeenAt": "2026-11-23T11:40:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-07T18:46:35-06:00",
       "avatar": {
@@ -1544,8 +1544,8 @@
           ]
         }
       ],
-      "lastRun": "Monday brief Dec 7. Futures ~7:08 AM CT: S&P -0.4%, Nasdaq-100 -1.0%, Dow flat. TSLA -8.5-9% premarket after SpaceX merger talks ended. NVDA -4 to -5% on CBS report of DOJ probe into Alice Huang (FARA) after Friday's 10-Q delay; Huang classified House Intel hearing Dec 10. MU -5.8% (Bernstein downgrade), MOD +48% (Samsung deal report), CRWV -7% (shelf), GEV -5% (JPM downgrade). First 23-hour session. Week: Fed (25bp hike expected) Wed, AVGO/ADBE, CPI Thu.",
-      "lastRunAt": "2026-12-07T07:30:00-06:00",
+      "lastRun": "Tuesday brief Dec 8. Mon close: S&P -1.0% (7,222), Nasdaq -1.5%, Dow -0.7%; TSLA -10.4% (SpaceX merger off), NVDA -5.7% (4-day loss >16%). Futures Tue: S&P +0.4%, Nasdaq-100 +0.7%; NVDA +2.4% premarket, chips bouncing. Movers: USANA +18%, Cogent -20% (FDA REMS), Toll Brothers -9%. Fed decision Wed (25bp hike priced), Huang testimony Dec 10, AVGO/CPI Thu, ORCL Dec 14.",
+      "lastRunAt": "2026-12-08T07:30:00-06:00",
       "runTimes": [
         "2026-11-24T07:30:00-06:00",
         "2026-11-25T07:30:00-06:00",
@@ -1558,17 +1558,18 @@
         "2026-12-03T07:31:00-06:00",
         "2026-12-04T07:31:00-06:00",
         "2026-12-06T07:34:00-06:00",
-        "2026-12-07T07:30:00-06:00"
+        "2026-12-07T07:30:00-06:00",
+        "2026-12-08T07:30:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-08T07:30:00-06:00",
-      "latestFinding": "Reddit volume back up: NVDA 554 mentions/24h (from 164). Spikes: TSLA 10 to 77, MU 10 to 47, AG 1 to 35, SPCX 7 to 35, NYT 2 to 22. WSB mood bearish -0.32 (200 posts, 2,634 comments).",
+      "nextRunAt": "2026-12-09T07:30:00-06:00",
+      "latestFinding": "Reddit NVDA mentions doubled to 1,098/24h (from 518), the highest this brief has tracked. Spikes: SPY 85 to 238, TSLA 69 to 164, RDDT 1 to 26, ORCL 7 to 31, AVGO 9 to 29. WSB mood: exhausted dip-buying and 'end of fundamentals' memes.",
       "waitingOnYou": [],
-      "runsCompleted": 34,
+      "runsCompleted": 35,
       "created": "2026-10-29",
       "firstSeenAt": "2026-11-24T07:30:00-06:00",
       "notes": "Rolling 30-day lookback. Skip Saturday.",
-      "updatedAt": "2026-12-07T07:40:00-06:00",
+      "updatedAt": "2026-12-08T07:40:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#d4f5e8",
@@ -2001,6 +2002,12 @@
   ],
   "feed": [
     {
+      "bot": "investing-buzz",
+      "at": "2026-12-08T07:30:00-06:00",
+      "text": "Tuesday brief Dec 8. Mon close: S&P -1.0% (7,222), Nasdaq -1.5%, Dow -0.7%; TSLA -10.4% (SpaceX merger off), NVDA -5.7% (4-day loss >16%). Futures Tue: S&P +0.4%, Nasdaq-100 +0.7%; NVDA +2.4% premarket, chips bouncing. Movers: USANA +18%, Cogent -20% (FDA REMS), Toll Brothers -9%. Fed decision Wed (25bp hike priced), Huang testimony Dec 10, AVGO/CPI Thu, ORCL Dec 14.",
+      "finding": "Reddit NVDA mentions doubled to 1,098/24h (from 518), the highest this brief has tracked. Spikes: SPY 85 to 238, TSLA 69 to 164, RDDT 1 to 26, ORCL 7 to 31, AVGO 9 to 29. WSB mood: exhausted dip-buying and 'end of fundamentals' memes."
+    },
+    {
       "bot": "chief-of-staff",
       "at": "2026-12-07T19:26:57-06:00",
       "text": "Evening command center refresh: synced 40 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
@@ -2077,20 +2084,15 @@
       "at": "2026-12-07T10:25:00-06:00",
       "text": "Working on brand designs",
       "finding": "Details stay private until launch"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-07T09:46:00-06:00",
-      "text": "Sent 1 alert"
     }
   ],
   "briefing": {
     "lines": [
-      "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 12 setting up",
-      "Next run: Kevin · Chief of Staff · Japan trip bots quality check, tomorrow 7:00 AM CT",
-      "Latest: Kevin · Chief of Staff: Evening command center refresh: synced 40 bots across 16 zones, built and published…"
+      "7 of 7 scheduled bots healthy · 15 items need you · 12 setting up",
+      "Next run: Phil · Portfolio News · News check, today 7:35 AM CT",
+      "Latest: Norbert · Investing Buzz: Tuesday brief Dec 8. Mon close: S&P -1.0% (7,222), Nasdaq -1.5%, Dow -0.7%; TSLA…"
     ],
-    "at": "2026-12-07T19:26:57-06:00"
+    "at": "2026-12-08T07:30:50-06:00"
   },
-  "generatedAt": "2026-12-07T19:26:57-06:00"
+  "generatedAt": "2026-12-08T07:30:50-06:00"
 }
