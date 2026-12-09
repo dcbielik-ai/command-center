@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T09:40:45-06:00",
+  "updatedAt": "2026-12-09T10:01:54-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -600,7 +600,7 @@
       "waitingOnYou": [],
       "runsCompleted": 544,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-24T18:38:00-06:00",
+      "firstSeenAt": "2026-11-25T07:43:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-09T09:40:43-06:00",
       "avatar": {
@@ -977,9 +977,8 @@
       "routines": "Not confirmed yet",
       "slots": [],
       "lastRun": "Working on brand designs",
-      "lastRunAt": "2026-12-09T09:18:00-06:00",
+      "lastRunAt": "2026-12-09T10:02:00-06:00",
       "runTimes": [
-        "2026-11-25T09:20:00-06:00",
         "2026-11-25T10:05:00-06:00",
         "2026-11-26T09:25:00-06:00",
         "2026-11-27T09:17:00-06:00",
@@ -1008,7 +1007,8 @@
         "2026-12-07T09:21:00-06:00",
         "2026-12-07T10:25:00-06:00",
         "2026-12-08T09:18:00-06:00",
-        "2026-12-09T09:18:00-06:00"
+        "2026-12-09T09:18:00-06:00",
+        "2026-12-09T10:02:00-06:00"
       ],
       "nextRun": "Not scheduled yet",
       "latestFinding": "Details stay private until launch",
@@ -1016,11 +1016,11 @@
         "Needs a decision from you"
       ],
       "waitingSince": "2026-11-12T20:08:31.768959-06:00",
-      "runsCompleted": 69,
+      "runsCompleted": 70,
       "created": "2026-10-07",
       "firstSeenAt": "2026-11-25T09:20:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-09T09:18:00-06:00",
+      "updatedAt": "2026-12-09T10:02:00-06:00",
       "avatar": {
         "hat": "visor",
         "head": "#ffe6ee",
@@ -2005,6 +2005,12 @@
   ],
   "feed": [
     {
+      "bot": "fairway-daughters",
+      "at": "2026-12-09T10:02:00-06:00",
+      "text": "Working on brand designs",
+      "finding": "Details stay private until launch"
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-09T09:40:43-06:00",
       "text": "Completed a news check",
@@ -2086,21 +2092,15 @@
       "at": "2026-12-08T16:46:59-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "technical-analyst",
-      "at": "2026-12-08T15:50:00-06:00",
-      "text": "After-close check (Dec 8): 681 liquid scanned, 145 buy hits, 18 sell warnings; alert sent (NDAQ breakout on 2.0x volume, AZO reversal on 2.2x).",
-      "finding": "SPY +0.45% to 724.36 and QQQ +0.86% to 649.73, both still under their 20d and 200d; NDAQ broke out to 116.02 (52w high) on 2.0x volume; AZO fell 6.7% to 3,018.95 on 2.2x, below its 50d and 200d."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 12 setting up",
       "Next run: Phil · Portfolio News · News check, today 10:35 AM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Latest: Margo · Fairway Daughters: Working on brand designs"
     ],
-    "at": "2026-12-09T09:40:45-06:00"
+    "at": "2026-12-09T10:01:54-06:00"
   },
-  "generatedAt": "2026-12-09T09:40:45-06:00"
+  "generatedAt": "2026-12-09T10:01:54-06:00"
 }
