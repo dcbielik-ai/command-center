@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:41:03-06:00",
+  "updatedAt": "2026-12-09T07:45:14-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -466,8 +466,8 @@
           ]
         }
       ],
-      "lastRun": "After-close check (Dec 8): 681 liquid scanned, 145 buy hits, 18 sell warnings; alert sent (NDAQ breakout on 2.0x volume, AZO reversal on 2.2x).",
-      "lastRunAt": "2026-12-08T15:50:00-06:00",
+      "lastRun": "Pre-market scan (Dec 9, as of Dec 8 close): 680 liquid scanned, 137 buy hits, 18 sell warnings; brief sent (VRSK base near breakout on 4.2x volume).",
+      "lastRunAt": "2026-12-09T07:45:00-06:00",
       "runTimes": [
         "2026-11-24T15:47:00-06:00",
         "2026-11-25T07:50:00-06:00",
@@ -489,17 +489,18 @@
         "2026-12-07T07:45:00-06:00",
         "2026-12-07T16:03:00-06:00",
         "2026-12-08T07:43:52-06:00",
-        "2026-12-08T15:50:00-06:00"
+        "2026-12-08T15:50:00-06:00",
+        "2026-12-09T07:45:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-09T07:38:00-06:00",
-      "latestFinding": "SPY +0.45% to 724.36 and QQQ +0.86% to 649.73, both still under their 20d and 200d; NDAQ broke out to 116.02 (52w high) on 2.0x volume; AZO fell 6.7% to 3,018.95 on 2.2x, below its 50d and 200d.",
+      "nextRunAt": "2026-12-09T15:38:00-06:00",
+      "latestFinding": "SPY +0.45% to 724.36 and QQQ +0.86% to 649.73, both still under their 20d and 200d; VRSK rose 4.2% to 210.90 on 4.2x volume, just under its 213.75 breakout; LTC is a new sell warning and VWO came off.",
       "waitingOnYou": [],
-      "runsCompleted": 91,
+      "runsCompleted": 92,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-24T15:47:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-08T15:50:00-06:00",
+      "updatedAt": "2026-12-09T07:45:00-06:00",
       "avatar": {
         "hat": "antenna",
         "head": "#bfe9ff",
@@ -598,7 +599,7 @@
       "waitingOnYou": [],
       "runsCompleted": 542,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-24T13:43:00-06:00",
+      "firstSeenAt": "2026-11-24T14:43:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-09T07:41:01-06:00",
       "avatar": {
@@ -2002,6 +2003,12 @@
   ],
   "feed": [
     {
+      "bot": "technical-analyst",
+      "at": "2026-12-09T07:45:00-06:00",
+      "text": "Pre-market scan (Dec 9, as of Dec 8 close): 680 liquid scanned, 137 buy hits, 18 sell warnings; brief sent (VRSK base near breakout on 4.2x volume).",
+      "finding": "SPY +0.45% to 724.36 and QQQ +0.86% to 649.73, both still under their 20d and 200d; VRSK rose 4.2% to 210.90 on 4.2x volume, just under its 213.75 breakout; LTC is a new sell warning and VWO came off."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-09T07:41:01-06:00",
       "text": "Completed a news check",
@@ -2084,21 +2091,15 @@
       "at": "2026-12-08T12:46:53-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-08T11:41:38-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 12 setting up",
       "Next run: Tim · Fundamentals Analyst · Daily trending stocks heads-up, today 8:01 AM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Latest: Mark · Technical Analyst: Pre-market scan (Dec 9, as of Dec 8 close): 680 liquid scanned, 137 buy hits, 18 sell…"
     ],
-    "at": "2026-12-09T07:41:03-06:00"
+    "at": "2026-12-09T07:45:14-06:00"
   },
-  "generatedAt": "2026-12-09T07:41:03-06:00"
+  "generatedAt": "2026-12-09T07:45:14-06:00"
 }
