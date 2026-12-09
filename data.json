@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:33:54-06:00",
+  "updatedAt": "2026-12-09T07:41:03-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -559,9 +559,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-08T18:43:00-06:00",
+      "lastRunAt": "2026-12-09T07:41:01-06:00",
       "runTimes": [
-        "2026-12-04T13:44:00-06:00",
         "2026-12-04T14:45:00-06:00",
         "2026-12-04T15:41:00-06:00",
         "2026-12-04T16:45:00-06:00",
@@ -590,17 +589,18 @@
         "2026-12-08T15:40:01-06:00",
         "2026-12-08T16:46:59-06:00",
         "2026-12-08T17:43:45-06:00",
-        "2026-12-08T18:43:00-06:00"
+        "2026-12-08T18:43:00-06:00",
+        "2026-12-09T07:41:01-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-09T07:35:00-06:00",
+      "nextRunAt": "2026-12-09T08:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 541,
+      "runsCompleted": 542,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-24T13:43:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-08T18:43:00-06:00",
+      "updatedAt": "2026-12-09T07:41:01-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -888,7 +888,6 @@
       "lastRun": "Sent a safety alert",
       "lastRunAt": "2026-12-08T12:54:46-06:00",
       "runTimes": [
-        "2026-11-24T12:56:00-06:00",
         "2026-11-25T12:56:00-06:00",
         "2026-11-26T07:54:01-06:00",
         "2026-11-26T13:00:00-06:00",
@@ -915,7 +914,7 @@
       "waitingOnYou": [],
       "runsCompleted": 81,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-24T12:56:00-06:00",
+      "firstSeenAt": "2026-11-25T12:56:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-08T12:54:46-06:00",
       "avatar": {
@@ -2003,6 +2002,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-09T07:41:01-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "investing-buzz",
       "at": "2026-12-09T07:30:00-06:00",
       "text": "Wednesday brief Dec 9. Tue close: S&P +0.5% (7,257), Nasdaq +0.8%, Dow +0.6% (tech rebound); MSFT +4%, GOOGL -1.1%, NVDA -0.8% (5th straight loss). Futures Wed (7:22 AM CT): S&P -0.3%, Nasdaq-100 -0.5%, Dow -0.3%. Today: Fed decision 1 PM CT (~95% odds of 25bp hike), NVDA delayed 10-Q due, AVGO + ADBE after close. Movers: LULU -8 to 9% (guidance cut, footwear exit), MOD +24% (Samsung deal), AVAV +14%, SNPS +7%, WOOF -17%, GME -5%.",
@@ -2085,21 +2090,15 @@
       "at": "2026-12-08T11:41:38-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-08T10:45:43-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 12 setting up",
-      "Next run: Phil · Portfolio News · News check, today 7:35 AM CT",
-      "Latest: Norbert · Investing Buzz: Wednesday brief Dec 9. Tue close: S&P +0.5% (7,257), Nasdaq +0.8%, Dow +0.6% (tech…"
+      "Next run: Tim · Fundamentals Analyst · Daily trending stocks heads-up, today 8:01 AM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-09T07:33:54-06:00"
+    "at": "2026-12-09T07:41:03-06:00"
   },
-  "generatedAt": "2026-12-09T07:33:54-06:00"
+  "generatedAt": "2026-12-09T07:41:03-06:00"
 }
