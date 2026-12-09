@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T12:54:26-06:00",
+  "updatedAt": "2026-12-09T13:48:00-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -559,9 +559,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-09T12:38:41-06:00",
+      "lastRunAt": "2026-12-09T13:50:00-06:00",
       "runTimes": [
-        "2026-12-07T07:45:00-06:00",
         "2026-12-07T08:42:00-06:00",
         "2026-12-07T09:46:00-06:00",
         "2026-12-07T10:46:00-06:00",
@@ -590,17 +589,18 @@
         "2026-12-09T09:40:43-06:00",
         "2026-12-09T10:41:50-06:00",
         "2026-12-09T11:42:38-06:00",
-        "2026-12-09T12:38:41-06:00"
+        "2026-12-09T12:38:41-06:00",
+        "2026-12-09T13:50:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-09T13:35:00-06:00",
+      "nextRunAt": "2026-12-09T14:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 547,
+      "runsCompleted": 548,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-25T08:42:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-09T12:38:41-06:00",
+      "updatedAt": "2026-12-09T13:50:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -624,7 +624,6 @@
       "lastRun": "Added 15 new deals; 910 deals tracked across TX and OK",
       "lastRunAt": "2026-12-07T07:43:12-06:00",
       "runTimes": [
-        "2026-11-25T07:46:03-06:00",
         "2026-11-28T07:44:46-06:00",
         "2026-12-01T07:41:11-06:00",
         "2026-12-04T07:43:17-06:00",
@@ -636,7 +635,7 @@
       "waitingOnYou": [],
       "runsCompleted": 36,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-25T07:46:03-06:00",
+      "firstSeenAt": "2026-11-28T07:44:46-06:00",
       "notes": "",
       "updatedAt": "2026-12-07T07:43:12-06:00",
       "avatar": {
@@ -2003,6 +2002,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-09T13:50:00-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "ai-guide",
       "at": "2026-12-09T12:54:25-06:00",
       "text": "Sent a safety alert",
@@ -2084,21 +2089,15 @@
       "at": "2026-12-08T20:22:47-06:00",
       "text": "Completed a deal search",
       "finding": "Deals sent privately"
-    },
-    {
-      "bot": "chief-of-staff",
-      "at": "2026-12-08T19:18:44-06:00",
-      "text": "Evening command center refresh: synced 40 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
-      "finding": "Evening refresh Dec 8: Since this morning, Stock Investing ran its afternoon and evening work. Fundamentals after-close brief: Buys CRDO (keep small), STRL (new), SITM, MU (small), MRVL (borderline); Holds MOD (Samsung cash deal signed), SNPS, NAVN, AVAV, SNDK, META, NVDA, ORCL; Sells TOL, BKV, CRWV, FRHC; Avoid COGT. Technical after-close check: 681 scanned, 145 buy hits, 18 sell warnings; alert sent (NDAQ breakout on 2.0x volume, AZO reversal on 2.2x); SPY and QQQ both still under their 20-day and 200-day averages. Portfolio News checked all day through after hours: no new big news, no alert sent. AI Guide midday safety check: nothing new met the alert bar, no alert sent. Fairway Daughters daily post routine: skipped a new draft; Post N decision and Dec 7-13 calendar still waiting on Dennis. New Bot (Tulsa bid watch) still has no status file, so it stays marked as needing attention."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 12 setting up",
-      "Next run: Phil · Portfolio News · News check, today 1:35 PM CT",
-      "Latest: John · AI Guide: Sent a safety alert"
+      "Next run: Phil · Portfolio News · News check, today 2:35 PM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-09T12:54:26-06:00"
+    "at": "2026-12-09T13:48:00-06:00"
   },
-  "generatedAt": "2026-12-09T12:54:26-06:00"
+  "generatedAt": "2026-12-09T13:48:00-06:00"
 }
