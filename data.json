@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T10:41:50-06:00",
+  "updatedAt": "2026-12-09T11:42:40-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -306,7 +306,6 @@
       "lastRun": "Morning command center refresh: synced 40 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
       "lastRunAt": "2026-12-09T08:18:39-06:00",
       "runTimes": [
-        "2026-11-24T19:29:44-06:00",
         "2026-11-25T08:20:30-06:00",
         "2026-11-25T19:16:57-06:00",
         "2026-11-26T08:24:46-06:00",
@@ -335,7 +334,7 @@
       "waitingOnYou": [],
       "runsCompleted": 94,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-24T19:29:44-06:00",
+      "firstSeenAt": "2026-11-25T08:20:30-06:00",
       "notes": "",
       "updatedAt": "2026-12-09T08:18:39-06:00",
       "avatar": {
@@ -560,9 +559,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-09T10:41:50-06:00",
+      "lastRunAt": "2026-12-09T11:42:38-06:00",
       "runTimes": [
-        "2026-12-04T17:37:00-06:00",
         "2026-12-04T18:38:00-06:00",
         "2026-12-07T07:45:00-06:00",
         "2026-12-07T08:42:00-06:00",
@@ -591,17 +589,18 @@
         "2026-12-09T07:41:01-06:00",
         "2026-12-09T08:42:32-06:00",
         "2026-12-09T09:40:43-06:00",
-        "2026-12-09T10:41:50-06:00"
+        "2026-12-09T10:41:50-06:00",
+        "2026-12-09T11:42:38-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-09T11:35:00-06:00",
+      "nextRunAt": "2026-12-09T12:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 545,
+      "runsCompleted": 546,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-25T07:43:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-09T10:41:50-06:00",
+      "updatedAt": "2026-12-09T11:42:38-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2005,6 +2004,12 @@
   "feed": [
     {
       "bot": "portfolio-news",
+      "at": "2026-12-09T11:42:38-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2026-12-09T10:41:50-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
@@ -2085,21 +2090,15 @@
       "at": "2026-12-08T18:43:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-08T17:43:45-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 12 setting up",
-      "Next run: Phil · Portfolio News · News check, today 11:35 AM CT",
+      "Next run: Phil · Portfolio News · News check, today 12:35 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-09T10:41:50-06:00"
+    "at": "2026-12-09T11:42:40-06:00"
   },
-  "generatedAt": "2026-12-09T10:41:50-06:00"
+  "generatedAt": "2026-12-09T11:42:40-06:00"
 }
