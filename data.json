@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:15:23-06:00",
+  "updatedAt": "2026-12-10T10:54:59-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -389,7 +389,6 @@
       "lastRun": "Dec 10 morning heads-up: Broadcom and Ciena are the trending names that pass the 20% growth and valuation bar. Broadcom stays a Buy (my target raised to $432 from $424 on a higher FY27 EPS estimate). Ciena is new and a Hold after its premarket drop. Micron and Nvidia stay Holds.",
       "lastRunAt": "2026-12-10T08:08:07-06:00",
       "runTimes": [
-        "2026-11-25T18:50:00-06:00",
         "2026-11-26T08:05:00-06:00",
         "2026-11-26T18:41:00-06:00",
         "2026-11-27T08:12:52-06:00",
@@ -418,7 +417,7 @@
       "waitingOnYou": [],
       "runsCompleted": 87,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-25T18:50:00-06:00",
+      "firstSeenAt": "2026-11-26T08:05:00-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
       "updatedAt": "2026-12-10T08:08:07-06:00",
       "avatar": {
@@ -560,10 +559,9 @@
           ]
         }
       ],
-      "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-10T09:46:10-06:00",
+      "lastRun": "Sent 1 alert",
+      "lastRunAt": "2026-12-10T10:54:06-06:00",
       "runTimes": [
-        "2026-12-07T16:49:09-06:00",
         "2026-12-07T17:39:30-06:00",
         "2026-12-07T18:40:27-06:00",
         "2026-12-08T07:46:50-06:00",
@@ -592,17 +590,18 @@
         "2026-12-09T18:48:16-06:00",
         "2026-12-10T07:40:35-06:00",
         "2026-12-10T08:44:14-06:00",
-        "2026-12-10T09:46:10-06:00"
+        "2026-12-10T09:46:10-06:00",
+        "2026-12-10T10:54:06-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-10T10:35:00-06:00",
-      "latestFinding": "Alerts delivered privately",
+      "nextRunAt": "2026-12-10T11:35:00-06:00",
+      "latestFinding": "Sent 1 alert",
       "waitingOnYou": [],
-      "runsCompleted": 556,
+      "runsCompleted": 557,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-26T07:35:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-10T09:46:10-06:00",
+      "updatedAt": "2026-12-10T10:54:06-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2035,6 +2034,11 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-10T10:54:06-06:00",
+      "text": "Sent 1 alert"
+    },
+    {
       "bot": "sports-picks",
       "at": "2026-12-10T10:13:33-06:00",
       "text": "Working on sports research",
@@ -2117,21 +2121,15 @@
       "at": "2026-12-09T18:48:16-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-09T17:42:51-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "6 of 7 scheduled bots healthy (John · AI Guide late) · 15 items need you · 13 setting up",
-      "Next run: Phil · Portfolio News · News check, today 10:35 AM CT",
-      "Latest: Tom · Sports Picks: Working on sports research"
+      "Next run: Phil · Portfolio News · News check, today 11:35 AM CT",
+      "Latest: Phil · Portfolio News: Sent 1 alert"
     ],
-    "at": "2026-12-10T10:15:23-06:00"
+    "at": "2026-12-10T10:54:59-06:00"
   },
-  "generatedAt": "2026-12-10T10:15:23-06:00"
+  "generatedAt": "2026-12-10T10:54:59-06:00"
 }
