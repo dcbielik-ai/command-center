@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:38:24-06:00",
+  "updatedAt": "2026-12-10T12:42:11-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -559,9 +559,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-10T11:38:24-06:00",
+      "lastRunAt": "2026-12-10T12:42:09-06:00",
       "runTimes": [
-        "2026-12-07T18:40:27-06:00",
         "2026-12-08T07:46:50-06:00",
         "2026-12-08T08:44:50-06:00",
         "2026-12-08T09:48:00-06:00",
@@ -590,17 +589,18 @@
         "2026-12-10T08:44:14-06:00",
         "2026-12-10T09:46:10-06:00",
         "2026-12-10T10:54:06-06:00",
-        "2026-12-10T11:38:24-06:00"
+        "2026-12-10T11:38:24-06:00",
+        "2026-12-10T12:42:09-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-10T12:35:00-06:00",
+      "nextRunAt": "2026-12-10T13:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 558,
+      "runsCompleted": 559,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-26T07:35:00-06:00",
+      "firstSeenAt": "2026-11-26T08:42:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-10T11:38:24-06:00",
+      "updatedAt": "2026-12-10T12:42:09-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -1550,7 +1550,6 @@
       "lastRun": "Thursday brief Dec 10. Wed close after Fed: S&P +0.01% (7,258), Dow -0.01% (50,735), Nasdaq +0.2%; Fed hiked 25bp to 4.00-4.25%, dot plot shows 2-3 more hikes in 2027. Futures Thu (7:09 AM CT): S&P -0.6%, Nasdaq-100 -0.9%, Dow -0.7%. Today: Nov CPI 7:30 AM CT (exp. 3.7%), Huang closed-door House Intelligence testimony, Costco after close. Movers: AVGO +1 to 2% (beat + strong guide), ADBE -6.5% (FY27 guide light), MU -1.2% after +11.1% Wed, BIRK -18%, TGT -2% (Goldman downgrade).",
       "lastRunAt": "2026-12-10T07:30:00-06:00",
       "runTimes": [
-        "2026-11-26T07:30:00-06:00",
         "2026-11-27T07:30:00-06:00",
         "2026-11-29T07:30:00-06:00",
         "2026-11-30T07:30:00-06:00",
@@ -1570,7 +1569,7 @@
       "waitingOnYou": [],
       "runsCompleted": 37,
       "created": "2026-10-29",
-      "firstSeenAt": "2026-11-26T07:30:00-06:00",
+      "firstSeenAt": "2026-11-27T07:30:00-06:00",
       "notes": "Rolling 30-day lookback. Skip Saturday.",
       "updatedAt": "2026-12-10T07:35:00-06:00",
       "avatar": {
@@ -2034,6 +2033,12 @@
   "feed": [
     {
       "bot": "portfolio-news",
+      "at": "2026-12-10T12:42:09-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2026-12-10T11:38:24-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
@@ -2114,21 +2119,15 @@
       "at": "2026-12-09T19:15:51-06:00",
       "text": "Evening command center refresh: synced 41 bots across 16 zones, built and published the dashboard. Added new teammate Wedding Plan (no description yet). New Bot still has no status file.",
       "finding": "Evening refresh Dec 9: Since this morning, Stock Investing ran its afternoon and after-close work. Fundamentals after-close brief: Broadcom beat and raised its AI outlook and is upgraded to Buy. Micron and Marvell drop to Hold. Credo, Sterling and SiTime stay Buys. Nvidia filed its late 10-Q with material-weakness and investigation disclosures and stays a Hold. Technical after-close check: 680 liquid scanned, 144 buy hits, 13 sell warnings; alert sent (ADBE broke its Dec 3 low on 2.5x volume; NTRS broke its October low); SPY and QQQ both still under their 20-day and 200-day averages. no alert sent. After the close, Nvidia filed its delayed quarterly report. AI Guide midday safety check: nothing new met the alert bar, no alert sent. Fairway Daughters weekly calendar: drafted the Dec 14-20 plan, all existing looks . Nothing posted or spent. Still waiting on Dennis for Dec 14-20 calendar feedback, the Post N decision, Pinterest account OK, and shop path. New teammate Wedding Plan was created today with no description and no status file; added to Command HQ as Setting up. New Bot (Tulsa bid watch) still has no status file; the bid log has a Wed Dec 9 ~7:50 AM CT entry: no new relevant open bids. It stays marked as needing attention."
-    },
-    {
-      "bot": "fundamentals-analyst",
-      "at": "2026-12-09T18:52:58-06:00",
-      "text": "Dec 9 after-close brief: Broadcom beat and raised its AI outlook and is upgraded to Buy. Micron and Marvell drop to Hold after price gains cut the upside to my targets. Credo, Sterling and SiTime stay Buys. Nvidia filed its late 10-Q with material-weakness and investigation disclosures and stays a Hold.",
-      "finding": "Broadcom fiscal Q4 revenue was $35.44B vs $34.88B expected, adjusted EPS $3.91 vs $3.81, and it raised fiscal 2027 AI revenue guidance to $125B from $115B; after hours $327.25 (+3.4%), own estimate $424 (+30% from AH). Nvidia's 10-Q was accepted at 3:41 PM CT and discloses material weaknesses plus SEC, DOJ and Commerce investigations, with no restatement reported."
     }
   ],
   "briefing": {
     "lines": [
       "6 of 7 scheduled bots healthy (John · AI Guide late) · 15 items need you · 13 setting up",
-      "Next run: Phil · Portfolio News · News check, today 12:35 PM CT",
+      "Next run: John · AI Guide · Scam watch, today 12:50 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-10T11:38:24-06:00"
+    "at": "2026-12-10T12:42:11-06:00"
   },
-  "generatedAt": "2026-12-10T11:38:24-06:00"
+  "generatedAt": "2026-12-10T12:42:11-06:00"
 }
