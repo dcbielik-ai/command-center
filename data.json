@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:26:37-06:00",
+  "updatedAt": "2026-12-10T09:46:27-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -561,9 +561,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-10T08:44:14-06:00",
+      "lastRunAt": "2026-12-10T09:46:10-06:00",
       "runTimes": [
-        "2026-12-07T15:50:00-06:00",
         "2026-12-07T16:49:09-06:00",
         "2026-12-07T17:39:30-06:00",
         "2026-12-07T18:40:27-06:00",
@@ -592,17 +591,18 @@
         "2026-12-09T17:42:51-06:00",
         "2026-12-09T18:48:16-06:00",
         "2026-12-10T07:40:35-06:00",
-        "2026-12-10T08:44:14-06:00"
+        "2026-12-10T08:44:14-06:00",
+        "2026-12-10T09:46:10-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-10T09:35:00-06:00",
+      "nextRunAt": "2026-12-10T10:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 555,
+      "runsCompleted": 556,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-25T17:40:00-06:00",
+      "firstSeenAt": "2026-11-25T18:42:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-10T08:44:14-06:00",
+      "updatedAt": "2026-12-10T09:46:10-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2033,6 +2033,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-10T09:46:10-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "fairway-daughters",
       "at": "2026-12-10T09:26:36-06:00",
       "text": "Working on brand designs",
@@ -2114,20 +2120,15 @@
       "at": "2026-12-09T15:49:00-06:00",
       "text": "After-close check (Dec 9): 680 liquid scanned, 144 buy hits, 13 sell warnings; alert sent (ADBE broke its Dec 3 low on 2.5x volume; NTRS broke its October low).",
       "finding": "SPY +0.05% to 724.75 and QQQ +0.61% to 653.69, both still under their 20d and 200d; ADBE fell 5.7% to 208.10 on 2.5x volume, below 213.38 support; NTRS fell 6.5% to 158.29 on 1.5x volume, below its October low of 159.41; KBE and KRE are new sell warnings."
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-09T15:38:00-06:00",
-      "text": "Sent 1 alert"
     }
   ],
   "briefing": {
     "lines": [
       "6 of 7 scheduled bots healthy (John · AI Guide late) · 15 items need you · 13 setting up",
-      "Next run: Phil · Portfolio News · News check, today 9:35 AM CT",
-      "Latest: Margo · Fairway Daughters: Working on brand designs"
+      "Next run: Tom · Sports Picks · Research session, today 10:00 AM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-10T09:26:37-06:00"
+    "at": "2026-12-10T09:46:27-06:00"
   },
-  "generatedAt": "2026-12-10T09:26:37-06:00"
+  "generatedAt": "2026-12-10T09:46:27-06:00"
 }
