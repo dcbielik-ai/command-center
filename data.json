@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T15:47:29-06:00",
+  "updatedAt": "2026-12-10T16:46:57-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -557,9 +557,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-10T15:44:00-06:00",
+      "lastRunAt": "2026-12-10T16:46:56-06:00",
       "runTimes": [
-        "2026-12-08T10:45:43-06:00",
         "2026-12-08T11:41:38-06:00",
         "2026-12-08T12:46:53-06:00",
         "2026-12-08T13:46:00-06:00",
@@ -588,17 +587,18 @@
         "2026-12-10T12:42:09-06:00",
         "2026-12-10T13:46:09-06:00",
         "2026-12-10T14:49:13-06:00",
-        "2026-12-10T15:44:00-06:00"
+        "2026-12-10T15:44:00-06:00",
+        "2026-12-10T16:46:56-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-10T16:35:00-06:00",
+      "nextRunAt": "2026-12-10T17:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 562,
+      "runsCompleted": 563,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-26T09:44:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-10T15:44:00-06:00",
+      "updatedAt": "2026-12-10T16:46:56-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -975,7 +975,6 @@
       "lastRun": "Working on brand designs",
       "lastRunAt": "2026-12-10T09:26:36-06:00",
       "runTimes": [
-        "2026-11-26T09:25:00-06:00",
         "2026-11-27T09:17:00-06:00",
         "2026-11-28T09:17:00-06:00",
         "2026-11-29T09:25:00-06:00",
@@ -1014,7 +1013,7 @@
       "waitingSince": "2026-11-12T20:08:31.768959-06:00",
       "runsCompleted": 71,
       "created": "2026-10-07",
-      "firstSeenAt": "2026-11-26T09:25:00-06:00",
+      "firstSeenAt": "2026-11-27T09:17:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-10T09:26:36-06:00",
       "avatar": {
@@ -2030,6 +2029,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-10T16:46:56-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "technical-analyst",
       "at": "2026-12-10T15:47:29-06:00",
       "text": "After-close check (Dec 10): 680 liquid scanned, 136 buy hits, 12 sell warnings; broad selloff, alert sent (SPY -2.9% to 703.50, QQQ -3.2% to 632.60; most of this morning's list lost its average).",
@@ -2111,21 +2116,15 @@
       "at": "2026-12-10T08:18:02-06:00",
       "text": "Morning command center refresh: synced 41 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
       "finding": "Morning refresh Dec 10: Since last evening, Stock Investing ran its morning work. Fundamentals morning heads-up: Broadcom stays a Buy with a higher target; Ciena is new and a Hold after its premarket drop; Micron and Nvidia stay Holds. Technical pre-market scan: 680 liquid scanned, 145 buy hits, 12 sell warnings; brief sent (top setups BTI, HSIC, NSC, UPS, AAPL; no new sells since last night); SPY and QQQ both still under their 20-day and 200-day averages. Portfolio News 7:40 AM CT check: nothing new big overnight; no alert sent. Investing Buzz Thursday brief: Wednesday close after the Fed hike, S&P +0.01%, Dow -0.01%, Nasdaq +0.2%; Thursday futures lower; November CPI due 7:30 AM CT. Real Estate: VA Deal Scout 3-day check added 16 VA/assumable rows and logged 1 sale of a tracked low-rate listing (926 rows tracked). AI Lab: the live site records an AI Guide run at Thu Dec 10, 7:55 AM CT (83 runs, next 12:50 PM CT), but AI Guide's local status file still shows the Wed Dec 9 12:54 PM CT midday check, so no briefing details are confirmed here. New Bot (Tulsa bid watch) still has no status file; the bid log has a Thu Dec 10 ~7:51 AM CT entry: no new relevant open bids. It stays marked as needing attention."
-    },
-    {
-      "bot": "fundamentals-analyst",
-      "at": "2026-12-10T08:08:07-06:00",
-      "text": "Dec 10 morning heads-up: Broadcom and Ciena are the trending names that pass the 20% growth and valuation bar. Broadcom stays a Buy (my target raised to $432 from $424 on a higher FY27 EPS estimate). Ciena is new and a Hold after its premarket drop. Micron and Nvidia stay Holds.",
-      "finding": "Ciena reported fiscal 2026 revenue of $6.47B (+36%) and adjusted EPS of $6.98 (from $2.64), raised fiscal 2027 revenue guidance to $8.6B +/- $200M and added a $5B buyback, but Q4 adjusted EPS of $1.89 missed consensus and the stock is -6.2% premarket at $248; own estimate $261 (+5%). Broadcom is $321.75 premarket (+1.7%); fiscal 2027 EPS consensus is now $19.65, own estimate $432 (+34%)."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 13 setting up",
-      "Next run: Phil · Portfolio News · News check, today 4:35 PM CT",
-      "Latest: Mark · Technical Analyst: After-close check (Dec 10): 680 liquid scanned, 136 buy hits, 12 sell warnings; broad…"
+      "Next run: Phil · Portfolio News · News check, today 5:35 PM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-10T15:47:29-06:00"
+    "at": "2026-12-10T16:46:57-06:00"
   },
-  "generatedAt": "2026-12-10T15:47:29-06:00"
+  "generatedAt": "2026-12-10T16:46:57-06:00"
 }
