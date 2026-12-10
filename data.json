@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T15:44:15-06:00",
+  "updatedAt": "2026-12-10T15:47:29-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -464,8 +464,8 @@
           ]
         }
       ],
-      "lastRun": "Pre-market scan (Dec 10, using Dec 9 close): 680 liquid scanned, 145 buy hits, 12 sell warnings; brief sent (top setups BTI, HSIC, NSC, UPS, AAPL; no new sells since last night).",
-      "lastRunAt": "2026-12-10T07:43:00-06:00",
+      "lastRun": "After-close check (Dec 10): 680 liquid scanned, 136 buy hits, 12 sell warnings; broad selloff, alert sent (SPY -2.9% to 703.50, QQQ -3.2% to 632.60; most of this morning's list lost its average).",
+      "lastRunAt": "2026-12-10T15:47:29-06:00",
       "runTimes": [
         "2026-11-26T15:47:00-06:00",
         "2026-11-27T07:50:00-06:00",
@@ -486,17 +486,18 @@
         "2026-12-08T15:50:00-06:00",
         "2026-12-09T07:45:00-06:00",
         "2026-12-09T15:49:00-06:00",
-        "2026-12-10T07:43:00-06:00"
+        "2026-12-10T07:43:00-06:00",
+        "2026-12-10T15:47:29-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-10T15:38:00-06:00",
-      "latestFinding": "SPY 724.75 and QQQ 653.69 still under their 20d and 200d; top pullback setups BTI (59.91, held 50d 58.82), HSIC (86.18), NSC (329.77), UPS (113.80); 12 sell warnings, none new since last night's after-close check (LINK came off).",
+      "nextRunAt": "2026-12-11T07:38:00-06:00",
+      "latestFinding": "SPY fell 2.9% to 703.50 (1.3x vol), below Wednesday's 714.55 low; next support 695.45 (Nov 25) then 686.75 (Nov 20). QQQ fell 3.2% to 632.60, testing the Nov 24 low of 631.15. VIX 26.23. ADBE 204.02 on 3.6x vol, below Wednesday's 206.65 low.",
       "waitingOnYou": [],
-      "runsCompleted": 94,
+      "runsCompleted": 95,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-26T15:47:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-10T07:43:00-06:00",
+      "updatedAt": "2026-12-10T15:47:29-06:00",
       "avatar": {
         "hat": "antenna",
         "head": "#bfe9ff",
@@ -595,7 +596,7 @@
       "waitingOnYou": [],
       "runsCompleted": 562,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-26T08:42:00-06:00",
+      "firstSeenAt": "2026-11-26T09:44:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-10T15:44:00-06:00",
       "avatar": {
@@ -2029,6 +2030,12 @@
   ],
   "feed": [
     {
+      "bot": "technical-analyst",
+      "at": "2026-12-10T15:47:29-06:00",
+      "text": "After-close check (Dec 10): 680 liquid scanned, 136 buy hits, 12 sell warnings; broad selloff, alert sent (SPY -2.9% to 703.50, QQQ -3.2% to 632.60; most of this morning's list lost its average).",
+      "finding": "SPY fell 2.9% to 703.50 (1.3x vol), below Wednesday's 714.55 low; next support 695.45 (Nov 25) then 686.75 (Nov 20). QQQ fell 3.2% to 632.60, testing the Nov 24 low of 631.15. VIX 26.23. ADBE 204.02 on 3.6x vol, below Wednesday's 206.65 low."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-10T15:44:00-06:00",
       "text": "Completed a news check",
@@ -2110,21 +2117,15 @@
       "at": "2026-12-10T08:08:07-06:00",
       "text": "Dec 10 morning heads-up: Broadcom and Ciena are the trending names that pass the 20% growth and valuation bar. Broadcom stays a Buy (my target raised to $432 from $424 on a higher FY27 EPS estimate). Ciena is new and a Hold after its premarket drop. Micron and Nvidia stay Holds.",
       "finding": "Ciena reported fiscal 2026 revenue of $6.47B (+36%) and adjusted EPS of $6.98 (from $2.64), raised fiscal 2027 revenue guidance to $8.6B +/- $200M and added a $5B buyback, but Q4 adjusted EPS of $1.89 missed consensus and the stock is -6.2% premarket at $248; own estimate $261 (+5%). Broadcom is $321.75 premarket (+1.7%); fiscal 2027 EPS consensus is now $19.65, own estimate $432 (+34%)."
-    },
-    {
-      "bot": "va-deal-scout",
-      "at": "2026-12-10T07:45:10-06:00",
-      "text": "Added 16 new deals; 926 deals tracked across TX and OK",
-      "finding": "926 deals tracked"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 13 setting up",
       "Next run: Phil · Portfolio News · News check, today 4:35 PM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Latest: Mark · Technical Analyst: After-close check (Dec 10): 680 liquid scanned, 136 buy hits, 12 sell warnings; broad…"
     ],
-    "at": "2026-12-10T15:44:15-06:00"
+    "at": "2026-12-10T15:47:29-06:00"
   },
-  "generatedAt": "2026-12-10T15:44:15-06:00"
+  "generatedAt": "2026-12-10T15:47:29-06:00"
 }
