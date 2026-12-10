@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:42:45-06:00",
+  "updatedAt": "2026-12-10T07:45:12-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -599,7 +599,7 @@
       "waitingOnYou": [],
       "runsCompleted": 554,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-25T13:37:00-06:00",
+      "firstSeenAt": "2026-11-25T14:39:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-10T07:40:35-06:00",
       "avatar": {
@@ -622,23 +622,24 @@
       "schedule": "Every 3 days at 7:42 AM CT",
       "routines": "Assumable VA listings check every 3 days (TX + OK) (Every 3 days at 7:42 AM CT)",
       "slots": [],
-      "lastRun": "Added 15 new deals; 910 deals tracked across TX and OK",
-      "lastRunAt": "2026-12-07T07:43:12-06:00",
+      "lastRun": "Added 16 new deals; 926 deals tracked across TX and OK",
+      "lastRunAt": "2026-12-10T07:45:10-06:00",
       "runTimes": [
         "2026-11-28T07:44:46-06:00",
         "2026-12-01T07:41:11-06:00",
         "2026-12-04T07:43:17-06:00",
-        "2026-12-07T07:43:12-06:00"
+        "2026-12-07T07:43:12-06:00",
+        "2026-12-10T07:45:10-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-10T07:42:00-06:00",
-      "latestFinding": "910 deals tracked",
+      "nextRunAt": "2026-12-13T07:42:00-06:00",
+      "latestFinding": "926 deals tracked",
       "waitingOnYou": [],
-      "runsCompleted": 36,
+      "runsCompleted": 37,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-28T07:44:46-06:00",
       "notes": "",
-      "updatedAt": "2026-12-07T07:43:12-06:00",
+      "updatedAt": "2026-12-10T07:45:10-06:00",
       "avatar": {
         "hat": "hardhat",
         "head": "#e8d6c0",
@@ -888,7 +889,6 @@
       "lastRun": "Sent a safety alert",
       "lastRunAt": "2026-12-09T12:54:25-06:00",
       "runTimes": [
-        "2026-11-25T12:56:00-06:00",
         "2026-11-26T07:54:01-06:00",
         "2026-11-26T13:00:00-06:00",
         "2026-11-27T12:56:00-06:00",
@@ -915,7 +915,7 @@
       "waitingOnYou": [],
       "runsCompleted": 82,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-25T12:56:00-06:00",
+      "firstSeenAt": "2026-11-26T07:54:01-06:00",
       "notes": "",
       "updatedAt": "2026-12-09T12:54:25-06:00",
       "avatar": {
@@ -2031,6 +2031,12 @@
   ],
   "feed": [
     {
+      "bot": "va-deal-scout",
+      "at": "2026-12-10T07:45:10-06:00",
+      "text": "Added 16 new deals; 926 deals tracked across TX and OK",
+      "finding": "926 deals tracked"
+    },
+    {
       "bot": "technical-analyst",
       "at": "2026-12-10T07:43:00-06:00",
       "text": "Pre-market scan (Dec 10, using Dec 9 close): 680 liquid scanned, 145 buy hits, 12 sell warnings; brief sent (top setups BTI, HSIC, NSC, UPS, AAPL; no new sells since last night).",
@@ -2110,21 +2116,15 @@
       "at": "2026-12-09T12:38:41-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-09T11:42:38-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 13 setting up",
       "Next run: John · AI Guide · AI briefing, today 7:50 AM CT",
-      "Latest: Mark · Technical Analyst: Pre-market scan (Dec 10, using Dec 9 close): 680 liquid scanned, 145 buy hits, 12 sell…"
+      "Latest: Jerry · VA Deal Scout: Added 16 new deals; 926 deals tracked across TX and OK"
     ],
-    "at": "2026-12-10T07:42:45-06:00"
+    "at": "2026-12-10T07:45:12-06:00"
   },
-  "generatedAt": "2026-12-10T07:42:45-06:00"
+  "generatedAt": "2026-12-10T07:45:12-06:00"
 }
