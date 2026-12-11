@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T18:40:13-06:00",
+  "updatedAt": "2026-12-10T18:48:14-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -384,8 +384,8 @@
           ]
         }
       ],
-      "lastRun": "Dec 10 morning heads-up: Broadcom and Ciena are the trending names that pass the 20% growth and valuation bar. Broadcom stays a Buy (my target raised to $432 from $424 on a higher FY27 EPS estimate). Ciena is new and a Hold after its premarket drop. Micron and Nvidia stay Holds.",
-      "lastRunAt": "2026-12-10T08:08:07-06:00",
+      "lastRun": "Dec 10 after-close brief: stocks sold off (S&P 500 -2.91% to 7,046.57, Nasdaq -3.03%, Dow -3.13%). Marvell and Ciena upgraded to Buy. Credo, Broadcom, Sterling and SiTime stay Buys. Costco's after-hours quarter was in line excluding one-time items and fails the 20% growth bar.",
+      "lastRunAt": "2026-12-10T18:48:12-06:00",
       "runTimes": [
         "2026-11-26T18:41:00-06:00",
         "2026-11-27T08:12:52-06:00",
@@ -406,17 +406,18 @@
         "2026-12-08T18:50:32-06:00",
         "2026-12-09T08:14:38-06:00",
         "2026-12-09T18:52:58-06:00",
-        "2026-12-10T08:08:07-06:00"
+        "2026-12-10T08:08:07-06:00",
+        "2026-12-10T18:48:12-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-10T18:40:00-06:00",
-      "latestFinding": "Ciena reported fiscal 2026 revenue of $6.47B (+36%) and adjusted EPS of $6.98 (from $2.64), raised fiscal 2027 revenue guidance to $8.6B +/- $200M and added a $5B buyback, but Q4 adjusted EPS of $1.89 missed consensus and the stock is -6.2% premarket at $248; own estimate $261 (+5%). Broadcom is $321.75 premarket (+1.7%); fiscal 2027 EPS consensus is now $19.65, own estimate $432 (+34%).",
+      "nextRunAt": "2026-12-11T08:01:00-06:00",
+      "latestFinding": "Marvell closed at $145.17, under the ~$150 Buy line; my target $173 (+19%). Ciena closed at $233.57 (-11.6%) while fiscal 2027 EPS consensus rose to $12.96 from $11.87; my target $285 ($12.96 x 22, +22%), start small because of the inventory-driven EPS miss. Broadcom my target $433 ($19.70 x 22, +34%).",
       "waitingOnYou": [],
-      "runsCompleted": 87,
+      "runsCompleted": 88,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-26T18:41:00-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
-      "updatedAt": "2026-12-10T08:08:07-06:00",
+      "updatedAt": "2026-12-10T18:48:12-06:00",
       "avatar": {
         "hat": "mortarboard",
         "head": "#b9f5d0",
@@ -596,7 +597,7 @@
       "waitingOnYou": [],
       "runsCompleted": 565,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-26T10:44:00-06:00",
+      "firstSeenAt": "2026-11-26T11:40:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-10T18:40:11-06:00",
       "avatar": {
@@ -2028,6 +2029,12 @@
   ],
   "feed": [
     {
+      "bot": "fundamentals-analyst",
+      "at": "2026-12-10T18:48:12-06:00",
+      "text": "Dec 10 after-close brief: stocks sold off (S&P 500 -2.91% to 7,046.57, Nasdaq -3.03%, Dow -3.13%). Marvell and Ciena upgraded to Buy. Credo, Broadcom, Sterling and SiTime stay Buys. Costco's after-hours quarter was in line excluding one-time items and fails the 20% growth bar.",
+      "finding": "Marvell closed at $145.17, under the ~$150 Buy line; my target $173 (+19%). Ciena closed at $233.57 (-11.6%) while fiscal 2027 EPS consensus rose to $12.96 from $11.87; my target $285 ($12.96 x 22, +22%), start small because of the inventory-driven EPS miss. Broadcom my target $433 ($19.70 x 22, +34%)."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-10T18:40:11-06:00",
       "text": "Completed a news check",
@@ -2109,21 +2116,15 @@
       "at": "2026-12-10T09:46:10-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "fairway-daughters",
-      "at": "2026-12-10T09:26:36-06:00",
-      "text": "Working on brand designs",
-      "finding": "Details stay private until launch"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 13 setting up",
       "Next run: Kevin · Chief of Staff · Command center refresh, today 7:10 PM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Latest: Tim · Fundamentals Analyst: Dec 10 after-close brief: stocks sold off (S&P 500 -2.91% to 7,046.57, Nasdaq -3.03%,…"
     ],
-    "at": "2026-12-10T18:40:13-06:00"
+    "at": "2026-12-10T18:48:14-06:00"
   },
-  "generatedAt": "2026-12-10T18:40:13-06:00"
+  "generatedAt": "2026-12-10T18:48:14-06:00"
 }
