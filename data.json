@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T13:45:04-06:00",
+  "updatedAt": "2026-12-11T14:36:39-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -559,9 +559,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-11T13:46:00-06:00",
+      "lastRunAt": "2026-12-11T14:38:00-06:00",
       "runTimes": [
-        "2026-12-09T08:42:32-06:00",
         "2026-12-09T09:40:43-06:00",
         "2026-12-09T10:41:50-06:00",
         "2026-12-09T11:42:38-06:00",
@@ -590,17 +589,18 @@
         "2026-12-11T10:47:00-06:00",
         "2026-12-11T11:50:00-06:00",
         "2026-12-11T12:39:31-06:00",
-        "2026-12-11T13:46:00-06:00"
+        "2026-12-11T13:46:00-06:00",
+        "2026-12-11T14:38:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-11T14:35:00-06:00",
+      "nextRunAt": "2026-12-11T15:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 572,
+      "runsCompleted": 573,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-27T08:42:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-11T13:46:00-06:00",
+      "updatedAt": "2026-12-11T14:38:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2032,6 +2032,12 @@
   "feed": [
     {
       "bot": "portfolio-news",
+      "at": "2026-12-11T14:38:00-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2026-12-11T13:46:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
@@ -2111,21 +2117,15 @@
       "at": "2026-12-10T19:13:48-06:00",
       "text": "Evening command center refresh: synced 41 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
       "finding": "Evening refresh Dec 10: Since this morning, Stock Investing ran its afternoon and evening work. Fundamentals after-close brief: stocks sold off (S&P 500 -2.91% to 7,046.57, Nasdaq -3.03%, Dow -3.13%). Marvell and Ciena upgraded to Buy. Credo, Broadcom, Sterling and SiTime stay Buys. Technical after-close check: 680 liquid scanned, 136 buy hits, 12 sell warnings; broad selloff, alert sent (SPY -2.9% to 703.50, QQQ -3.2% to 632.60). Portfolio News checked through 6:40 PM CT: one alert earlier today that Serve Robotics fell about 10% with no company news found; later checks found nothing new big and sent no alert. Sports Zone: Sports Picks posted the Thursday CFB/NFL card (NFL Week 14 + Army-Navy) and the UFC 335 card; no CFB/NFL leg passed the full filter, and UFC 335 has no strong edge. Fairway Daughters daily post draft: skipped a new draft; Post N decision and the content calendar are still waiting on Dennis. Nothing posted or spent. AI Lab: AI Guide midday safety check at 12:54 PM CT: nothing new met the alert bar; no alert sent. New Bot (Tulsa bid watch) still has no status file; the bid log has a Thu Dec 10 ~7:51 AM CT entry: no new relevant open bids. It stays marked as needing attention."
-    },
-    {
-      "bot": "fundamentals-analyst",
-      "at": "2026-12-10T18:48:12-06:00",
-      "text": "Dec 10 after-close brief: stocks sold off (S&P 500 -2.91% to 7,046.57, Nasdaq -3.03%, Dow -3.13%). Marvell and Ciena upgraded to Buy. Credo, Broadcom, Sterling and SiTime stay Buys. Costco's after-hours quarter was in line excluding one-time items and fails the 20% growth bar.",
-      "finding": "Marvell closed at $145.17, under the ~$150 Buy line; my target $173 (+19%). Ciena closed at $233.57 (-11.6%) while fiscal 2027 EPS consensus rose to $12.96 from $11.87; my target $285 ($12.96 x 22, +22%), start small because of the inventory-driven EPS miss. Broadcom my target $433 ($19.70 x 22, +34%)."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 13 setting up",
-      "Next run: Phil · Portfolio News · News check, today 2:35 PM CT",
+      "Next run: Phil · Portfolio News · News check, today 3:35 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-11T13:45:04-06:00"
+    "at": "2026-12-11T14:36:39-06:00"
   },
-  "generatedAt": "2026-12-11T13:45:04-06:00"
+  "generatedAt": "2026-12-11T14:36:39-06:00"
 }
