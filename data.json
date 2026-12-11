@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:13:49-06:00",
+  "updatedAt": "2026-12-11T07:36:17-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -598,7 +598,7 @@
       "waitingOnYou": [],
       "runsCompleted": 565,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-26T12:36:00-06:00",
+      "firstSeenAt": "2026-11-26T13:41:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-10T18:40:11-06:00",
       "avatar": {
@@ -1545,8 +1545,8 @@
           ]
         }
       ],
-      "lastRun": "Thursday brief Dec 10. Wed close after Fed: S&P +0.01% (7,258), Dow -0.01% (50,735), Nasdaq +0.2%; Fed hiked 25bp to 4.00-4.25%, dot plot shows 2-3 more hikes in 2027. Futures Thu (7:09 AM CT): S&P -0.6%, Nasdaq-100 -0.9%, Dow -0.7%. Today: Nov CPI 7:30 AM CT (exp. 3.7%), Huang closed-door House Intelligence testimony, Costco after close. Movers: AVGO +1 to 2% (beat + strong guide), ADBE -6.5% (FY27 guide light), MU -1.2% after +11.1% Wed, BIRK -18%, TGT -2% (Goldman downgrade).",
-      "lastRunAt": "2026-12-10T07:30:00-06:00",
+      "lastRun": "Friday brief Dec 11. Thu wipeout: S&P -2.91% (7,046.57), Dow -3.13% (49,148.59, -1,586.58 pts), Nasdaq -3.03% (23,334.34). Nov CPI: monthly -0.1% on gasoline -8.6%, but annual still 3.7%; core +0.2% m/m, 2.9% y/y. Nscale paused West Virginia data-center build over financing. Futures Fri ~7:24 AM CT mixed: Dow -0.1%, S&P flat, Nasdaq-100 +0.2%. Senate funding vote today before midnight deadline. Movers: GME -13% (plan to sell up to 600M shares), PL -16.7%, RH -10% to -13%, SFIX +18%, MU/chips bouncing premarket.",
+      "lastRunAt": "2026-12-11T07:30:00-06:00",
       "runTimes": [
         "2026-11-27T07:30:00-06:00",
         "2026-11-29T07:30:00-06:00",
@@ -1559,17 +1559,18 @@
         "2026-12-07T07:30:00-06:00",
         "2026-12-08T07:30:00-06:00",
         "2026-12-09T07:30:00-06:00",
-        "2026-12-10T07:30:00-06:00"
+        "2026-12-10T07:30:00-06:00",
+        "2026-12-11T07:30:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-11T07:30:00-06:00",
-      "latestFinding": "Reddit spikes: AVGO 47 to 217 (Q4 beat, AI chip sales +245%, buyback), MU 95 to 209 (+11.1% as CHIPS Act buyback limit ended), ADBE 1 to 61 (weak FY27 outlook; Burry added), GME 19 to 50 (retail YTD-performance post). LULU cooled 97 to 36, PWC 62 to 10, AMD 86 to 49. WSB mood bearish (-0.30).",
+      "nextRunAt": "2026-12-13T07:30:00-06:00",
+      "latestFinding": "Reddit spikes vs Thu morning: SPY 274 to 606 (Thursday ~3% selloff), QQQ 123 to 201, VOO 36 to 70, GME 50 to 99 (600M-share ATM tied to eBay pursuit), AMD 49 to 87 (-6.9% Thu), GOOG 47 to 79 (-3.7% Thu), SPCX 22 to 56 (rose 0.9% on Arizona Colossus 3 zoning). NVDA still #1 at 1,108 (from 1,062). Cooled: AVGO 217 to 78, MU 209 to 151, ADBE 61 to 12. WSB mood more bearish (-0.45 vs -0.30). Mostly news-driven.",
       "waitingOnYou": [],
-      "runsCompleted": 37,
+      "runsCompleted": 38,
       "created": "2026-10-29",
       "firstSeenAt": "2026-11-27T07:30:00-06:00",
       "notes": "Rolling 30-day lookback. Skip Saturday.",
-      "updatedAt": "2026-12-10T07:35:00-06:00",
+      "updatedAt": "2026-12-11T07:45:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#d4f5e8",
@@ -2030,6 +2031,12 @@
   ],
   "feed": [
     {
+      "bot": "investing-buzz",
+      "at": "2026-12-11T07:30:00-06:00",
+      "text": "Friday brief Dec 11. Thu wipeout: S&P -2.91% (7,046.57), Dow -3.13% (49,148.59, -1,586.58 pts), Nasdaq -3.03% (23,334.34). Nov CPI: monthly -0.1% on gasoline -8.6%, but annual still 3.7%; core +0.2% m/m, 2.9% y/y. Nscale paused West Virginia data-center build over financing. Futures Fri ~7:24 AM CT mixed: Dow -0.1%, S&P flat, Nasdaq-100 +0.2%. Senate funding vote today before midnight deadline. Movers: GME -13% (plan to sell up to 600M shares), PL -16.7%, RH -10% to -13%, SFIX +18%, MU/chips bouncing premarket.",
+      "finding": "Reddit spikes vs Thu morning: SPY 274 to 606 (Thursday ~3% selloff), QQQ 123 to 201, VOO 36 to 70, GME 50 to 99 (600M-share ATM tied to eBay pursuit), AMD 49 to 87 (-6.9% Thu), GOOG 47 to 79 (-3.7% Thu), SPCX 22 to 56 (rose 0.9% on Arizona Colossus 3 zoning). NVDA still #1 at 1,108 (from 1,062). Cooled: AVGO 217 to 78, MU 209 to 151, ADBE 61 to 12. WSB mood more bearish (-0.45 vs -0.30). Mostly news-driven."
+    },
+    {
       "bot": "chief-of-staff",
       "at": "2026-12-10T19:13:48-06:00",
       "text": "Evening command center refresh: synced 41 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
@@ -2111,21 +2118,15 @@
       "at": "2026-12-10T10:13:33-06:00",
       "text": "Working on sports research",
       "finding": "Details stay private"
-    },
-    {
-      "bot": "sports-picks",
-      "at": "2026-12-10T10:03:43-06:00",
-      "text": "Working on sports research",
-      "finding": "Details stay private"
     }
   ],
   "briefing": {
     "lines": [
-      "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 13 setting up",
-      "Next run: Kevin · Chief of Staff · Japan trip bots quality check, tomorrow 7:00 AM CT",
-      "Latest: Kevin · Chief of Staff: Evening command center refresh: synced 41 bots across 16 zones, built and published…"
+      "7 of 7 scheduled bots healthy · 15 items need you · 13 setting up",
+      "Next run: Mark · Technical Analyst · Pre-market technical scan, today 7:38 AM CT",
+      "Latest: Norbert · Investing Buzz: Friday brief Dec 11. Thu wipeout: S&P -2.91% (7,046.57), Dow -3.13% (49,148.59,…"
     ],
-    "at": "2026-12-10T19:13:49-06:00"
+    "at": "2026-12-11T07:36:17-06:00"
   },
-  "generatedAt": "2026-12-10T19:13:49-06:00"
+  "generatedAt": "2026-12-11T07:36:17-06:00"
 }
