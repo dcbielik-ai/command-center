@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:36:17-06:00",
+  "updatedAt": "2026-12-11T07:38:24-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -558,10 +558,9 @@
           ]
         }
       ],
-      "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-10T18:40:11-06:00",
+      "lastRun": "Sent 1 alert",
+      "lastRunAt": "2026-12-11T07:39:00-06:00",
       "runTimes": [
-        "2026-12-08T13:46:00-06:00",
         "2026-12-08T14:44:00-06:00",
         "2026-12-08T15:40:01-06:00",
         "2026-12-08T16:46:59-06:00",
@@ -590,17 +589,18 @@
         "2026-12-10T15:44:00-06:00",
         "2026-12-10T16:46:56-06:00",
         "2026-12-10T17:43:35-06:00",
-        "2026-12-10T18:40:11-06:00"
+        "2026-12-10T18:40:11-06:00",
+        "2026-12-11T07:39:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-11T07:35:00-06:00",
-      "latestFinding": "Alerts delivered privately",
+      "nextRunAt": "2026-12-11T08:35:00-06:00",
+      "latestFinding": "Sent 1 alert",
       "waitingOnYou": [],
-      "runsCompleted": 565,
+      "runsCompleted": 566,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-26T13:41:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-10T18:40:11-06:00",
+      "updatedAt": "2026-12-11T07:39:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -888,7 +888,6 @@
       "lastRun": "Sent a safety alert",
       "lastRunAt": "2026-12-10T12:54:17-06:00",
       "runTimes": [
-        "2026-11-26T13:00:00-06:00",
         "2026-11-27T12:56:00-06:00",
         "2026-11-28T13:02:00-06:00",
         "2026-11-29T12:58:00-06:00",
@@ -914,7 +913,7 @@
       "waitingOnYou": [],
       "runsCompleted": 83,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-26T13:00:00-06:00",
+      "firstSeenAt": "2026-11-27T12:56:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-10T12:54:17-06:00",
       "avatar": {
@@ -2031,6 +2030,11 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-11T07:39:00-06:00",
+      "text": "Sent 1 alert"
+    },
+    {
       "bot": "investing-buzz",
       "at": "2026-12-11T07:30:00-06:00",
       "text": "Friday brief Dec 11. Thu wipeout: S&P -2.91% (7,046.57), Dow -3.13% (49,148.59, -1,586.58 pts), Nasdaq -3.03% (23,334.34). Nov CPI: monthly -0.1% on gasoline -8.6%, but annual still 3.7%; core +0.2% m/m, 2.9% y/y. Nscale paused West Virginia data-center build over financing. Futures Fri ~7:24 AM CT mixed: Dow -0.1%, S&P flat, Nasdaq-100 +0.2%. Senate funding vote today before midnight deadline. Movers: GME -13% (plan to sell up to 600M shares), PL -16.7%, RH -10% to -13%, SFIX +18%, MU/chips bouncing premarket.",
@@ -2112,21 +2116,15 @@
       "bot": "portfolio-news",
       "at": "2026-12-10T10:54:06-06:00",
       "text": "Sent 1 alert"
-    },
-    {
-      "bot": "sports-picks",
-      "at": "2026-12-10T10:13:33-06:00",
-      "text": "Working on sports research",
-      "finding": "Details stay private"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 13 setting up",
-      "Next run: Mark · Technical Analyst · Pre-market technical scan, today 7:38 AM CT",
-      "Latest: Norbert · Investing Buzz: Friday brief Dec 11. Thu wipeout: S&P -2.91% (7,046.57), Dow -3.13% (49,148.59,…"
+      "Next run: Tim · Fundamentals Analyst · Daily trending stocks heads-up, today 8:01 AM CT",
+      "Latest: Phil · Portfolio News: Sent 1 alert"
     ],
-    "at": "2026-12-11T07:36:17-06:00"
+    "at": "2026-12-11T07:38:24-06:00"
   },
-  "generatedAt": "2026-12-11T07:36:17-06:00"
+  "generatedAt": "2026-12-11T07:38:24-06:00"
 }
