@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T07:34:45-06:00",
+  "updatedAt": "2026-12-13T09:04:53-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -597,7 +597,7 @@
       "waitingOnYou": [],
       "runsCompleted": 577,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-27T16:43:00-06:00",
+      "firstSeenAt": "2026-11-27T17:40:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-11T18:36:00-06:00",
       "avatar": {
@@ -824,11 +824,12 @@
       "routines": "Not confirmed yet",
       "slots": [],
       "lastRun": "Completed a run",
-      "lastRunAt": "2026-12-12T15:41:42-06:00",
+      "lastRunAt": "2026-12-13T09:04:52-06:00",
       "runTimes": [
         "2026-10-10T13:09:12-05:00",
         "2026-12-12T15:29:00-06:00",
-        "2026-12-12T15:41:42-06:00"
+        "2026-12-12T15:41:42-06:00",
+        "2026-12-13T09:04:52-06:00"
       ],
       "nextRun": "Not scheduled yet",
       "latestFinding": "Details stay private until launch",
@@ -836,11 +837,11 @@
         "Needs your approval"
       ],
       "waitingSince": "2026-10-04T16:25:24-05:00",
-      "runsCompleted": 10,
+      "runsCompleted": 11,
       "created": "2026-10-04",
       "firstSeenAt": "2026-10-10T13:09:12-05:00",
       "notes": "",
-      "updatedAt": "2026-12-12T15:41:42-06:00",
+      "updatedAt": "2026-12-13T09:04:52-06:00",
       "avatar": {
         "hat": "headset",
         "head": "#d9fff0",
@@ -2034,6 +2035,12 @@
   ],
   "feed": [
     {
+      "bot": "listings-marketing",
+      "at": "2026-12-13T09:04:52-06:00",
+      "text": "Completed a run",
+      "finding": "Details stay private until launch"
+    },
+    {
       "bot": "va-deal-scout",
       "at": "2026-12-13T07:34:45-06:00",
       "text": "Added 15 new deals; 941 deals tracked across TX and OK",
@@ -2116,21 +2123,15 @@
       "at": "2026-12-11T14:38:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-11T13:46:00-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 13 setting up",
       "Next run: John · AI Guide · Scam watch, today 12:50 PM CT",
-      "Latest: Jerry · VA Deal Scout: Added 15 new deals; 941 deals tracked across TX and OK"
+      "Latest: Chris · Listings & Marketing: Completed a run"
     ],
-    "at": "2026-12-13T07:34:45-06:00"
+    "at": "2026-12-13T09:04:53-06:00"
   },
-  "generatedAt": "2026-12-13T07:34:45-06:00"
+  "generatedAt": "2026-12-13T09:04:53-06:00"
 }
