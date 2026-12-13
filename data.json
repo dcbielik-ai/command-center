@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T07:34:22-06:00",
+  "updatedAt": "2026-12-13T07:34:45-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -469,7 +469,6 @@
       "lastRun": "After-close scan (Dec 11 close): 680 liquid scanned, 145 buy hits, 13 sell warnings (none new); alert sent on SHOP/AVGO/RCL volume moves.",
       "lastRunAt": "2026-12-11T15:38:59-06:00",
       "runTimes": [
-        "2026-11-27T15:45:00-06:00",
         "2026-11-30T07:50:00-06:00",
         "2026-11-30T15:45:00-06:00",
         "2026-12-01T07:50:00-06:00",
@@ -497,7 +496,7 @@
       "waitingOnYou": [],
       "runsCompleted": 97,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-27T15:45:00-06:00",
+      "firstSeenAt": "2026-11-30T07:50:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-11T15:38:59-06:00",
       "avatar": {
@@ -621,24 +620,25 @@
       "schedule": "Every 3 days at 7:42 AM CT",
       "routines": "Assumable VA listings check every 3 days (TX + OK) (Every 3 days at 7:42 AM CT)",
       "slots": [],
-      "lastRun": "Added 16 new deals; 926 deals tracked across TX and OK",
-      "lastRunAt": "2026-12-10T07:45:10-06:00",
+      "lastRun": "Added 15 new deals; 941 deals tracked across TX and OK",
+      "lastRunAt": "2026-12-13T07:34:45-06:00",
       "runTimes": [
         "2026-11-28T07:44:46-06:00",
         "2026-12-01T07:41:11-06:00",
         "2026-12-04T07:43:17-06:00",
         "2026-12-07T07:43:12-06:00",
-        "2026-12-10T07:45:10-06:00"
+        "2026-12-10T07:45:10-06:00",
+        "2026-12-13T07:34:45-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-13T07:42:00-06:00",
-      "latestFinding": "926 deals tracked",
+      "nextRunAt": "2026-12-16T07:42:00-06:00",
+      "latestFinding": "941 deals tracked",
       "waitingOnYou": [],
-      "runsCompleted": 37,
+      "runsCompleted": 38,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-28T07:44:46-06:00",
       "notes": "",
-      "updatedAt": "2026-12-10T07:45:10-06:00",
+      "updatedAt": "2026-12-13T07:34:45-06:00",
       "avatar": {
         "hat": "hardhat",
         "head": "#e8d6c0",
@@ -2034,6 +2034,12 @@
   ],
   "feed": [
     {
+      "bot": "va-deal-scout",
+      "at": "2026-12-13T07:34:45-06:00",
+      "text": "Added 15 new deals; 941 deals tracked across TX and OK",
+      "finding": "941 deals tracked"
+    },
+    {
       "bot": "investing-buzz",
       "at": "2026-12-13T07:30:00-06:00",
       "text": "Sunday brief Dec 13. Fri close: S&P +0.28% (7,066.17), Nasdaq +1.09% (23,587.96), Dow -0.31% (48,993.88); week S&P -3.2%, Dow -3.5%, Nasdaq -2.5% after the Fed hike (2 more penciled for 2027) and AI-financing jitters. Shutdown averted: stopgap through Mar 19 signed Sat. Week ahead: Oracle earnings Mon after close, PPI Tue, Micron Thu, BOJ Fri. 10Y 4.88%, yen ~161/$.",
@@ -2116,21 +2122,15 @@
       "at": "2026-12-11T13:46:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "ai-guide",
-      "at": "2026-12-11T13:00:38-06:00",
-      "text": "Sent a safety alert",
-      "finding": "Safety details shared privately"
     }
   ],
   "briefing": {
     "lines": [
       "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 13 setting up",
       "Next run: John · AI Guide · Scam watch, today 12:50 PM CT",
-      "Latest: Norbert · Investing Buzz: Sunday brief Dec 13. Fri close: S&P +0.28% (7,066.17), Nasdaq +1.09% (23,587.96), Dow…"
+      "Latest: Jerry · VA Deal Scout: Added 15 new deals; 941 deals tracked across TX and OK"
     ],
-    "at": "2026-12-13T07:34:22-06:00"
+    "at": "2026-12-13T07:34:45-06:00"
   },
-  "generatedAt": "2026-12-13T07:34:22-06:00"
+  "generatedAt": "2026-12-13T07:34:45-06:00"
 }
