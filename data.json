@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T09:04:53-06:00",
+  "updatedAt": "2026-12-13T09:19:02-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -973,7 +973,7 @@
       "zone": "fairway",
       "className": "Brand Lead",
       "role": "Brand lead for a side venture: runs design direction, the product line, social, and launch planning. Details stay private until launch.",
-      "status": "waiting",
+      "status": "Waiting on Dennis",
       "schedule": "Not scheduled yet",
       "routines": "Not confirmed yet",
       "slots": [],
@@ -2131,7 +2131,7 @@
       "Next run: John · AI Guide · Scam watch, today 12:50 PM CT",
       "Latest: Chris · Listings & Marketing: Completed a run"
     ],
-    "at": "2026-12-13T09:04:53-06:00"
+    "at": "2026-12-13T09:19:02-06:00"
   },
-  "generatedAt": "2026-12-13T09:04:53-06:00"
+  "generatedAt": "2026-12-13T09:19:02-06:00"
 }
