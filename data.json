@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:36:39-06:00",
+  "updatedAt": "2026-12-14T12:40:39-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -469,7 +469,6 @@
       "lastRun": "Pre-market scan (Dec 11 close, latest completed session): 680 liquid scanned, 143 buy hits, 13 sell warnings (NVDA, TSM, TAO, ASTER new).",
       "lastRunAt": "2026-12-14T07:50:00-06:00",
       "runTimes": [
-        "2026-11-30T07:50:00-06:00",
         "2026-11-30T15:45:00-06:00",
         "2026-12-01T07:50:00-06:00",
         "2026-12-01T15:50:00-06:00",
@@ -497,7 +496,7 @@
       "waitingOnYou": [],
       "runsCompleted": 98,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-30T07:50:00-06:00",
+      "firstSeenAt": "2026-11-30T15:45:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-14T07:50:00-06:00",
       "avatar": {
@@ -559,9 +558,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-14T11:50:00-06:00",
+      "lastRunAt": "2026-12-14T12:45:00-06:00",
       "runTimes": [
-        "2026-12-09T18:48:16-06:00",
         "2026-12-10T07:40:35-06:00",
         "2026-12-10T08:44:14-06:00",
         "2026-12-10T09:46:10-06:00",
@@ -590,17 +588,18 @@
         "2026-12-14T08:45:00-06:00",
         "2026-12-14T09:45:00-06:00",
         "2026-12-14T10:50:00-06:00",
-        "2026-12-14T11:50:00-06:00"
+        "2026-12-14T11:50:00-06:00",
+        "2026-12-14T12:45:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-14T12:35:00-06:00",
+      "nextRunAt": "2026-12-14T13:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 582,
+      "runsCompleted": 583,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-30T08:36:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-14T11:50:00-06:00",
+      "updatedAt": "2026-12-14T12:45:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2061,6 +2060,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-14T12:45:00-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "travel-agent",
       "at": "2026-12-14T12:36:39-06:00",
       "text": "Completed a deal search",
@@ -2140,21 +2145,15 @@
       "at": "2026-12-14T07:30:00-06:00",
       "text": "Monday brief Dec 14. Futures +0.2% (Dow/S&P), Nasdaq flat ahead of Oracle earnings tonight, Lutnick Senate testimony Thu, Micron Thu, PPI/retail sales, Trump-Xi Tue, triple witching Fri. Goldman: S&P -10% from Oct 6 high; S&P ex-AI +3%.",
       "finding": "Mild spike alert: NBIS 3->25 mentions (#51->#7) after -17.1% week on neocloud financing fears. SOXL/SNDK/AVGO also jumped off low Sunday base. Top 5: NVDA 294, SPY 97, MU 55, QQQ 34, ORCL 27. Anthropic -3.3% premarket ahead of Dec 15 lockup expiry (~303M shares)."
-    },
-    {
-      "bot": "ai-guide",
-      "at": "2026-12-13T13:01:00-06:00",
-      "text": "Sent a safety alert",
-      "finding": "Safety details shared privately"
     }
   ],
   "briefing": {
     "lines": [
       "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
       "Next run: John · AI Guide · Scam watch, today 12:50 PM CT",
-      "Latest: Carl · Travel Agent: Completed a deal search"
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-14T12:36:39-06:00"
+    "at": "2026-12-14T12:40:39-06:00"
   },
-  "generatedAt": "2026-12-14T12:36:39-06:00"
+  "generatedAt": "2026-12-14T12:40:39-06:00"
 }
