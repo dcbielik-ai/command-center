@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:12:53-06:00",
+  "updatedAt": "2026-12-14T08:38:59-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -752,24 +752,25 @@
       "routines": "Set up",
       "slots": [],
       "lastRun": "Completed a run",
-      "lastRunAt": "2026-12-07T08:48:00-06:00",
+      "lastRunAt": "2026-12-14T08:38:59-06:00",
       "runTimes": [
         "2026-11-30T08:42:43-06:00",
         "2026-12-07T08:48:00-06:00",
-        "2026-12-07T09:05:00-06:00"
+        "2026-12-07T09:05:00-06:00",
+        "2026-12-14T08:38:59-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-14T08:40:00-06:00",
+      "nextRunAt": "2026-12-21T08:31:00-06:00",
       "latestFinding": "Details stay private until launch",
       "waitingOnYou": [
         "Needs your approval"
       ],
       "waitingSince": "2026-10-12T09:06:54-05:00",
-      "runsCompleted": 12,
+      "runsCompleted": 13,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-30T08:42:43-06:00",
       "notes": "",
-      "updatedAt": "2026-12-07T08:48:00-06:00",
+      "updatedAt": "2026-12-14T08:38:59-06:00",
       "avatar": {
         "hat": "beanie",
         "head": "#ffe0f0",
@@ -1552,7 +1553,6 @@
       "lastRun": "Monday brief Dec 14. Futures +0.2% (Dow/S&P), Nasdaq flat ahead of Oracle earnings tonight, Lutnick Senate testimony Thu, Micron Thu, PPI/retail sales, Trump-Xi Tue, triple witching Fri. Goldman: S&P -10% from Oct 6 high; S&P ex-AI +3%.",
       "lastRunAt": "2026-12-14T07:30:00-06:00",
       "runTimes": [
-        "2026-11-29T07:30:00-06:00",
         "2026-11-30T07:30:00-06:00",
         "2026-12-01T07:30:00-06:00",
         "2026-12-02T07:30:00-06:00",
@@ -1573,7 +1573,7 @@
       "waitingOnYou": [],
       "runsCompleted": 40,
       "created": "2026-10-29",
-      "firstSeenAt": "2026-11-29T07:30:00-06:00",
+      "firstSeenAt": "2026-11-30T07:30:00-06:00",
       "notes": "Rolling 30-day lookback. Skip Saturday.",
       "updatedAt": "2026-12-14T07:45:00-06:00",
       "avatar": {
@@ -2064,6 +2064,12 @@
   ],
   "feed": [
     {
+      "bot": "trend-scout",
+      "at": "2026-12-14T08:38:59-06:00",
+      "text": "Completed a run",
+      "finding": "Details stay private until launch"
+    },
+    {
       "bot": "fundamentals-analyst",
       "at": "2026-12-14T08:20:00-06:00",
       "text": "Dec 14 pre-market heads-up: 5 trending names pass the growth bar (Oracle, Coherent, Micron, Nvidia, GE Vernova) but all are Holds today; Anthropic lockup, Bristol Myers trial miss and Boeing engine news are hype without fundamentals.",
@@ -2145,21 +2151,15 @@
       "at": "2026-12-12T09:24:00-06:00",
       "text": "Working on brand designs",
       "finding": "Details stay private until launch"
-    },
-    {
-      "bot": "chief-of-staff",
-      "at": "2026-12-11T19:16:04-06:00",
-      "text": "Evening command center refresh: synced 41 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
-      "finding": "Evening refresh Dec 11: Since this morning, Stock Investing ran its afternoon and evening work. Fundamentals after-close brief: chip stocks rebounded and Broadcom jumped 8.7% to (still a Buy, target ); Dell kept falling to (Buy, start small, target ); Applied Materials and Onto Innovation are new Buys; Diodes moves up to Buy; SiTime drops to Hold after its rally. Technical after-close scan: 680 liquid scanned, 145 buy hits, 13 sell warnings (none new); alert sent on SHOP/AVGO/RCL volume moves. SPY 705.29 (+0.25%), QQQ 640.57 (+1.26%). Portfolio News kept checking through the afternoon; the 6:36 PM CT check found no new big items and sent no alert. Latest finding on file: Dec 11 ~9:44 AM CT, IREN down about 8% on neocloud-funding worries and SERV up about 6.6% on its T-Mobile 5G partnership. AI Guide midday safety check: nothing new met the alert bar, no alert sent. Fairway Daughters daily post routine: skipped a new draft; Post N decision, content calendar, Pinterest account, and shop path still waiting on Dennis. New Bot (Tulsa bid watch) still has no status file, so it stays marked as needing attention. The bid log's Fri Dec 11 ~7:55 AM CT entry says no new relevant open bids."
     }
   ],
   "briefing": {
     "lines": [
       "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 8:35 AM CT",
-      "Latest: Tim · Fundamentals Analyst: Dec 14 pre-market heads-up: 5 trending names pass the growth bar (Oracle, Coherent,…"
+      "Next run: Kevin · Chief of Staff · Fairway Pinterest readiness check-in, today 9:00 AM CT",
+      "Latest: Lance · Trend Scout: Completed a run"
     ],
-    "at": "2026-12-14T08:12:53-06:00"
+    "at": "2026-12-14T08:38:59-06:00"
   },
-  "generatedAt": "2026-12-14T08:12:53-06:00"
+  "generatedAt": "2026-12-14T08:38:59-06:00"
 }
