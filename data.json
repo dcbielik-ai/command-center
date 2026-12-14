@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T07:59:46-06:00",
+  "updatedAt": "2026-12-14T08:09:12-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -384,8 +384,8 @@
           ]
         }
       ],
-      "lastRun": "Dec 11 after-close brief: Chip stocks rebounded and Broadcom jumped 8.7% to $350.80 (still a Buy, target $435), Dell kept falling to $300.80 (Buy, start small, target $402), Applied Materials and Onto Innovation are new Buys, Diodes moves up to Buy, and SiTime drops to Hold after its rally.",
-      "lastRunAt": "2026-12-11T18:55:18-06:00",
+      "lastRun": "Dec 14 pre-market heads-up: 5 trending names pass the growth bar (Oracle, Coherent, Micron, Nvidia, GE Vernova) but all are Holds today; Anthropic lockup, Bristol Myers trial miss and Boeing engine news are hype without fundamentals.",
+      "lastRunAt": "2026-12-14T08:20:00-06:00",
       "runTimes": [
         "2026-11-30T08:15:00-06:00",
         "2026-11-30T18:47:50-06:00",
@@ -406,17 +406,18 @@
         "2026-12-10T08:08:07-06:00",
         "2026-12-10T18:48:12-06:00",
         "2026-12-11T08:14:44-06:00",
-        "2026-12-11T18:55:18-06:00"
+        "2026-12-11T18:55:18-06:00",
+        "2026-12-14T08:20:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-14T08:01:00-06:00",
-      "latestFinding": "Applied Materials is the strongest new idea: at $309.87 it trades at 16.0x forward EPS, with fiscal 2027 EPS growth of +50.5% (fiscal 2028 +28.5%), $2.81B net cash and $6.20B free cash flow; my target is $388 ($19.40 × 20, +25%) vs a $555.57 consensus from 40 analysts.",
+      "nextRunAt": "2026-12-14T18:40:00-06:00",
+      "latestFinding": "Oracle reports after today's close: revenue +29.6% and EPS +54.5% last quarter at 11.4x forward earnings, but free cash flow is -$28.7B and net debt $132B; my target $128 (+29% from $99.35 premarket), Hold into the print.",
       "waitingOnYou": [],
-      "runsCompleted": 90,
+      "runsCompleted": 91,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-30T08:15:00-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
-      "updatedAt": "2026-12-11T18:55:18-06:00",
+      "updatedAt": "2026-12-14T08:20:00-06:00",
       "avatar": {
         "hat": "mortarboard",
         "head": "#b9f5d0",
@@ -980,7 +981,6 @@
       "lastRun": "Working on brand designs",
       "lastRunAt": "2026-12-12T09:24:00-06:00",
       "runTimes": [
-        "2026-11-28T09:17:00-06:00",
         "2026-11-29T09:25:00-06:00",
         "2026-11-30T09:22:00-06:00",
         "2026-11-30T09:25:00-06:00",
@@ -1019,7 +1019,7 @@
       "waitingSince": "2026-11-12T20:08:31.768959-06:00",
       "runsCompleted": 72,
       "created": "2026-10-07",
-      "firstSeenAt": "2026-11-28T09:17:00-06:00",
+      "firstSeenAt": "2026-11-29T09:25:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-12T09:24:00-06:00",
       "avatar": {
@@ -2036,6 +2036,12 @@
   ],
   "feed": [
     {
+      "bot": "fundamentals-analyst",
+      "at": "2026-12-14T08:20:00-06:00",
+      "text": "Dec 14 pre-market heads-up: 5 trending names pass the growth bar (Oracle, Coherent, Micron, Nvidia, GE Vernova) but all are Holds today; Anthropic lockup, Bristol Myers trial miss and Boeing engine news are hype without fundamentals.",
+      "finding": "Oracle reports after today's close: revenue +29.6% and EPS +54.5% last quarter at 11.4x forward earnings, but free cash flow is -$28.7B and net debt $132B; my target $128 (+29% from $99.35 premarket), Hold into the print."
+    },
+    {
       "bot": "ai-guide",
       "at": "2026-12-14T08:05:00-06:00",
       "text": "Sent a safety alert",
@@ -2117,21 +2123,15 @@
       "at": "2026-12-11T18:55:18-06:00",
       "text": "Dec 11 after-close brief: Chip stocks rebounded and Broadcom jumped 8.7% to $350.80 (still a Buy, target $435), Dell kept falling to $300.80 (Buy, start small, target $402), Applied Materials and Onto Innovation are new Buys, Diodes moves up to Buy, and SiTime drops to Hold after its rally.",
       "finding": "Applied Materials is the strongest new idea: at $309.87 it trades at 16.0x forward EPS, with fiscal 2027 EPS growth of +50.5% (fiscal 2028 +28.5%), $2.81B net cash and $6.20B free cash flow; my target is $388 ($19.40 × 20, +25%) vs a $555.57 consensus from 40 analysts."
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-11T18:36:00-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 13 setting up",
-      "Next run: Tim · Fundamentals Analyst · Daily trending stocks heads-up, today 8:01 AM CT",
-      "Latest: John · AI Guide: Sent a safety alert"
+      "Next run: Kevin · Chief of Staff · Command center refresh, today 8:10 AM CT",
+      "Latest: Tim · Fundamentals Analyst: Dec 14 pre-market heads-up: 5 trending names pass the growth bar (Oracle, Coherent,…"
     ],
-    "at": "2026-12-14T07:59:46-06:00"
+    "at": "2026-12-14T08:09:12-06:00"
   },
-  "generatedAt": "2026-12-14T07:59:46-06:00"
+  "generatedAt": "2026-12-14T08:09:12-06:00"
 }
