@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:09:12-06:00",
+  "updatedAt": "2026-12-14T08:12:53-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -64,13 +64,13 @@
       "Coach Bot · Girls Basketball": "Ryan",
       "Survivor Bot · Family Preparedness": "Matt",
       "Health Bot": "Nick",
-      "Wedding Plan": "Ben"
+      "Wedding Plan": "Ben",
+      "Points & Perks": "Adam"
     },
     "looks": {
       "Margo": "girl"
     },
     "pool": [
-      "Adam",
       "Luke",
       "Max",
       "Owen",
@@ -303,8 +303,8 @@
           ]
         }
       ],
-      "lastRun": "Evening command center refresh: synced 41 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
-      "lastRunAt": "2026-12-11T19:16:04-06:00",
+      "lastRun": "New Bot still has no status file.",
+      "lastRunAt": "2026-12-14T08:12:53-06:00",
       "runTimes": [
         "2026-11-30T08:25:51-06:00",
         "2026-11-30T19:23:48-06:00",
@@ -325,17 +325,18 @@
         "2026-12-10T08:18:02-06:00",
         "2026-12-10T19:13:48-06:00",
         "2026-12-11T08:14:47-06:00",
-        "2026-12-11T19:16:04-06:00"
+        "2026-12-11T19:16:04-06:00",
+        "2026-12-14T08:12:53-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-14T08:10:00-06:00",
-      "latestFinding": "Evening refresh Dec 11: Since this morning, Stock Investing ran its afternoon and evening work. Fundamentals after-close brief: chip stocks rebounded and Broadcom jumped 8.7% to (still a Buy, target ); Dell kept falling to (Buy, start small, target ); Applied Materials and Onto Innovation are new Buys; Diodes moves up to Buy; SiTime drops to Hold after its rally. Technical after-close scan: 680 liquid scanned, 145 buy hits, 13 sell warnings (none new); alert sent on SHOP/AVGO/RCL volume moves. SPY 705.29 (+0.25%), QQQ 640.57 (+1.26%). Portfolio News kept checking through the afternoon; the 6:36 PM CT check found no new big items and sent no alert. Latest finding on file: Dec 11 ~9:44 AM CT, IREN down about 8% on neocloud-funding worries and SERV up about 6.6% on its T-Mobile 5G partnership. AI Guide midday safety check: nothing new met the alert bar, no alert sent. Fairway Daughters daily post routine: skipped a new draft; Post N decision, content calendar, Pinterest account, and shop path still waiting on Dennis. New Bot (Tulsa bid watch) still has no status file, so it stays marked as needing attention. The bid log's Fri Dec 11 ~7:55 AM CT entry says no new relevant open bids.",
+      "nextRunAt": "2026-12-14T19:10:00-06:00",
+      "latestFinding": "Morning refresh Dec 14: Since Friday evening's refresh, Stock Investing ran weekend and Monday morning work. Investing Buzz posted Sunday and Monday briefs; Monday's mild spike alert: NBIS mentions rose 3 to 25 (#51 to #7) after a -17.1% week on neocloud financing fears. Fundamentals pre-market heads-up: 5 trending names pass the growth bar (Oracle, Coherent, Micron, Nvidia, GE Vernova) but all are Holds today; Oracle reports after today's close, rated Hold into the print. Technical pre-market scan (Dec 11 close): 680 liquid scanned, 143 buy hits, 13 sell warnings (NVDA, TSM, TAO, ASTER new). Portfolio News sent 1 alert at the 7:37 AM CT check (Marvell upgraded to Buy by BofA, Apollo cut to Hold). Real Estate: VA Deal Scout's Sunday 3-day check added 15 VA/assumable rows and logged 5 price cuts (941 rows tracked). AI Lab: AI Guide weekend safety checks found nothing meeting the alert bar; Monday AI briefing sent Dec 14. The Shop: Listings & Marketing drafted an ultra-luxury jewelry storefront brief and preview, rebranded it to Four Crowns, and added 8 backup brand names; waiting on Dennis to review backup names, approve a full USPTO check, and answer open Orloff questions. Fairway Daughters: no new daily post draft; Post N decision, content calendar, Pinterest account, and shop path still waiting on Dennis. no status file yet. New Bot (Tulsa bid watch) still has no status file, so it stays marked as needing attention. Its Dec 14 ~7:55 AM CT check log says 3 new relevant bids were found (City of Tulsa/TMUA sodding items).",
       "waitingOnYou": [],
-      "runsCompleted": 99,
+      "runsCompleted": 100,
       "created": "2026-10-04",
       "firstSeenAt": "2026-11-30T08:25:51-06:00",
       "notes": "",
-      "updatedAt": "2026-12-11T19:16:04-06:00",
+      "updatedAt": "2026-12-14T08:12:53-06:00",
       "avatar": {
         "hat": "crown",
         "head": "#c8d3f5",
@@ -890,7 +891,6 @@
       "lastRun": "Sent a safety alert",
       "lastRunAt": "2026-12-14T08:05:00-06:00",
       "runTimes": [
-        "2026-11-28T13:02:00-06:00",
         "2026-11-29T12:58:00-06:00",
         "2026-11-30T07:59:00-06:00",
         "2026-11-30T08:10:00-06:00",
@@ -918,7 +918,7 @@
       "waitingOnYou": [],
       "runsCompleted": 87,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-28T13:02:00-06:00",
+      "firstSeenAt": "2026-11-29T12:58:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-14T08:05:00-06:00",
       "avatar": {
@@ -1764,14 +1764,14 @@
       "schedule": "Weekdays at 7:50 AM CT",
       "routines": "Tulsa landscaping bid watch (Weekdays at 7:50 AM CT)",
       "slots": [],
-      "lastRun": "Mon Dec 7, 7:51 AM CT: Weekday bid watch ran (routine succeeded) but no status file was written, so the dashboard cannot confirm a finding or run count from an official status post.",
+      "lastRun": "Mon Dec 14, ~7:55 AM CT: Weekday bid watch ran (a check log was written for Dec 14) but no status file was written, so the dashboard cannot confirm a run count from an official status post.",
       "runTimes": [],
-      "nextRun": "Mon Dec 14, 7:50 AM CT",
-      "latestFinding": "Needs attention: status file is still missing as of the Fri Dec 11 evening refresh. The bid log (gc-opportunities/tulsa-bids-seen.md) has a Fri Dec 11 ~7:55 AM CT entry: no new relevant open bids. No status post was written, so run count stays unconfirmed.",
+      "nextRun": "Tue Dec 15, 7:50 AM CT",
+      "latestFinding": "Needs attention: status file is still missing as of the Mon Dec 14 morning refresh. The Dec 14 ~7:55 AM CT check log says 3 new relevant bids were found, all standing City of Tulsa/TMUA watch items whose official bid documents posted that day: 144017-U Arterial Street Rehabilitation S. Peoria Ave. (860 SY solid slab sodding; due 1/8/2027), TMUA ES 2022-15 Spunky Creek Interceptor East Branch Contract #2 (4,300 SY sodding and seeding; due 1/22/2027), and 2036N5016Z Non-Arterial Street Rehabilitation Maintenance Zone 5016 (1,269 SY solid slab sodding; due 1/22/2027). No status post was written, so run count stays unconfirmed.",
       "waitingOnYou": [],
       "runsCompleted": 0,
       "created": "2026-11-23",
-      "notes": "Teammate found Nov 23. A weekday Tulsa landscaping bid-watch routine is enabled. status/.json is still missing, so run count and findings are not confirmed here. Bid log entry Fri Dec 11 ~7:55 AM CT: no new relevant open bids.",
+      "notes": "Teammate found Nov 23. A weekday Tulsa landscaping bid-watch routine is enabled. status/.json is still missing, so run count and findings are not confirmed here. Dec 14 ~7:55 AM CT check log: 3 new relevant bids found (City of Tulsa/TMUA sodding items).",
       "avatar": {
         "hat": "beanie",
         "head": "#e8f0ff",
@@ -1955,6 +1955,34 @@
         "trim": "#ffffff"
       },
       "minionName": "Ben"
+    },
+    {
+      "id": "points-perks",
+      "name": "Points & Perks",
+      "zone": "familyoffice",
+      "className": "Points & Perks Advisor",
+      "role": "Family Office bot: helps with family finances. Details stay private.",
+      "status": "Setting up",
+      "schedule": "On request",
+      "routines": "Not confirmed yet",
+      "slots": [],
+      "lastRun": "No runs yet",
+      "runTimes": [],
+      "nextRun": "On demand",
+      "latestFinding": "No findings yet",
+      "waitingOnYou": [],
+      "runsCompleted": 0,
+      "created": "2026-12-12",
+      "notes": "",
+      "avatar": {
+        "hat": "crown",
+        "head": "#fff4d6",
+        "body": "#b8860b",
+        "accent": "#1f1f1f",
+        "eye": "#ffd447",
+        "trim": "#f4f1e8"
+      },
+      "minionName": "Adam"
     }
   ],
   "inbox": [
@@ -2042,6 +2070,12 @@
       "finding": "Oracle reports after today's close: revenue +29.6% and EPS +54.5% last quarter at 11.4x forward earnings, but free cash flow is -$28.7B and net debt $132B; my target $128 (+29% from $99.35 premarket), Hold into the print."
     },
     {
+      "bot": "chief-of-staff",
+      "at": "2026-12-14T08:12:53-06:00",
+      "text": "New Bot still has no status file.",
+      "finding": "Morning refresh Dec 14: Since Friday evening's refresh, Stock Investing ran weekend and Monday morning work. Investing Buzz posted Sunday and Monday briefs; Monday's mild spike alert: NBIS mentions rose 3 to 25 (#51 to #7) after a -17.1% week on neocloud financing fears. Fundamentals pre-market heads-up: 5 trending names pass the growth bar (Oracle, Coherent, Micron, Nvidia, GE Vernova) but all are Holds today; Oracle reports after today's close, rated Hold into the print. Technical pre-market scan (Dec 11 close): 680 liquid scanned, 143 buy hits, 13 sell warnings (NVDA, TSM, TAO, ASTER new). Portfolio News sent 1 alert at the 7:37 AM CT check (Marvell upgraded to Buy by BofA, Apollo cut to Hold). Real Estate: VA Deal Scout's Sunday 3-day check added 15 VA/assumable rows and logged 5 price cuts (941 rows tracked). AI Lab: AI Guide weekend safety checks found nothing meeting the alert bar; Monday AI briefing sent Dec 14. The Shop: Listings & Marketing drafted an ultra-luxury jewelry storefront brief and preview, rebranded it to Four Crowns, and added 8 backup brand names; waiting on Dennis to review backup names, approve a full USPTO check, and answer open Orloff questions. Fairway Daughters: no new daily post draft; Post N decision, content calendar, Pinterest account, and shop path still waiting on Dennis. no status file yet. New Bot (Tulsa bid watch) still has no status file, so it stays marked as needing attention. Its Dec 14 ~7:55 AM CT check log says 3 new relevant bids were found (City of Tulsa/TMUA sodding items)."
+    },
+    {
       "bot": "ai-guide",
       "at": "2026-12-14T08:05:00-06:00",
       "text": "Sent a safety alert",
@@ -2117,21 +2151,15 @@
       "at": "2026-12-11T19:16:04-06:00",
       "text": "Evening command center refresh: synced 41 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
       "finding": "Evening refresh Dec 11: Since this morning, Stock Investing ran its afternoon and evening work. Fundamentals after-close brief: chip stocks rebounded and Broadcom jumped 8.7% to (still a Buy, target ); Dell kept falling to (Buy, start small, target ); Applied Materials and Onto Innovation are new Buys; Diodes moves up to Buy; SiTime drops to Hold after its rally. Technical after-close scan: 680 liquid scanned, 145 buy hits, 13 sell warnings (none new); alert sent on SHOP/AVGO/RCL volume moves. SPY 705.29 (+0.25%), QQQ 640.57 (+1.26%). Portfolio News kept checking through the afternoon; the 6:36 PM CT check found no new big items and sent no alert. Latest finding on file: Dec 11 ~9:44 AM CT, IREN down about 8% on neocloud-funding worries and SERV up about 6.6% on its T-Mobile 5G partnership. AI Guide midday safety check: nothing new met the alert bar, no alert sent. Fairway Daughters daily post routine: skipped a new draft; Post N decision, content calendar, Pinterest account, and shop path still waiting on Dennis. New Bot (Tulsa bid watch) still has no status file, so it stays marked as needing attention. The bid log's Fri Dec 11 ~7:55 AM CT entry says no new relevant open bids."
-    },
-    {
-      "bot": "fundamentals-analyst",
-      "at": "2026-12-11T18:55:18-06:00",
-      "text": "Dec 11 after-close brief: Chip stocks rebounded and Broadcom jumped 8.7% to $350.80 (still a Buy, target $435), Dell kept falling to $300.80 (Buy, start small, target $402), Applied Materials and Onto Innovation are new Buys, Diodes moves up to Buy, and SiTime drops to Hold after its rally.",
-      "finding": "Applied Materials is the strongest new idea: at $309.87 it trades at 16.0x forward EPS, with fiscal 2027 EPS growth of +50.5% (fiscal 2028 +28.5%), $2.81B net cash and $6.20B free cash flow; my target is $388 ($19.40 × 20, +25%) vs a $555.57 consensus from 40 analysts."
     }
   ],
   "briefing": {
     "lines": [
-      "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 13 setting up",
-      "Next run: Kevin · Chief of Staff · Command center refresh, today 8:10 AM CT",
+      "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
+      "Next run: Phil · Portfolio News · News check, today 8:35 AM CT",
       "Latest: Tim · Fundamentals Analyst: Dec 14 pre-market heads-up: 5 trending names pass the growth bar (Oracle, Coherent,…"
     ],
-    "at": "2026-12-14T08:09:12-06:00"
+    "at": "2026-12-14T08:12:53-06:00"
   },
-  "generatedAt": "2026-12-14T08:09:12-06:00"
+  "generatedAt": "2026-12-14T08:12:53-06:00"
 }
