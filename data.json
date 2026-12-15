@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:23:44-06:00",
+  "updatedAt": "2026-12-15T07:29:12-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -976,7 +976,6 @@
       "lastRun": "Working on brand designs",
       "lastRunAt": "2026-12-14T10:21:04.429873-06:00",
       "runTimes": [
-        "2026-11-30T09:35:00-06:00",
         "2026-11-30T09:36:00-06:00",
         "2026-11-30T10:22:00-06:00",
         "2026-11-30T10:25:00-06:00",
@@ -1013,7 +1012,7 @@
       "waitingSince": "2026-11-12T20:08:31.768959-06:00",
       "runsCompleted": 73,
       "created": "2026-10-07",
-      "firstSeenAt": "2026-11-30T09:35:00-06:00",
+      "firstSeenAt": "2026-11-30T09:36:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-14T10:21:04.429873-06:00",
       "avatar": {
@@ -1541,8 +1540,8 @@
           ]
         }
       ],
-      "lastRun": "Monday brief Dec 14. Futures +0.2% (Dow/S&P), Nasdaq flat ahead of Oracle earnings tonight, Lutnick Senate testimony Thu, Micron Thu, PPI/retail sales, Trump-Xi Tue, triple witching Fri. Goldman: S&P -10% from Oct 6 high; S&P ex-AI +3%.",
-      "lastRunAt": "2026-12-14T07:30:00-06:00",
+      "lastRun": "Tuesday brief Dec 15. Futures up (S&P +0.8%, Nasdaq +1%) after Oracle beat (rev +38% to , OCI +146%, new hyperscaler contracts). PPI today. Bitcoin , 2-yr low. NET +5.6% on AI deal; KODK +14.6%.",
+      "lastRunAt": "2026-12-15T07:30:00-06:00",
       "runTimes": [
         "2026-12-01T07:30:00-06:00",
         "2026-12-02T07:30:00-06:00",
@@ -1555,17 +1554,18 @@
         "2026-12-10T07:30:00-06:00",
         "2026-12-11T07:30:00-06:00",
         "2026-12-13T07:30:00-06:00",
-        "2026-12-14T07:30:00-06:00"
+        "2026-12-14T07:30:00-06:00",
+        "2026-12-15T07:30:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-15T07:30:00-06:00",
-      "latestFinding": "Mild spike alert: NBIS 3->25 mentions (#51->#7) after -17.1% week on neocloud financing fears. SOXL/SNDK/AVGO also jumped off low Sunday base. Top 5: NVDA 294, SPY 97, MU 55, QQQ 34, ORCL 27. Anthropic -3.3% premarket ahead of Dec 15 lockup expiry (~303M shares).",
+      "nextRunAt": "2026-12-16T07:30:00-06:00",
+      "latestFinding": "Spike alert: ORCL 28->385 mentions (#9->#2) on earnings; NVDA 285->605 at 52-wk low ; TSLA 8->66 on rebound; MSFT 5->39. Top 5: NVDA 605, ORCL 385, SPY 385, MU 173, QQQ 119. Retail chatter mostly WSB.",
       "waitingOnYou": [],
-      "runsCompleted": 40,
+      "runsCompleted": 41,
       "created": "2026-10-29",
       "firstSeenAt": "2026-12-01T07:30:00-06:00",
       "notes": "Rolling 30-day lookback. Skip Saturday.",
-      "updatedAt": "2026-12-14T07:45:00-06:00",
+      "updatedAt": "2026-12-15T07:29:12.390000-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#d4f5e8",
@@ -2054,6 +2054,12 @@
   ],
   "feed": [
     {
+      "bot": "investing-buzz",
+      "at": "2026-12-15T07:30:00-06:00",
+      "text": "Tuesday brief Dec 15. Futures up (S&P +0.8%, Nasdaq +1%) after Oracle beat (rev +38% to , OCI +146%, new hyperscaler contracts). PPI today. Bitcoin , 2-yr low. NET +5.6% on AI deal; KODK +14.6%.",
+      "finding": "Spike alert: ORCL 28->385 mentions (#9->#2) on earnings; NVDA 285->605 at 52-wk low ; TSLA 8->66 on rebound; MSFT 5->39. Top 5: NVDA 605, ORCL 385, SPY 385, MU 173, QQQ 119. Retail chatter mostly WSB."
+    },
+    {
       "bot": "chief-of-staff",
       "at": "2026-12-14T19:18:23-06:00",
       "text": "Evening command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
@@ -2135,20 +2141,15 @@
       "at": "2026-12-14T11:50:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-14T10:50:00-06:00",
-      "text": "Sent 1 alert"
     }
   ],
   "briefing": {
     "lines": [
-      "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
-      "Next run: Kevin · Chief of Staff · Japan trip bots quality check, tomorrow 7:00 AM CT",
-      "Latest: Kevin · Chief of Staff: Evening command center refresh: synced 42 bots across 16 zones, built and published…"
+      "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
+      "Next run: Phil · Portfolio News · News check, today 7:35 AM CT",
+      "Latest: Norbert · Investing Buzz: Tuesday brief Dec 15. Futures up (S&P +0.8%, Nasdaq +1%) after Oracle beat (rev +38%…"
     ],
-    "at": "2026-12-14T19:23:44-06:00"
+    "at": "2026-12-15T07:29:12-06:00"
   },
-  "generatedAt": "2026-12-14T19:23:44-06:00"
+  "generatedAt": "2026-12-15T07:29:12-06:00"
 }
