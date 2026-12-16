@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T12:52:57-06:00",
+  "updatedAt": "2026-12-16T13:44:36-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -562,9 +562,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-16T12:38:13-06:00",
+      "lastRunAt": "2026-12-16T19:44:36-06:00",
       "runTimes": [
-        "2026-12-14T07:45:00-06:00",
         "2026-12-14T08:45:00-06:00",
         "2026-12-14T09:45:00-06:00",
         "2026-12-14T10:50:00-06:00",
@@ -593,17 +592,18 @@
         "2026-12-16T09:40:00-06:00",
         "2026-12-16T10:42:00-06:00",
         "2026-12-16T11:38:01-06:00",
-        "2026-12-16T12:38:13-06:00"
+        "2026-12-16T12:38:13-06:00",
+        "2026-12-16T19:44:36-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-16T13:36:00-06:00",
+      "nextRunAt": "2026-12-16T14:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 607,
+      "runsCompleted": 608,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-01T09:40:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-16T12:38:13-06:00",
+      "updatedAt": "2026-12-16T19:44:36-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -974,7 +974,6 @@
       "lastRun": "Working on brand designs",
       "lastRunAt": "2026-12-16T09:58:00-06:00",
       "runTimes": [
-        "2026-12-01T09:25:00-06:00",
         "2026-12-01T18:41:00-06:00",
         "2026-12-01T19:24:00-06:00",
         "2026-12-01T19:26:00-06:00",
@@ -1007,7 +1006,7 @@
       "waitingSince": "2026-11-12T20:08:31.768959-06:00",
       "runsCompleted": 76,
       "created": "2026-10-07",
-      "firstSeenAt": "2026-12-01T09:25:00-06:00",
+      "firstSeenAt": "2026-12-01T18:41:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-16T09:58:00-06:00",
       "avatar": {
@@ -2048,6 +2047,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-16T19:44:36-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "ai-guide",
       "at": "2026-12-16T12:58:00-06:00",
       "text": "Sent a safety alert",
@@ -2128,21 +2133,15 @@
       "at": "2026-12-16T07:30:00-06:00",
       "text": "Wednesday brief Dec 16. Futures rebound (S&P +0.5%, Nasdaq-100 +1%) after Tue sell-off (S&P -1.3%, Dow -786) left S&P at lowest close since April. Chips lead premarket; MU earnings Thu. Retail sales data today.",
       "finding": "Spike alert: NVDA 605->1,125 mentions (closed , lowest since May 2025); BYND 3->55 (+36% squeeze, ~40% short float); AMD 52->106, GOOG/GOOGL ~60->141, QQQ 119->227. ORCL cooled 385->128. Retail-heavy (WSB)."
-    },
-    {
-      "bot": "chief-of-staff",
-      "at": "2026-12-15T19:14:52-06:00",
-      "text": "Evening command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
-      "finding": "Evening refresh Dec 15: Since this morning, Stock Investing ran its daytime and after-close work. Fundamentals after-close brief: Buys CRDO, STRL, DIOD, JBL, DELL, AVGO, and NVDA (upgraded); NET cut to Sell on valuation; Worthington (WOR) beat but stays Hold. Technical after-close scan (Dec 15 close): 681 liquid scanned, 131 buy hits, 25 sell warnings; no big moves, stayed quiet. Portfolio News checked hourly through the 6:35 PM CT run and sent 1 alert today after the morning check. AI Lab: AI Guide midday safety check found nothing new meeting the alert bar; no alert sent. store stock still needs a check. Fairway Daughters: daily post routine made no new draft; Post N decision, Dec 14-20 calendar, Pinterest account, and shop path still waiting on Dennis. No new teammates since the morning refresh. New Bot (Tulsa bid watch) still has no status file, so it stays marked as needing attention. Also still waiting on Dennis: Trend Scout (Etsy connection and several yes/no product decisions); Listings & Marketing (backup brand names); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 1:35 PM CT",
-      "Latest: John · AI Guide: Sent a safety alert"
+      "Next run: Phil · Portfolio News · News check, today 2:35 PM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-16T12:52:57-06:00"
+    "at": "2026-12-16T13:44:36-06:00"
   },
-  "generatedAt": "2026-12-16T12:52:57-06:00"
+  "generatedAt": "2026-12-16T13:44:36-06:00"
 }
