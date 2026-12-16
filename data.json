@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T13:44:36-06:00",
+  "updatedAt": "2026-12-16T13:44:50-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -562,9 +562,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-16T19:44:36-06:00",
+      "lastRunAt": "2026-12-16T13:44:36-06:00",
       "runTimes": [
-        "2026-12-14T08:45:00-06:00",
         "2026-12-14T09:45:00-06:00",
         "2026-12-14T10:50:00-06:00",
         "2026-12-14T11:50:00-06:00",
@@ -593,6 +592,7 @@
         "2026-12-16T10:42:00-06:00",
         "2026-12-16T11:38:01-06:00",
         "2026-12-16T12:38:13-06:00",
+        "2026-12-16T13:44:36-06:00",
         "2026-12-16T19:44:36-06:00"
       ],
       "nextRun": "Scheduled",
@@ -601,9 +601,9 @@
       "waitingOnYou": [],
       "runsCompleted": 608,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-01T09:40:00-06:00",
+      "firstSeenAt": "2026-12-01T10:48:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-16T19:44:36-06:00",
+      "updatedAt": "2026-12-16T13:44:36-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2053,6 +2053,12 @@
       "finding": "Alerts delivered privately"
     },
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-16T13:44:36-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "ai-guide",
       "at": "2026-12-16T12:58:00-06:00",
       "text": "Sent a safety alert",
@@ -2127,12 +2133,6 @@
       "at": "2026-12-16T07:46:11-06:00",
       "text": "Pre-market scan (Dec 15 close): 681 liquid scanned, 124 buy hits, 25 sell warnings; brief sent.",
       "finding": "Dec 15 close: SPY 688.57 (-1.27%), QQQ 626.53 (-0.83%), IWM 256.57 (-1.27%), VIX 25.40; SHOP 168.52 (+2.6%) closed above 167.85; INDA 53.23 sits just under its 53.47 breakout; new sell warnings BMY, MET, HOOD, NOW, EWG since yesterday morning."
-    },
-    {
-      "bot": "investing-buzz",
-      "at": "2026-12-16T07:30:00-06:00",
-      "text": "Wednesday brief Dec 16. Futures rebound (S&P +0.5%, Nasdaq-100 +1%) after Tue sell-off (S&P -1.3%, Dow -786) left S&P at lowest close since April. Chips lead premarket; MU earnings Thu. Retail sales data today.",
-      "finding": "Spike alert: NVDA 605->1,125 mentions (closed , lowest since May 2025); BYND 3->55 (+36% squeeze, ~40% short float); AMD 52->106, GOOG/GOOGL ~60->141, QQQ 119->227. ORCL cooled 385->128. Retail-heavy (WSB)."
     }
   ],
   "briefing": {
@@ -2141,7 +2141,7 @@
       "Next run: Phil · Portfolio News · News check, today 2:35 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-16T13:44:36-06:00"
+    "at": "2026-12-16T13:44:50-06:00"
   },
-  "generatedAt": "2026-12-16T13:44:36-06:00"
+  "generatedAt": "2026-12-16T13:44:50-06:00"
 }
