@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T17:42:47-06:00",
+  "updatedAt": "2026-12-15T18:38:56-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -389,7 +389,6 @@
       "lastRun": "Dec 15 pre-market trending heads-up: NVDA, MU, AMD, RDDT and SYM trend and clear the growth bar (Buys: NVDA, RDDT); ORCL, NET, DDOG, SNOW, TSLA, CMG, KOD and ABSI are hype without the fundamentals.",
       "lastRunAt": "2026-12-15T08:25:00-06:00",
       "runTimes": [
-        "2026-11-30T18:47:50-06:00",
         "2026-12-01T08:10:35-06:00",
         "2026-12-01T18:43:54-06:00",
         "2026-12-02T08:12:00-06:00",
@@ -418,7 +417,7 @@
       "waitingOnYou": [],
       "runsCompleted": 93,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-30T18:47:50-06:00",
+      "firstSeenAt": "2026-12-01T08:10:35-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
       "updatedAt": "2026-12-15T08:25:00-06:00",
       "avatar": {
@@ -562,9 +561,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-15T17:44:00-06:00",
+      "lastRunAt": "2026-12-15T18:40:00-06:00",
       "runTimes": [
-        "2026-12-11T12:39:31-06:00",
         "2026-12-11T13:46:00-06:00",
         "2026-12-11T14:38:00-06:00",
         "2026-12-11T15:47:00-06:00",
@@ -593,17 +591,18 @@
         "2026-12-15T14:44:00-06:00",
         "2026-12-15T15:46:00-06:00",
         "2026-12-15T16:38:00-06:00",
-        "2026-12-15T17:44:00-06:00"
+        "2026-12-15T17:44:00-06:00",
+        "2026-12-15T18:40:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-15T18:17:00-06:00",
+      "nextRunAt": "2026-12-16T07:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 600,
+      "runsCompleted": 601,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-01T07:40:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-15T17:44:00-06:00",
+      "updatedAt": "2026-12-15T18:40:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2054,6 +2053,12 @@
   "feed": [
     {
       "bot": "portfolio-news",
+      "at": "2026-12-15T18:40:00-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2026-12-15T17:44:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
@@ -2134,21 +2139,15 @@
       "at": "2026-12-15T08:40:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "fundamentals-analyst",
-      "at": "2026-12-15T08:25:00-06:00",
-      "text": "Dec 15 pre-market trending heads-up: NVDA, MU, AMD, RDDT and SYM trend and clear the growth bar (Buys: NVDA, RDDT); ORCL, NET, DDOG, SNOW, TSLA, CMG, KOD and ABSI are hype without the fundamentals.",
-      "finding": "NVDA Reddit mentions more than doubled (607 vs 297 a day earlier) as shares hit a 19-month low on export-suspension worries; it trades at 8.6x forward earnings with a PEG of 0.19 ()."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Kevin · Chief of Staff · Fairway Daughters daily check, today 6:00 PM CT",
+      "Next run: Tim · Fundamentals Analyst · After-close fundamentals brief, today 6:40 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-15T17:42:47-06:00"
+    "at": "2026-12-15T18:38:56-06:00"
   },
-  "generatedAt": "2026-12-15T17:42:47-06:00"
+  "generatedAt": "2026-12-15T18:38:56-06:00"
 }
