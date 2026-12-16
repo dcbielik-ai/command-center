@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T09:26:01-06:00",
+  "updatedAt": "2026-12-16T09:40:04-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -564,10 +564,9 @@
           ]
         }
       ],
-      "lastRun": "Sent 1 alert",
-      "lastRunAt": "2026-12-16T08:45:29-06:00",
+      "lastRun": "Completed a news check",
+      "lastRunAt": "2026-12-16T09:40:00-06:00",
       "runTimes": [
-        "2026-12-11T15:47:00-06:00",
         "2026-12-11T16:40:00-06:00",
         "2026-12-11T17:40:00-06:00",
         "2026-12-11T18:36:00-06:00",
@@ -596,17 +595,18 @@
         "2026-12-15T17:44:00-06:00",
         "2026-12-15T18:40:00-06:00",
         "2026-12-16T07:50:00-06:00",
-        "2026-12-16T08:45:29-06:00"
+        "2026-12-16T08:45:29-06:00",
+        "2026-12-16T09:40:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-16T09:35:00-06:00",
-      "latestFinding": "Sent 1 alert",
+      "nextRunAt": "2026-12-16T10:35:00-06:00",
+      "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 603,
+      "runsCompleted": 604,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-01T08:46:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-16T08:45:29-06:00",
+      "updatedAt": "2026-12-16T09:40:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -630,7 +630,6 @@
       "lastRun": "Added 11 new deals; 952 deals tracked across TX and OK",
       "lastRunAt": "2026-12-16T07:48:47-06:00",
       "runTimes": [
-        "2026-12-01T07:41:11-06:00",
         "2026-12-04T07:43:17-06:00",
         "2026-12-07T07:43:12-06:00",
         "2026-12-10T07:45:10-06:00",
@@ -643,7 +642,7 @@
       "waitingOnYou": [],
       "runsCompleted": 39,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-01T07:41:11-06:00",
+      "firstSeenAt": "2026-12-04T07:43:17-06:00",
       "notes": "",
       "updatedAt": "2026-12-16T07:48:47-06:00",
       "avatar": {
@@ -2051,6 +2050,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-16T09:40:00-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "fairway-daughters",
       "at": "2026-12-16T09:26:00-06:00",
       "text": "Working on brand designs",
@@ -2131,21 +2136,15 @@
       "at": "2026-12-15T15:50:00-06:00",
       "text": "After-close scan (Dec 15 close): 681 liquid scanned, 131 buy hits, 25 sell warnings; no big moves, stayed quiet.",
       "finding": "Dec 15 close: SPY 688.57 (-1.27%), QQQ 626.53 (-0.83%), IWM 256.57 (-1.67%), VIX 25.40; SHOP 168.52 (+2.6%) held, LMT 588.22 (-3.6%) held SMA50 583.13; ORCL +9.9% on 2.7x vol but still below its 50-day."
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-15T15:46:00-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 9:35 AM CT",
-      "Latest: Margo · Fairway Daughters: Working on brand designs"
+      "Next run: Phil · Portfolio News · News check, today 10:35 AM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-16T09:26:01-06:00"
+    "at": "2026-12-16T09:40:04-06:00"
   },
-  "generatedAt": "2026-12-16T09:26:01-06:00"
+  "generatedAt": "2026-12-16T09:40:04-06:00"
 }
