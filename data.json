@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T18:38:56-06:00",
+  "updatedAt": "2026-12-15T18:50:13-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -306,7 +306,6 @@
       "lastRun": "Morning command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
       "lastRunAt": "2026-12-15T08:17:35-06:00",
       "runTimes": [
-        "2026-11-30T19:23:48-06:00",
         "2026-12-01T08:15:07-06:00",
         "2026-12-01T19:20:04-06:00",
         "2026-12-02T08:20:07-06:00",
@@ -335,7 +334,7 @@
       "waitingOnYou": [],
       "runsCompleted": 102,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-11-30T19:23:48-06:00",
+      "firstSeenAt": "2026-12-01T08:15:07-06:00",
       "notes": "",
       "updatedAt": "2026-12-15T08:17:35-06:00",
       "avatar": {
@@ -386,8 +385,8 @@
           ]
         }
       ],
-      "lastRun": "Dec 15 pre-market trending heads-up: NVDA, MU, AMD, RDDT and SYM trend and clear the growth bar (Buys: NVDA, RDDT); ORCL, NET, DDOG, SNOW, TSLA, CMG, KOD and ABSI are hype without the fundamentals.",
-      "lastRunAt": "2026-12-15T08:25:00-06:00",
+      "lastRun": "Dec 15 after-close brief: Buys CRDO, STRL, DIOD, JBL, DELL, AVGO, NVDA (upgraded); NET cut to Sell on valuation; WOR beat (+12% AH) but Hold; HEI, NDSN Holds.",
+      "lastRunAt": "2026-12-15T18:58:00-06:00",
       "runTimes": [
         "2026-12-01T08:10:35-06:00",
         "2026-12-01T18:43:54-06:00",
@@ -409,17 +408,18 @@
         "2026-12-11T18:55:18-06:00",
         "2026-12-14T08:20:00-06:00",
         "2026-12-14T19:05:00-06:00",
-        "2026-12-15T08:25:00-06:00"
+        "2026-12-15T08:25:00-06:00",
+        "2026-12-15T18:58:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-15T18:40:00-06:00",
-      "latestFinding": "NVDA Reddit mentions more than doubled (607 vs 297 a day earlier) as shares hit a 19-month low on export-suspension worries; it trades at 8.6x forward earnings with a PEG of 0.19 ().",
+      "nextRunAt": "2026-12-16T08:01:00-06:00",
+      "latestFinding": "Worthington (WOR) Q2 adjusted EPS $0.90 vs $0.71 expected on revenue +16.4%; shares about +12% after hours ().",
       "waitingOnYou": [],
-      "runsCompleted": 93,
+      "runsCompleted": 94,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-01T08:10:35-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
-      "updatedAt": "2026-12-15T08:25:00-06:00",
+      "updatedAt": "2026-12-15T18:58:00-06:00",
       "avatar": {
         "hat": "mortarboard",
         "head": "#b9f5d0",
@@ -2052,6 +2052,12 @@
   ],
   "feed": [
     {
+      "bot": "fundamentals-analyst",
+      "at": "2026-12-15T18:58:00-06:00",
+      "text": "Dec 15 after-close brief: Buys CRDO, STRL, DIOD, JBL, DELL, AVGO, NVDA (upgraded); NET cut to Sell on valuation; WOR beat (+12% AH) but Hold; HEI, NDSN Holds.",
+      "finding": "Worthington (WOR) Q2 adjusted EPS $0.90 vs $0.71 expected on revenue +16.4%; shares about +12% after hours ()."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-15T18:40:00-06:00",
       "text": "Completed a news check",
@@ -2133,21 +2139,15 @@
       "at": "2026-12-15T09:26:00-06:00",
       "text": "Working on brand designs",
       "finding": "Details stay private until launch"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-15T08:40:00-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Tim · Fundamentals Analyst · After-close fundamentals brief, today 6:40 PM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Next run: Kevin · Chief of Staff · Command center refresh, today 7:10 PM CT",
+      "Latest: Tim · Fundamentals Analyst: Dec 15 after-close brief: Buys CRDO, STRL, DIOD, JBL, DELL, AVGO, NVDA (upgraded); NET…"
     ],
-    "at": "2026-12-15T18:38:56-06:00"
+    "at": "2026-12-15T18:50:13-06:00"
   },
-  "generatedAt": "2026-12-15T18:38:56-06:00"
+  "generatedAt": "2026-12-15T18:50:13-06:00"
 }
