@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T10:13:04-06:00",
+  "updatedAt": "2026-12-17T10:39:59-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -566,9 +566,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-17T09:47:06-06:00",
+      "lastRunAt": "2026-12-17T10:39:59-06:00",
       "runTimes": [
-        "2026-12-14T17:38:00-06:00",
         "2026-12-14T18:37:00-06:00",
         "2026-12-15T07:42:00-06:00",
         "2026-12-15T08:40:00-06:00",
@@ -597,17 +596,18 @@
         "2026-12-16T19:44:36-06:00",
         "2026-12-17T07:44:00-06:00",
         "2026-12-17T08:48:46-06:00",
-        "2026-12-17T09:47:06-06:00"
+        "2026-12-17T09:47:06-06:00",
+        "2026-12-17T10:39:59-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-17T10:35:00-06:00",
+      "nextRunAt": "2026-12-17T11:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 616,
+      "runsCompleted": 617,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-02T07:40:00-06:00",
+      "firstSeenAt": "2026-12-02T08:40:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-17T09:47:06-06:00",
+      "updatedAt": "2026-12-17T10:39:59-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2049,6 +2049,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-17T10:39:59-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "sports-picks",
       "at": "2026-12-17T10:13:04-06:00",
       "text": "Working on sports research",
@@ -2129,21 +2135,15 @@
       "at": "2026-12-16T18:58:00-06:00",
       "text": "Dec 16 after-close brief: chip rebound (S&P +1.2%). Buys CRDO, STRL, DIOD, DELL, AVGO; Ciena Buy to Hold after +13.7%; Lennar Sell after Q4 miss; JBL, MU, NVDA Hold.",
       "finding": "Lennar (LEN) missed Q4: adjusted EPS $0.79 vs $1.41 est., revenue $7.65B vs $8.71B; shares about -7% after hours (Lennar release, CNBC, )."
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-16T18:42:51-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 10:35 AM CT",
-      "Latest: Tom · Sports Picks: Working on sports research"
+      "Next run: Phil · Portfolio News · News check, today 11:35 AM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-17T10:13:04-06:00"
+    "at": "2026-12-17T10:39:59-06:00"
   },
-  "generatedAt": "2026-12-17T10:13:04-06:00"
+  "generatedAt": "2026-12-17T10:39:59-06:00"
 }
