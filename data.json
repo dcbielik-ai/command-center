@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:42:51-06:00",
+  "updatedAt": "2026-12-16T18:49:43-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -386,8 +386,8 @@
           ]
         }
       ],
-      "lastRun": "Dec 16 pre-market trending heads-up: JBL, APP, MU, NVDA, AMD, AG pass the growth bar (Buys JBL, MU, NVDA); WOR, UNH, GRAL, PRAX, BYND are hype without fundamentals backing.",
-      "lastRunAt": "2026-12-16T08:20:00-06:00",
+      "lastRun": "Dec 16 after-close brief: chip rebound (S&P +1.2%). Buys CRDO, STRL, DIOD, DELL, AVGO; Ciena Buy to Hold after +13.7%; Lennar Sell after Q4 miss; JBL, MU, NVDA Hold.",
+      "lastRunAt": "2026-12-16T18:58:00-06:00",
       "runTimes": [
         "2026-12-01T18:43:54-06:00",
         "2026-12-02T08:12:00-06:00",
@@ -410,17 +410,18 @@
         "2026-12-14T19:05:00-06:00",
         "2026-12-15T08:25:00-06:00",
         "2026-12-15T18:58:00-06:00",
-        "2026-12-16T08:20:00-06:00"
+        "2026-12-16T08:20:00-06:00",
+        "2026-12-16T18:58:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-16T18:40:00-06:00",
-      "latestFinding": "Jabil (JBL) indicated about +20% pre-market ($285.99) after a fiscal Q1 beat and a raised FY2027 outlook (, Yahoo Finance).",
+      "nextRunAt": "2026-12-17T08:01:00-06:00",
+      "latestFinding": "Lennar (LEN) missed Q4: adjusted EPS $0.79 vs $1.41 est., revenue $7.65B vs $8.71B; shares about -7% after hours (Lennar release, CNBC, ).",
       "waitingOnYou": [],
-      "runsCompleted": 95,
+      "runsCompleted": 96,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-01T18:43:54-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
-      "updatedAt": "2026-12-16T08:20:00-06:00",
+      "updatedAt": "2026-12-16T18:58:00-06:00",
       "avatar": {
         "hat": "mortarboard",
         "head": "#b9f5d0",
@@ -471,7 +472,6 @@
       "lastRun": "After-close scan (Dec 16 close): 681 liquid scanned, 147 buy hits, 19 sell warnings; big-move alert warranted.",
       "lastRunAt": "2026-12-16T15:41:16-06:00",
       "runTimes": [
-        "2026-12-01T15:50:00-06:00",
         "2026-12-02T07:45:00-06:00",
         "2026-12-02T15:45:00-06:00",
         "2026-12-03T07:45:00-06:00",
@@ -501,7 +501,7 @@
       "waitingOnYou": [],
       "runsCompleted": 103,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-01T15:50:00-06:00",
+      "firstSeenAt": "2026-12-02T07:45:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-16T15:41:16-06:00",
       "avatar": {
@@ -2053,6 +2053,12 @@
       "finding": "Alerts delivered privately"
     },
     {
+      "bot": "fundamentals-analyst",
+      "at": "2026-12-16T18:58:00-06:00",
+      "text": "Dec 16 after-close brief: chip rebound (S&P +1.2%). Buys CRDO, STRL, DIOD, DELL, AVGO; Ciena Buy to Hold after +13.7%; Lennar Sell after Q4 miss; JBL, MU, NVDA Hold.",
+      "finding": "Lennar (LEN) missed Q4: adjusted EPS $0.79 vs $1.41 est., revenue $7.65B vs $8.71B; shares about -7% after hours (Lennar release, CNBC, )."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-16T18:42:51-06:00",
       "text": "Completed a news check",
@@ -2129,12 +2135,6 @@
       "at": "2026-12-16T09:40:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "fairway-daughters",
-      "at": "2026-12-16T09:26:00-06:00",
-      "text": "Working on brand designs",
-      "finding": "Details stay private until launch"
     }
   ],
   "briefing": {
@@ -2143,7 +2143,7 @@
       "Next run: Kevin · Chief of Staff · Command center refresh, today 7:10 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-16T18:42:51-06:00"
+    "at": "2026-12-16T18:49:43-06:00"
   },
-  "generatedAt": "2026-12-16T18:42:51-06:00"
+  "generatedAt": "2026-12-16T18:49:43-06:00"
 }
