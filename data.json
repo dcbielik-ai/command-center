@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:38:59-06:00",
+  "updatedAt": "2026-12-16T18:42:51-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -563,9 +563,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-16T17:38:59-06:00",
+      "lastRunAt": "2026-12-16T18:42:51-06:00",
       "runTimes": [
-        "2026-12-14T13:46:00-06:00",
         "2026-12-14T14:42:00-06:00",
         "2026-12-14T15:50:00-06:00",
         "2026-12-14T16:42:00-06:00",
@@ -594,17 +593,18 @@
         "2026-12-16T15:42:31-06:00",
         "2026-12-16T16:46:50-06:00",
         "2026-12-16T17:38:59-06:00",
+        "2026-12-16T18:42:51-06:00",
         "2026-12-16T19:44:36-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-16T18:35:00-06:00",
+      "nextRunAt": "2026-12-17T07:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 612,
+      "runsCompleted": 613,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-01T14:46:00-06:00",
+      "firstSeenAt": "2026-12-01T15:46:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-16T17:38:59-06:00",
+      "updatedAt": "2026-12-16T18:42:51-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2054,6 +2054,12 @@
     },
     {
       "bot": "portfolio-news",
+      "at": "2026-12-16T18:42:51-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2026-12-16T17:38:59-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
@@ -2129,20 +2135,15 @@
       "at": "2026-12-16T09:26:00-06:00",
       "text": "Working on brand designs",
       "finding": "Details stay private until launch"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-16T08:45:29-06:00",
-      "text": "Sent 1 alert"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Kevin · Chief of Staff · Fairway Daughters daily check, today 6:00 PM CT",
+      "Next run: Kevin · Chief of Staff · Command center refresh, today 7:10 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-16T17:38:59-06:00"
+    "at": "2026-12-16T18:42:51-06:00"
   },
-  "generatedAt": "2026-12-16T17:38:59-06:00"
+  "generatedAt": "2026-12-16T18:42:51-06:00"
 }
