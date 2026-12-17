@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T10:39:59-06:00",
+  "updatedAt": "2026-12-17T11:40:43-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -474,7 +474,6 @@
       "lastRun": "Pre-market scan (Dec 16 close): 681 liquid scanned, 148 buy hits, 18 sell warnings; brief sent.",
       "lastRunAt": "2026-12-17T07:42:47-06:00",
       "runTimes": [
-        "2026-12-02T07:45:00-06:00",
         "2026-12-02T15:45:00-06:00",
         "2026-12-03T07:45:00-06:00",
         "2026-12-03T15:45:00-06:00",
@@ -504,7 +503,7 @@
       "waitingOnYou": [],
       "runsCompleted": 104,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-02T07:45:00-06:00",
+      "firstSeenAt": "2026-12-02T15:45:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-17T07:42:47-06:00",
       "avatar": {
@@ -566,9 +565,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-17T10:39:59-06:00",
+      "lastRunAt": "2026-12-17T11:40:37-06:00",
       "runTimes": [
-        "2026-12-14T18:37:00-06:00",
         "2026-12-15T07:42:00-06:00",
         "2026-12-15T08:40:00-06:00",
         "2026-12-15T09:45:00-06:00",
@@ -597,17 +595,18 @@
         "2026-12-17T07:44:00-06:00",
         "2026-12-17T08:48:46-06:00",
         "2026-12-17T09:47:06-06:00",
-        "2026-12-17T10:39:59-06:00"
+        "2026-12-17T10:39:59-06:00",
+        "2026-12-17T11:40:37-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-17T11:35:00-06:00",
+      "nextRunAt": "2026-12-17T12:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 617,
+      "runsCompleted": 618,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-02T08:40:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-17T10:39:59-06:00",
+      "updatedAt": "2026-12-17T11:40:37-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2050,6 +2049,12 @@
   "feed": [
     {
       "bot": "portfolio-news",
+      "at": "2026-12-17T11:40:37-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2026-12-17T10:39:59-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
@@ -2129,21 +2134,15 @@
       "at": "2026-12-16T19:19:45-06:00",
       "text": "Evening command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
       "finding": "Evening refresh Dec 16: Since this morning, Stock Investing ran its daytime and after-close work. Fundamentals after-close brief: chip rebound (S&P +1.2%); Buys CRDO, STRL, DIOD, DELL, AVGO; Ciena Buy to Hold after +13.7%; Lennar Sell after a Q4 miss (adjusted EPS vs est.); JBL, MU, NVDA Hold. Technical after-close scan (Dec 16 close): 681 liquid scanned, 147 buy hits, 19 sell warnings; big-move alert warranted (QQQ +1.98%, SPY +1.10%, SMH +5.54%; JBL +21.0%). Portfolio News 6:40 PM CT check: no new major news, no alerts sent; earlier finding: Apple announced an deal with Micron for American-made memory. AI Lab: AI Guide midday safety check found nothing new meeting the alert bar; no alert sent. Fairway Daughters: drafted the Dec 21-27 Christmas-week plan (7 posts, needed) and sent it to Dennis for feedback; nothing posted or spent. New Bot (Tulsa bid watch) still has no status file, so it stays marked as needing attention; its bid log shows a Dec 16 ~7:55 AM CT check that found 2 new relevant bids (City of Tulsa MZ 1070 street/waterline sod; Broken Arrow 43rd Street sodding), emailed to Dennis. No new teammates. Still waiting on Dennis: Fairway Daughters (Dec 21-27 calendar, Post N decision, Pinterest account, shop path); Trend Scout (Etsy connection and several yes/no product decisions); Listings & Marketing (backup brand names); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot."
-    },
-    {
-      "bot": "fundamentals-analyst",
-      "at": "2026-12-16T18:58:00-06:00",
-      "text": "Dec 16 after-close brief: chip rebound (S&P +1.2%). Buys CRDO, STRL, DIOD, DELL, AVGO; Ciena Buy to Hold after +13.7%; Lennar Sell after Q4 miss; JBL, MU, NVDA Hold.",
-      "finding": "Lennar (LEN) missed Q4: adjusted EPS $0.79 vs $1.41 est., revenue $7.65B vs $8.71B; shares about -7% after hours (Lennar release, CNBC, )."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 11:35 AM CT",
+      "Next run: Phil · Portfolio News · News check, today 12:35 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-17T10:39:59-06:00"
+    "at": "2026-12-17T11:40:43-06:00"
   },
-  "generatedAt": "2026-12-17T10:39:59-06:00"
+  "generatedAt": "2026-12-17T11:40:43-06:00"
 }
