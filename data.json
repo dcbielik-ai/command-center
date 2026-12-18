@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:41:41-06:00",
+  "updatedAt": "2026-12-18T11:38:42-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -390,7 +390,6 @@
       "lastRun": "Dec 18 premarket heads-up: 4 trending names pass fundamentals (Buys on MU, NVDA, SNDK; Hold on AMD); 6 hype-only/valuation-stretched (Sells on NKE, BB; Holds on CCL, NVO, DRI, PLTR).",
       "lastRunAt": "2026-12-18T08:06:00-06:00",
       "runTimes": [
-        "2026-12-03T08:09:47-06:00",
         "2026-12-03T18:58:00-06:00",
         "2026-12-04T08:12:00-06:00",
         "2026-12-04T18:55:00-06:00",
@@ -421,7 +420,7 @@
       "waitingOnYou": [],
       "runsCompleted": 99,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-03T08:09:47-06:00",
+      "firstSeenAt": "2026-12-03T18:58:00-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
       "updatedAt": "2026-12-18T08:06:00-06:00",
       "avatar": {
@@ -565,9 +564,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-18T10:41:39-06:00",
+      "lastRunAt": "2026-12-18T11:38:37-06:00",
       "runTimes": [
-        "2026-12-15T18:40:00-06:00",
         "2026-12-16T07:50:00-06:00",
         "2026-12-16T08:45:29-06:00",
         "2026-12-16T09:40:00-06:00",
@@ -596,17 +594,18 @@
         "2026-12-18T07:38:53-06:00",
         "2026-12-18T08:40:18-06:00",
         "2026-12-18T09:41:01-06:00",
-        "2026-12-18T10:41:39-06:00"
+        "2026-12-18T10:41:39-06:00",
+        "2026-12-18T11:38:37-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-18T11:35:00-06:00",
+      "nextRunAt": "2026-12-18T12:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 629,
+      "runsCompleted": 630,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-03T08:40:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-18T10:41:39-06:00",
+      "updatedAt": "2026-12-18T11:38:37-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2046,6 +2045,12 @@
   "feed": [
     {
       "bot": "portfolio-news",
+      "at": "2026-12-18T11:38:37-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2026-12-18T10:41:39-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
@@ -2125,21 +2130,15 @@
       "at": "2026-12-17T18:47:19-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-17T18:47:19-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 11:35 AM CT",
+      "Next run: Phil · Portfolio News · News check, today 12:35 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-18T10:41:41-06:00"
+    "at": "2026-12-18T11:38:42-06:00"
   },
-  "generatedAt": "2026-12-18T10:41:41-06:00"
+  "generatedAt": "2026-12-18T11:38:42-06:00"
 }
