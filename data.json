@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:48:23-06:00",
+  "updatedAt": "2026-12-18T08:06:03-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -387,8 +387,8 @@
           ]
         }
       ],
-      "lastRun": "Dec 17 after-close brief: MU beat Q1 FY27 (+366% rev, $36.5B FCF) & dipped AH; Buys on MU, SNDK, NVDA, STRL, MKSI; Holds on LIF (CEO insider buy), XYZ ($764M DOJ DPA); Sells on NKE (Q2 miss) & LEN (Q4 miss).",
-      "lastRunAt": "2026-12-17T18:54:00-06:00",
+      "lastRun": "Dec 18 premarket heads-up: 4 trending names pass fundamentals (Buys on MU, NVDA, SNDK; Hold on AMD); 6 hype-only/valuation-stretched (Sells on NKE, BB; Holds on CCL, NVO, DRI, PLTR).",
+      "lastRunAt": "2026-12-18T08:06:00-06:00",
       "runTimes": [
         "2026-12-02T18:55:00-06:00",
         "2026-12-03T08:09:47-06:00",
@@ -413,17 +413,18 @@
         "2026-12-16T18:58:00-06:00",
         "2026-12-17T08:07:00-06:00",
         "2026-12-17T08:20:00-06:00",
-        "2026-12-17T18:54:00-06:00"
+        "2026-12-17T18:54:00-06:00",
+        "2026-12-18T08:06:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-18T08:01:00-06:00",
-      "latestFinding": "Micron (MU) posted $63.61B Q1 FY27 revenue (+366% YoY), $39.93 adj. EPS (+737%), and $36.52B adj. FCF, adding $36B to buybacks, yet slipped ~6.8% AH to ~$801 — leaving it at 4.6x forward P/E.",
+      "nextRunAt": "2026-12-18T18:40:00-06:00",
+      "latestFinding": "Micron (MU, #1 trending on Yahoo/StockTwits/Reddit) is down 6.8% premarket to $801.25 (~4.5x FY27E EPS) after narrow Q2 revenue guidance beat, dragging Sandisk (SNDK) down 6.9% to $89.90 (~3.2x FY27E EPS).",
       "waitingOnYou": [],
-      "runsCompleted": 98,
+      "runsCompleted": 99,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-02T18:55:00-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
-      "updatedAt": "2026-12-17T18:54:00-06:00",
+      "updatedAt": "2026-12-18T08:06:00-06:00",
       "avatar": {
         "hat": "mortarboard",
         "head": "#b9f5d0",
@@ -605,7 +606,7 @@
       "waitingOnYou": [],
       "runsCompleted": 626,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-02T18:44:00-06:00",
+      "firstSeenAt": "2026-12-03T07:40:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-18T07:38:53-06:00",
       "avatar": {
@@ -2047,6 +2048,12 @@
   ],
   "feed": [
     {
+      "bot": "fundamentals-analyst",
+      "at": "2026-12-18T08:06:00-06:00",
+      "text": "Dec 18 premarket heads-up: 4 trending names pass fundamentals (Buys on MU, NVDA, SNDK; Hold on AMD); 6 hype-only/valuation-stretched (Sells on NKE, BB; Holds on CCL, NVO, DRI, PLTR).",
+      "finding": "Micron (MU, #1 trending on Yahoo/StockTwits/Reddit) is down 6.8% premarket to $801.25 (~4.5x FY27E EPS) after narrow Q2 revenue guidance beat, dragging Sandisk (SNDK) down 6.9% to $89.90 (~3.2x FY27E EPS)."
+    },
+    {
       "bot": "technical-analyst",
       "at": "2026-12-18T07:48:23-06:00",
       "text": "Pre-market scan (Dec 17 close): 681 liquid scanned, 262 buy hits, 15 sell warnings; brief sent.",
@@ -2126,21 +2133,15 @@
       "at": "2026-12-17T14:45:40-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-17T13:46:29-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
-      "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Tim · Fundamentals Analyst · Daily trending stocks heads-up, today 8:01 AM CT",
-      "Latest: Mark · Technical Analyst: Pre-market scan (Dec 17 close): 681 liquid scanned, 262 buy hits, 15 sell warnings;…"
+      "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
+      "Next run: Kevin · Chief of Staff · Command center refresh, today 8:10 AM CT",
+      "Latest: Tim · Fundamentals Analyst: Dec 18 premarket heads-up: 4 trending names pass fundamentals (Buys on MU, NVDA, SNDK;…"
     ],
-    "at": "2026-12-18T07:48:23-06:00"
+    "at": "2026-12-18T08:06:03-06:00"
   },
-  "generatedAt": "2026-12-18T07:48:23-06:00"
+  "generatedAt": "2026-12-18T08:06:03-06:00"
 }
