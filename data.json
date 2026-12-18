@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T18:52:51-06:00",
+  "updatedAt": "2026-12-17T19:19:58-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -303,8 +303,8 @@
           ]
         }
       ],
-      "lastRun": "Morning command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
-      "lastRunAt": "2026-12-17T08:11:43-06:00",
+      "lastRun": "Evening command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
+      "lastRunAt": "2026-12-17T19:19:56-06:00",
       "runTimes": [
         "2026-12-02T19:14:19-06:00",
         "2026-12-03T08:15:26-06:00",
@@ -327,17 +327,18 @@
         "2026-12-15T19:14:52-06:00",
         "2026-12-16T08:14:04-06:00",
         "2026-12-16T19:19:45-06:00",
-        "2026-12-17T08:11:43-06:00"
+        "2026-12-17T08:11:43-06:00",
+        "2026-12-17T19:19:56-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-17T19:10:00-06:00",
-      "latestFinding": "Morning refresh Dec 17: Overnight and this morning, Stock Investing ran its pre-market work. Investing Buzz Thursday brief: Wednesday rally (S&P +1.2% to 6,973, Nasdaq +1.5%); futures up again ahead of Micron earnings tonight; MU mentions jumped 161 to 290 into earnings. Technical pre-market scan (Dec 16 close): 681 liquid scanned, 148 buy hits, 18 sell warnings; SPY and QQQ rebounded but remain below their 20-day averages; top setups SHOP and RTX. Portfolio News 7:35 AM CT check: overnight major news found, 2 alerts sent (Wells Fargo downgraded Micron to Equal Weight and cut its target to from ; IREN up about 7% premarket). Fundamentals trending heads-up: MU, SNDK, AMAT, GOOGL pass the bar and are Buys; AMD and SMCI Hold; several others hype only. New Bot (Tulsa bid watch) still has no status file, so it is marked as needing attention; its bid log shows a Dec 17 ~7:55 AM CT check that found 1 new relevant bid (River Parks Authority landscape maintenance, due 1/12/2027), emailed to Dennis. No new teammates. Still waiting on Dennis: Fairway Daughters (Dec 21-27 calendar, Post N decision, Pinterest account, shop path); Trend Scout (Etsy connection and several yes/no product decisions); Listings & Marketing (backup brand names); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot.",
+      "nextRunAt": "2026-12-18T08:10:00-06:00",
+      "latestFinding": "Evening refresh Dec 17: Stock Investing finished the day. Technical after-close scan (Dec 17): 681 liquid scanned, 263 buy hits, 13 sell warnings; big-move alert sent (SPY +3.3%, QQQ +4.5%); both closed back above their 20-day averages. Fundamentals after-close brief: MU beat Q1 FY27 (+366% revenue) and dipped after hours; Buys on MU, SNDK, NVDA, STRL, MKSI; Holds on LIF and XYZ; Sells on NKE and LEN. Portfolio News 6:35 PM CT check: no new big portfolio news, no alert sent. AI Lab: AI Guide midday urgent check found nothing that met the alert bar. Sports Zone: Sports Picks posted the Thursday CFB/NFL card (NFL Week 15 + CFP first round + bowls); graded Dec 12-13 straights 4-0. Fairway Daughters: Dec 17 daily post was held, nothing posted or spent; its status now says the Dec 21-27 Christmas-week plan was drafted and held, not shared with Dennis. New Bot (Tulsa bid watch) still has no status file, so it stays marked as needing attention; no bid-log entry after the Thu Dec 17 ~7:55 AM CT check. No new teammates. Still waiting on Dennis: Fairway Daughters (Post N decision, Pinterest account, shop path); Trend Scout (Etsy connection and several yes/no product decisions); Listings & Marketing (backup brand names); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot.",
       "waitingOnYou": [],
-      "runsCompleted": 106,
+      "runsCompleted": 107,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-02T19:14:19-06:00",
       "notes": "",
-      "updatedAt": "2026-12-17T08:11:43-06:00",
+      "updatedAt": "2026-12-17T19:19:56-06:00",
       "avatar": {
         "hat": "crown",
         "head": "#c8d3f5",
@@ -604,7 +605,7 @@
       "waitingOnYou": [],
       "runsCompleted": 625,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-02T14:46:00-06:00",
+      "firstSeenAt": "2026-12-02T15:46:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-17T18:47:19-06:00",
       "avatar": {
@@ -1748,7 +1749,7 @@
       "lastRun": "Thu Dec 17, ~7:55 AM CT: Bid log entry: 1 new relevant bid found, emailed to Dennis and reported in chat. No status file was written, so the run count stays unconfirmed.",
       "runTimes": [],
       "nextRun": "Fri Dec 18, 7:50 AM CT",
-      "latestFinding": "Needs attention: status file is still missing as of the Thu Dec 17 morning refresh. The bid log (gc-opportunities/tulsa-bids-seen.md) has a Thu Dec 17 ~7:55 AM CT entry: 1 new relevant bid found, emailed to Dennis and reported in chat. River Parks Authority, Request for Bids: Landscape Maintenance (Tulsa World legal notice COL-TUL-109458): grounds mowing and trimming on Authority-controlled properties; sealed bids due and opened Tue 1/12/2027 9:00 AM CT; mandatory pre-bid Thu 1/5/2027 9:00 AM CT at [address], Suite 205; specs from River Parks, or [email removed]. No status post was written, so run count stays unconfirmed.",
+      "latestFinding": "Needs attention: status file is still missing as of the Thu Dec 17 evening refresh. The bid log (gc-opportunities/tulsa-bids-seen.md) has a Thu Dec 17 ~7:55 AM CT entry: 1 new relevant bid found, emailed to Dennis and reported in chat. River Parks Authority, Request for Bids: Landscape Maintenance (Tulsa World legal notice COL-TUL-109458): grounds mowing and trimming on Authority-controlled properties; sealed bids due and opened Tue 1/12/2027 9:00 AM CT; mandatory pre-bid Thu 1/5/2027 9:00 AM CT at [address], Suite 205; specs from River Parks, or [email removed]. No status post was written, so run count stays unconfirmed.",
       "waitingOnYou": [],
       "runsCompleted": 0,
       "created": "2026-11-23",
@@ -2045,6 +2046,12 @@
   ],
   "feed": [
     {
+      "bot": "chief-of-staff",
+      "at": "2026-12-17T19:19:56-06:00",
+      "text": "Evening command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
+      "finding": "Evening refresh Dec 17: Stock Investing finished the day. Technical after-close scan (Dec 17): 681 liquid scanned, 263 buy hits, 13 sell warnings; big-move alert sent (SPY +3.3%, QQQ +4.5%); both closed back above their 20-day averages. Fundamentals after-close brief: MU beat Q1 FY27 (+366% revenue) and dipped after hours; Buys on MU, SNDK, NVDA, STRL, MKSI; Holds on LIF and XYZ; Sells on NKE and LEN. Portfolio News 6:35 PM CT check: no new big portfolio news, no alert sent. AI Lab: AI Guide midday urgent check found nothing that met the alert bar. Sports Zone: Sports Picks posted the Thursday CFB/NFL card (NFL Week 15 + CFP first round + bowls); graded Dec 12-13 straights 4-0. Fairway Daughters: Dec 17 daily post was held, nothing posted or spent; its status now says the Dec 21-27 Christmas-week plan was drafted and held, not shared with Dennis. New Bot (Tulsa bid watch) still has no status file, so it stays marked as needing attention; no bid-log entry after the Thu Dec 17 ~7:55 AM CT check. No new teammates. Still waiting on Dennis: Fairway Daughters (Post N decision, Pinterest account, shop path); Trend Scout (Etsy connection and several yes/no product decisions); Listings & Marketing (backup brand names); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot."
+    },
+    {
       "bot": "fundamentals-analyst",
       "at": "2026-12-17T18:54:00-06:00",
       "text": "Dec 17 after-close brief: MU beat Q1 FY27 (+366% rev, $36.5B FCF) & dipped AH; Buys on MU, SNDK, NVDA, STRL, MKSI; Holds on LIF (CEO insider buy), XYZ ($764M DOJ DPA); Sells on NKE (Q2 miss) & LEN (Q4 miss).",
@@ -2126,21 +2133,15 @@
       "at": "2026-12-17T10:39:59-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "sports-picks",
-      "at": "2026-12-17T10:13:04-06:00",
-      "text": "Working on sports research",
-      "finding": "Details stay private"
     }
   ],
   "briefing": {
     "lines": [
-      "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Kevin · Chief of Staff · Command center refresh, today 7:10 PM CT",
-      "Latest: Tim · Fundamentals Analyst: Dec 17 after-close brief: MU beat Q1 FY27 (+366% rev, $36.5B FCF) & dipped AH; Buys on…"
+      "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
+      "Next run: Kevin · Chief of Staff · Japan trip bots quality check, tomorrow 7:00 AM CT",
+      "Latest: Kevin · Chief of Staff: Evening command center refresh: synced 42 bots across 16 zones, built and published…"
     ],
-    "at": "2026-12-17T18:52:51-06:00"
+    "at": "2026-12-17T19:19:58-06:00"
   },
-  "generatedAt": "2026-12-17T18:52:51-06:00"
+  "generatedAt": "2026-12-17T19:19:58-06:00"
 }
