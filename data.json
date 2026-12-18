@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T17:46:32-06:00",
+  "updatedAt": "2026-12-17T18:26:51-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -603,7 +603,7 @@
       "waitingOnYou": [],
       "runsCompleted": 624,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-02T11:40:00-06:00",
+      "firstSeenAt": "2026-12-02T12:40:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-17T17:46:28-06:00",
       "avatar": {
@@ -1006,7 +1006,7 @@
       "created": "2026-10-07",
       "firstSeenAt": "2026-12-03T09:25:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-17T09:26:00-06:00",
+      "updatedAt": "2026-12-17T18:26:51-06:00",
       "avatar": {
         "hat": "visor",
         "head": "#ffe6ee",
@@ -2052,6 +2052,12 @@
     },
     {
       "bot": "portfolio-news",
+      "at": "2026-12-17T17:46:28-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2026-12-17T16:47:39-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
@@ -2125,21 +2131,15 @@
       "bot": "portfolio-news",
       "at": "2026-12-17T08:48:46-06:00",
       "text": "Sent 1 alert"
-    },
-    {
-      "bot": "fundamentals-analyst",
-      "at": "2026-12-17T08:20:00-06:00",
-      "text": "Dec 17 trending heads-up: MU, SNDK, AMAT, GOOGL pass the bar and are Buys; AMD Hold; SMCI Hold; MRNA, LEN, ACN, KMX, FRVO, NBIS, CRWV are hype only.",
-      "finding": "Micron (MU) reports tonight after the close; it trades about $814 premarket vs a $1,395 consensus target from 48 analysts () after a 7.9% gain on Dec 16."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Kevin · Chief of Staff · Fairway Daughters daily check, today 6:00 PM CT",
+      "Next run: Phil · Portfolio News · News check, today 6:35 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-17T17:46:32-06:00"
+    "at": "2026-12-17T18:26:51-06:00"
   },
-  "generatedAt": "2026-12-17T17:46:32-06:00"
+  "generatedAt": "2026-12-17T18:26:51-06:00"
 }
