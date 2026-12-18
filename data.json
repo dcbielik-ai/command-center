@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:38:53-06:00",
+  "updatedAt": "2026-12-18T07:48:23-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -471,8 +471,8 @@
           ]
         }
       ],
-      "lastRun": "After-close scan (Dec 17): 681 liquid scanned, 263 buy hits, 13 sell warnings; big-move alert sent (SPY +3.3%, QQQ +4.5%).",
-      "lastRunAt": "2026-12-17T15:45:34-06:00",
+      "lastRun": "Pre-market scan (Dec 17 close): 681 liquid scanned, 262 buy hits, 15 sell warnings; brief sent.",
+      "lastRunAt": "2026-12-18T07:48:23-06:00",
       "runTimes": [
         "2026-12-03T07:45:00-06:00",
         "2026-12-03T15:45:00-06:00",
@@ -495,17 +495,18 @@
         "2026-12-16T07:46:11-06:00",
         "2026-12-16T15:41:16-06:00",
         "2026-12-17T07:42:47-06:00",
-        "2026-12-17T15:45:34-06:00"
+        "2026-12-17T15:45:34-06:00",
+        "2026-12-18T07:48:23-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-18T07:38:00-06:00",
-      "latestFinding": "Dec 17 close: SPY 719.14 (+3.30%) closed just above its 20-day (717.51) and QQQ 667.39 (+4.45%) reclaimed its 20-day (646.70); ANET 219.67 confirmed its 204.66 breakout; VIX fell to 20.38.",
+      "nextRunAt": "2026-12-18T15:38:00-06:00",
+      "latestFinding": "Dec 17 close: SPY 719.14 (+3.30%) just above its 20-day (717.51); QQQ 667.39 (+4.45%) above its 20-day (646.70); CSCO 125.22 broke out above 124.49 on 2.1x volume; VIX 20.38.",
       "waitingOnYou": [],
-      "runsCompleted": 105,
+      "runsCompleted": 106,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-03T07:45:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-17T15:45:34-06:00",
+      "updatedAt": "2026-12-18T07:48:23-06:00",
       "avatar": {
         "hat": "antenna",
         "head": "#bfe9ff",
@@ -604,7 +605,7 @@
       "waitingOnYou": [],
       "runsCompleted": 626,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-02T16:42:00-06:00",
+      "firstSeenAt": "2026-12-02T18:44:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-18T07:38:53-06:00",
       "avatar": {
@@ -2046,6 +2047,17 @@
   ],
   "feed": [
     {
+      "bot": "technical-analyst",
+      "at": "2026-12-18T07:48:23-06:00",
+      "text": "Pre-market scan (Dec 17 close): 681 liquid scanned, 262 buy hits, 15 sell warnings; brief sent.",
+      "finding": "Dec 17 close: SPY 719.14 (+3.30%) just above its 20-day (717.51); QQQ 667.39 (+4.45%) above its 20-day (646.70); CSCO 125.22 broke out above 124.49 on 2.1x volume; VIX 20.38."
+    },
+    {
+      "bot": "portfolio-news",
+      "at": "2026-12-18T07:38:53-06:00",
+      "text": "Sent 1 alert"
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-18T07:38:53-06:00",
       "text": "Sent 1 alert"
@@ -2120,27 +2132,15 @@
       "at": "2026-12-17T13:46:29-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "ai-guide",
-      "at": "2026-12-17T13:05:00-06:00",
-      "text": "Sent a safety alert",
-      "finding": "Safety details shared privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-17T12:41:18-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
       "Next run: Tim · Fundamentals Analyst · Daily trending stocks heads-up, today 8:01 AM CT",
-      "Latest: Phil · Portfolio News: Sent 1 alert"
+      "Latest: Mark · Technical Analyst: Pre-market scan (Dec 17 close): 681 liquid scanned, 262 buy hits, 15 sell warnings;…"
     ],
-    "at": "2026-12-18T07:38:53-06:00"
+    "at": "2026-12-18T07:48:23-06:00"
   },
-  "generatedAt": "2026-12-18T07:38:53-06:00"
+  "generatedAt": "2026-12-18T07:48:23-06:00"
 }
