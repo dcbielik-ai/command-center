@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:44:06-06:00",
+  "updatedAt": "2026-12-19T09:17:17-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -670,7 +670,6 @@
       "lastRun": "Completed a deal search",
       "lastRunAt": "2026-12-15T10:36:58-06:00",
       "runTimes": [
-        "2026-12-03T12:44:43-06:00",
         "2026-12-08T20:22:47-06:00",
         "2026-12-14T12:36:39-06:00",
         "2026-12-15T10:36:58-06:00"
@@ -683,7 +682,7 @@
       "waitingSince": "2026-10-30T09:10:00-05:00",
       "runsCompleted": 52,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-03T12:44:43-06:00",
+      "firstSeenAt": "2026-12-08T20:22:47-06:00",
       "notes": "",
       "updatedAt": "2026-12-15T10:36:58-06:00",
       "avatar": {
@@ -971,7 +970,7 @@
       "routines": "Not confirmed yet",
       "slots": [],
       "lastRun": "Working on brand designs",
-      "lastRunAt": "2026-12-18T09:23:08-06:00",
+      "lastRunAt": "2026-12-19T09:17:16-06:00",
       "runTimes": [
         "2026-12-04T09:20:00-06:00",
         "2026-12-05T09:16:00-06:00",
@@ -990,7 +989,8 @@
         "2026-12-16T09:26:00-06:00",
         "2026-12-16T09:58:00-06:00",
         "2026-12-17T09:26:00-06:00",
-        "2026-12-18T09:23:08-06:00"
+        "2026-12-18T09:23:08-06:00",
+        "2026-12-19T09:17:16-06:00"
       ],
       "nextRun": "Not scheduled yet",
       "latestFinding": "Details stay private until launch",
@@ -998,11 +998,11 @@
         "Needs a decision from you"
       ],
       "waitingSince": "2026-11-12T20:08:31.768959-06:00",
-      "runsCompleted": 78,
+      "runsCompleted": 79,
       "created": "2026-10-07",
       "firstSeenAt": "2026-12-04T09:20:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-18T09:23:08-06:00",
+      "updatedAt": "2026-12-19T09:17:16-06:00",
       "avatar": {
         "hat": "visor",
         "head": "#ffe6ee",
@@ -2039,6 +2039,12 @@
   ],
   "feed": [
     {
+      "bot": "fairway-daughters",
+      "at": "2026-12-19T09:17:16-06:00",
+      "text": "Working on brand designs",
+      "finding": "Details stay private until launch"
+    },
+    {
       "bot": "va-deal-scout",
       "at": "2026-12-19T07:45:00-06:00",
       "text": "Added 13 new deals; 965 deals tracked across TX and OK",
@@ -2121,21 +2127,15 @@
       "at": "2026-12-18T12:41:31-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-18T12:41:31-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
-      "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
+      "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
       "Next run: John · AI Guide · Scam watch, today 12:50 PM CT",
-      "Latest: Jerry · VA Deal Scout: Added 13 new deals; 965 deals tracked across TX and OK"
+      "Latest: Margo · Fairway Daughters: Working on brand designs"
     ],
-    "at": "2026-12-19T07:44:06-06:00"
+    "at": "2026-12-19T09:17:17-06:00"
   },
-  "generatedAt": "2026-12-19T07:44:06-06:00"
+  "generatedAt": "2026-12-19T09:17:17-06:00"
 }
