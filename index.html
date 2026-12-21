@@ -14,7 +14,7 @@
    ===================================================================== */
 /* TEAM_DATA:BEGIN */
 const TEAM_DATA = {
-  "updatedAt": "2026-12-21T14:43:29-06:00",
+  "updatedAt": "2026-12-21T15:46:49-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -484,10 +484,9 @@ const TEAM_DATA = {
           ]
         }
       ],
-      "lastRun": "Pre-market scan (Dec 21, on Dec 18 close): 680 liquid scanned, 332 buy hits, 8 sell warnings; brief sent (CCL base breakout, GD and DIS holding the 20-day).",
-      "lastRunAt": "2026-12-21T07:44:10-06:00",
+      "lastRun": "After-close check (Dec 21): 680 liquid scanned, 304 buy hits, 4 sell warnings; alert sent (SHOP broke out above 172.05, LEN closed at a 2-year closing low on 2.4x volume).",
+      "lastRunAt": "2026-12-21T15:46:49-06:00",
       "runTimes": [
-        "2026-12-04T15:50:00-06:00",
         "2026-12-07T07:45:00-06:00",
         "2026-12-07T16:03:00-06:00",
         "2026-12-08T07:43:52-06:00",
@@ -508,17 +507,18 @@ const TEAM_DATA = {
         "2026-12-17T15:45:34-06:00",
         "2026-12-18T07:48:23-06:00",
         "2026-12-18T15:47:58-06:00",
-        "2026-12-21T07:44:10-06:00"
+        "2026-12-21T07:44:10-06:00",
+        "2026-12-21T15:46:49-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-21T15:38:00-06:00",
-      "latestFinding": "Dec 18 close: SPY 727.39 (+1.15%), QQQ 677.90 (+1.57%) just under its 50-day (678.13); CCL 31.25 broke out above 30.52 on 4.3x volume; SOLV 88.56 sits just under its 89.10 base high; VIX 17.39.",
+      "nextRunAt": "2026-12-22T07:38:00-06:00",
+      "latestFinding": "Dec 21 close: SPY 731.48 (+0.56%), QQQ 677.99 (+0.01%) closed just above its 50-day (676.67); SHOP 173.65 (+4.79%) cleared 172.05 on 1.9x volume; LEN 62.88 (-1.78%) broke 63.22 on 2.4x volume; VIX 17.00.",
       "waitingOnYou": [],
-      "runsCompleted": 108,
+      "runsCompleted": 109,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-04T15:50:00-06:00",
+      "firstSeenAt": "2026-12-07T07:45:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-21T07:44:10-06:00",
+      "updatedAt": "2026-12-21T15:46:49-06:00",
       "avatar": {
         "hat": "antenna",
         "head": "#bfe9ff",
@@ -617,7 +617,7 @@ const TEAM_DATA = {
       "waitingOnYou": [],
       "runsCompleted": 645,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-04T15:41:00-06:00",
+      "firstSeenAt": "2026-12-04T16:45:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-21T14:43:29-06:00",
       "avatar": {
@@ -2056,6 +2056,18 @@ const TEAM_DATA = {
   ],
   "feed": [
     {
+      "bot": "technical-analyst",
+      "at": "2026-12-21T15:46:49-06:00",
+      "text": "After-close check (Dec 21): 680 liquid scanned, 304 buy hits, 4 sell warnings; alert sent (SHOP broke out above 172.05, LEN closed at a 2-year closing low on 2.4x volume).",
+      "finding": "Dec 21 close: SPY 731.48 (+0.56%), QQQ 677.99 (+0.01%) closed just above its 50-day (676.67); SHOP 173.65 (+4.79%) cleared 172.05 on 1.9x volume; LEN 62.88 (-1.78%) broke 63.22 on 2.4x volume; VIX 17.00."
+    },
+    {
+      "bot": "portfolio-news",
+      "at": "2026-12-21T14:43:29-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-21T14:43:29-06:00",
       "text": "Completed a news check",
@@ -2132,29 +2144,17 @@ const TEAM_DATA = {
       "at": "2026-12-21T08:40:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "trend-scout",
-      "at": "2026-12-21T08:38:47-06:00",
-      "text": "Completed a run",
-      "finding": "Details stay private until launch"
-    },
-    {
-      "bot": "chief-of-staff",
-      "at": "2026-12-21T08:19:04-06:00",
-      "text": "Morning command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
-      "finding": "Morning refresh Mon Dec 21 (covering since Fri Dec 18 evening): Stock Investing: Technical pre-market scan (7:44 AM CT): 680 liquid scanned, 332 buy hits, 8 sell warnings; brief sent (CCL base breakout, GD and DIS holding the 20-day). Fundamentals premarket heads-up (8:12 AM CT): 5 Buys (GOOG, NVDA, MU, SNDK, VST), 1 Hold (APP); 5 hype-only names flagged (ANT, CRWV, XE, VKTX, ORCL). Portfolio News 7:35 AM CT check: sent 1 alert on a major power deal for a holding (20-year Amazon power agreement plus a nuclear project study). Investing Buzz posted its Sunday Dec 20 and Monday Dec 21 briefs (Monday: futures opened risk-on; NVDA, SPY, MU led Reddit volume). Real Estate: VA Deal Scout Sat Dec 19 check added 13 VA-assumable rows and logged 2 price cuts (965 rows tracked). AI Lab: AI Guide sent its Monday Dec 21 briefing; weekend midday checks found nothing meeting the alert bar. Fairway Daughters daily posts Dec 19 and Dec 20: held, waiting on Dennis; nothing posted or spent. Command HQ: New Bot (Tulsa bid watch) still has no status file and its bid log has no entry after Fri Dec 18 ~8:06 AM CT, so it stays marked as needing attention. No new teammates (an unnamed new agent still has no description). Still waiting on Dennis: Fairway Daughters (Post N decision, Pinterest account, shop path); Trend Scout (Etsy connection and several yes/no product decisions); Listings & Marketing (backup brand names); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot."
     }
   ],
   "briefing": {
     "lines": [
       "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 3:35 PM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Next run: Phil · Portfolio News · News check, today 4:35 PM CT",
+      "Latest: Mark · Technical Analyst: After-close check (Dec 21): 680 liquid scanned, 304 buy hits, 4 sell warnings; alert…"
     ],
-    "at": "2026-12-21T14:43:29-06:00"
+    "at": "2026-12-21T15:46:49-06:00"
   },
-  "generatedAt": "2026-12-21T14:43:29-06:00"
+  "generatedAt": "2026-12-21T15:46:49-06:00"
 };
 /* TEAM_DATA:END */
 </script>
