@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:56:43-06:00",
+  "updatedAt": "2026-12-21T07:34:55-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -474,7 +474,6 @@
       "lastRun": "After-close check (Dec 18): 681 liquid scanned, 323 buy hits, 8 sell warnings; alert sent (CSCO new 52-week high, GD reclaimed 20-day, CCL base breakout).",
       "lastRunAt": "2026-12-18T15:47:58-06:00",
       "runTimes": [
-        "2026-12-03T15:45:00-06:00",
         "2026-12-04T07:48:00-06:00",
         "2026-12-04T15:50:00-06:00",
         "2026-12-07T07:45:00-06:00",
@@ -504,7 +503,7 @@
       "waitingOnYou": [],
       "runsCompleted": 107,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-03T15:45:00-06:00",
+      "firstSeenAt": "2026-12-04T07:48:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-18T15:47:58-06:00",
       "avatar": {
@@ -1527,8 +1526,8 @@
           ]
         }
       ],
-      "lastRun": "Sunday brief Dec 20. Fri close: S&P +1.46% to 7,301 (+3.3% wk), Nasdaq +1.92% to 24,888, Dow +1.23% to 49,575; ANT +12.78% ahead of Mon Nasdaq-100 entry while MU (-6.22%) and NKE (-6.65%) slid. Quiet weekend Reddit tape; eyes on Mon Nasdaq-100 reshuffle & Wed Nov PCE.",
-      "lastRunAt": "2026-12-20T07:35:00-06:00",
+      "lastRun": "Monday brief Dec 21. Holiday-shortened week opens risk-on: Nasdaq-100 futures hit 5-wk high (+0.68%), S&P +0.39%, Dow +0.06% premarket. Anthropic & GM join Nasdaq-100 (CoreWeave exits). Senate unanimously passed AI chip export-control/tracking bill Sun night; NVDA still +1.3%–3% PM on Anthropic compute debt report. Wed Nov PCE next major test.",
+      "lastRunAt": "2026-12-21T07:35:00-06:00",
       "runTimes": [
         "2026-12-04T07:31:00-06:00",
         "2026-12-06T07:34:00-06:00",
@@ -1543,17 +1542,18 @@
         "2026-12-16T07:30:00-06:00",
         "2026-12-17T07:30:00-06:00",
         "2026-12-18T07:35:00-06:00",
-        "2026-12-20T07:35:00-06:00"
+        "2026-12-20T07:35:00-06:00",
+        "2026-12-21T07:35:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-21T07:30:00-06:00",
-      "latestFinding": "Light weekend volume; no broad mania. Notable movers vs quiet tape: IBKR 12->18 (#38->#9, 24/7 US stock trading news); SOFI 3->11 (#101->#12, all WSB, +4.12% Fri). Cooling post-Fri: MU 584->33, NVDA 312->53, SPY 324->55. 30-day themes: Fed Dec hike/Warsh + PCE test, AI chips/China, Nasdaq-100 reshuffle (ANT/GM in, CoreWeave out).",
+      "nextRunAt": "2026-12-22T07:30:00-06:00",
+      "latestFinding": "Monday Reddit volume rebound vs Sun: NVDA #1 (53->137), SPY #2 (56->128), MU #3 (33->72, post-Fri weak NAND guide). Notable unusual spikes: GOOG+GOOGL 20->66 combined (+3.4%–3.8% PM on Gemini Helium launch), SNDK 1->19 (#84->#12, NAND spillover from MU), NBIS 2->12 (#82->#19, 270 upvotes; keeps Nasdaq-100 seat, CLT1 permits, Cantor cut to Neutral), VXUS 1->17 (#339->#13, r/investing/r/stocks international rotation). Neoclouds (CRWV, RIOT, HUT, WULF, CORZ) pop on Cantor 2027 top picks; NKE cut to Sell (PT) at Williams Trading.",
       "waitingOnYou": [],
-      "runsCompleted": 45,
+      "runsCompleted": 46,
       "created": "2026-10-29",
       "firstSeenAt": "2026-12-04T07:31:00-06:00",
       "notes": "Rolling 30-day lookback. Skip Saturday.",
-      "updatedAt": "2026-12-20T07:36:14.396000-06:00",
+      "updatedAt": "2026-12-21T07:34:55.419000-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#d4f5e8",
@@ -2042,6 +2042,12 @@
   ],
   "feed": [
     {
+      "bot": "investing-buzz",
+      "at": "2026-12-21T07:35:00-06:00",
+      "text": "Monday brief Dec 21. Holiday-shortened week opens risk-on: Nasdaq-100 futures hit 5-wk high (+0.68%), S&P +0.39%, Dow +0.06% premarket. Anthropic & GM join Nasdaq-100 (CoreWeave exits). Senate unanimously passed AI chip export-control/tracking bill Sun night; NVDA still +1.3%–3% PM on Anthropic compute debt report. Wed Nov PCE next major test.",
+      "finding": "Monday Reddit volume rebound vs Sun: NVDA #1 (53->137), SPY #2 (56->128), MU #3 (33->72, post-Fri weak NAND guide). Notable unusual spikes: GOOG+GOOGL 20->66 combined (+3.4%–3.8% PM on Gemini Helium launch), SNDK 1->19 (#84->#12, NAND spillover from MU), NBIS 2->12 (#82->#19, 270 upvotes; keeps Nasdaq-100 seat, CLT1 permits, Cantor cut to Neutral), VXUS 1->17 (#339->#13, r/investing/r/stocks international rotation). Neoclouds (CRWV, RIOT, HUT, WULF, CORZ) pop on Cantor 2027 top picks; NKE cut to Sell (PT) at Williams Trading."
+    },
+    {
       "bot": "ai-guide",
       "at": "2026-12-20T12:56:43-06:00",
       "text": "Sent a safety alert",
@@ -2124,21 +2130,15 @@
       "at": "2026-12-18T15:45:10-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-18T15:45:10-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
-      "Next run: Kevin · Chief of Staff · Fairway Daughters daily check, today 6:00 PM CT",
-      "Latest: John · AI Guide: Sent a safety alert"
+      "Next run: Phil · Portfolio News · News check, today 7:35 AM CT",
+      "Latest: Norbert · Investing Buzz: Monday brief Dec 21. Holiday-shortened week opens risk-on: Nasdaq-100 futures hit 5-wk…"
     ],
-    "at": "2026-12-20T12:56:43-06:00"
+    "at": "2026-12-21T07:34:55-06:00"
   },
-  "generatedAt": "2026-12-20T12:56:43-06:00"
+  "generatedAt": "2026-12-21T07:34:55-06:00"
 }
