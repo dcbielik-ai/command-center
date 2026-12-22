@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:41:02-06:00",
+  "updatedAt": "2026-12-22T15:40:58-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -563,9 +563,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-22T14:41:01-06:00",
+      "lastRunAt": "2026-12-22T15:40:58-06:00",
       "runTimes": [
-        "2026-12-18T09:41:01-06:00",
         "2026-12-18T10:41:39-06:00",
         "2026-12-18T11:38:37-06:00",
         "2026-12-18T12:41:31-06:00",
@@ -594,17 +593,18 @@
         "2026-12-22T11:44:42-06:00",
         "2026-12-22T12:41:32-06:00",
         "2026-12-22T13:38:12-06:00",
-        "2026-12-22T14:41:01-06:00"
+        "2026-12-22T14:41:01-06:00",
+        "2026-12-22T15:40:58-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-22T15:35:00-06:00",
+      "nextRunAt": "2026-12-22T16:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 657,
+      "runsCompleted": 658,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-07T10:46:00-06:00",
+      "firstSeenAt": "2026-12-07T11:48:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-22T14:41:01-06:00",
+      "updatedAt": "2026-12-22T15:40:58-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2034,6 +2034,12 @@
   "feed": [
     {
       "bot": "portfolio-news",
+      "at": "2026-12-22T15:40:58-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2026-12-22T14:41:01-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
@@ -2112,21 +2118,15 @@
       "at": "2026-12-22T07:41:52-06:00",
       "text": "Pre-market scan (Dec 21 close): 680 liquid scanned, 304 buy hits, 3 strong sell warnings (none new); brief prepared for delivery.",
       "finding": "Dec 21 close: SPY 731.48 (+0.56%), QQQ 677.99 (+0.01%), VIX 17.00; SHOP (173.65), GM (91.43) and CIBR (118.00) closed above their 20-day breakout levels. Premarket Dec 22: QQQ 668.71 (-1.4%), under its 50-day."
-    },
-    {
-      "bot": "investing-buzz",
-      "at": "2026-12-22T07:33:00-06:00",
-      "text": "Tuesday brief Dec 22. Semis & AI infrastructure sell off premarket after House passed the Export Controls Modernization / MATCH Act 331-0 Mon night (heading to Trump's desk) and Commerce moves to shut China AI data-center loophole: NVDA -4.9%, AMD -4.8%, ASML -3.1%, LRCX -6.3%, COHR -8%, ETN -4%. 10Y yield holds >5% ahead of Dec consumer confidence (today) and Nov PCE (Wed).",
-      "finding": "Major unusual Reddit spikes vs Mon: ASTS #28->#3 (9->140 mentions, 1,971 upvotes; +16.75% Mon close after AT&T/Verizon/T-Mobile JV picked it as first direct-to-device satellite partner) and XRX #167->#16 (1->24 mentions; +40%+ surge + options spike on AI-cyberattack printing demand narrative & short-squeeze chatter). Broad volume surged: SPY #1 (121->294), NVDA #2 (130->280; export curbs + Jensen Huang holiday trust letter), MU #4 (69->114), SPCX #7 (12->47; Trump Accounts), AMD #10 (9->37), MSTR #11 (9->34; 1,500 BTC buy), VT #15 (6->25; global rotation)."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 3:35 PM CT",
+      "Next run: Phil · Portfolio News · News check, today 4:35 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-22T14:41:02-06:00"
+    "at": "2026-12-22T15:40:58-06:00"
   },
-  "generatedAt": "2026-12-22T14:41:02-06:00"
+  "generatedAt": "2026-12-22T15:40:58-06:00"
 }
