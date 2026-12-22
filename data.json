@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T09:44:47-06:00",
+  "updatedAt": "2026-12-22T10:42:58-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -562,10 +562,9 @@
           ]
         }
       ],
-      "lastRun": "Sent 1 alert",
-      "lastRunAt": "2026-12-22T09:44:47-06:00",
+      "lastRun": "Completed a news check",
+      "lastRunAt": "2026-12-22T10:42:58-06:00",
       "runTimes": [
-        "2026-12-17T16:47:39-06:00",
         "2026-12-17T17:46:28-06:00",
         "2026-12-17T18:47:19-06:00",
         "2026-12-18T07:38:53-06:00",
@@ -594,17 +593,18 @@
         "2026-12-21T18:56:11-06:00",
         "2026-12-22T07:46:17-06:00",
         "2026-12-22T08:43:41-06:00",
-        "2026-12-22T09:44:47-06:00"
+        "2026-12-22T09:44:47-06:00",
+        "2026-12-22T10:42:58-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-22T10:35:00-06:00",
-      "latestFinding": "Sent 1 alert",
+      "nextRunAt": "2026-12-22T11:35:00-06:00",
+      "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 652,
+      "runsCompleted": 653,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-07T08:42:00-06:00",
+      "firstSeenAt": "2026-12-07T09:46:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-22T09:44:47-06:00",
+      "updatedAt": "2026-12-22T10:42:58-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2037,6 +2037,12 @@
   "feed": [
     {
       "bot": "portfolio-news",
+      "at": "2026-12-22T10:42:58-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2026-12-22T09:44:47-06:00",
       "text": "Sent 1 alert"
     },
@@ -2116,21 +2122,15 @@
       "at": "2026-12-21T17:47:13-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-21T17:47:13-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 10:35 AM CT",
-      "Latest: Phil · Portfolio News: Sent 1 alert"
+      "Next run: Phil · Portfolio News · News check, today 11:35 AM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-22T09:44:47-06:00"
+    "at": "2026-12-22T10:42:58-06:00"
   },
-  "generatedAt": "2026-12-22T09:44:47-06:00"
+  "generatedAt": "2026-12-22T10:42:58-06:00"
 }
