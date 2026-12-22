@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T16:45:45-06:00",
+  "updatedAt": "2026-12-22T17:40:38-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -563,10 +563,9 @@
           ]
         }
       ],
-      "lastRun": "Sent 2 alerts",
-      "lastRunAt": "2026-12-22T16:45:44-06:00",
+      "lastRun": "Completed a news check",
+      "lastRunAt": "2026-12-22T17:40:37-06:00",
       "runTimes": [
-        "2026-12-18T11:38:37-06:00",
         "2026-12-18T12:41:31-06:00",
         "2026-12-18T13:50:29-06:00",
         "2026-12-18T14:43:47-06:00",
@@ -595,17 +594,18 @@
         "2026-12-22T13:38:12-06:00",
         "2026-12-22T14:41:01-06:00",
         "2026-12-22T15:40:58-06:00",
-        "2026-12-22T16:45:44-06:00"
+        "2026-12-22T16:45:44-06:00",
+        "2026-12-22T17:40:37-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-22T17:35:00-06:00",
-      "latestFinding": "Sent 2 alerts",
+      "nextRunAt": "2026-12-22T18:35:00-06:00",
+      "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 659,
+      "runsCompleted": 660,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-07T13:40:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-22T16:45:44-06:00",
+      "updatedAt": "2026-12-22T17:40:37-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -879,7 +879,6 @@
       "lastRun": "Sent a safety alert",
       "lastRunAt": "2026-12-22T12:54:16-06:00",
       "runTimes": [
-        "2026-12-07T12:58:00-06:00",
         "2026-12-08T12:54:46-06:00",
         "2026-12-09T12:54:25-06:00",
         "2026-12-10T12:54:17-06:00",
@@ -905,7 +904,7 @@
       "waitingOnYou": [],
       "runsCompleted": 98,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-07T12:58:00-06:00",
+      "firstSeenAt": "2026-12-08T12:54:46-06:00",
       "notes": "",
       "updatedAt": "2026-12-22T12:54:16-06:00",
       "avatar": {
@@ -2035,6 +2034,12 @@
   "feed": [
     {
       "bot": "portfolio-news",
+      "at": "2026-12-22T17:40:37-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2026-12-22T16:45:44-06:00",
       "text": "Sent 2 alerts"
     },
@@ -2113,21 +2118,15 @@
       "at": "2026-12-22T08:09:14-06:00",
       "text": "Dec 22 premarket trending heads-up: 10 trending names screened (6 pass fundamentals: 5 Buys NVDA, AVGO, ASML, MU, SNDK + 1 Hold AMD on U.S. AI chip export-curb dip; 4 hype-only: ASTS, MP, GILD, INTC).",
       "finding": "House AI chip export-control bill knocked semis down 3.5%-6.8% premarket; NVDA (9.8x Fwd P/E, +93% rev), AVGO (20.2x Fwd P/E, +67% rev), ASML (22.6x Fwd P/E), MU (4.2x Fwd P/E), and SNDK (3.0x Fwd P/E) pass fundamentals as Buys; ASTS (+15x Reddit spike on carrier JV) and MP (+6.7% on China curbs) lack EPS."
-    },
-    {
-      "bot": "va-deal-scout",
-      "at": "2026-12-22T07:54:08-06:00",
-      "text": "Added 7 new deals; 972 deals tracked across TX and OK",
-      "finding": "972 deals tracked"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 5:35 PM CT",
-      "Latest: Phil · Portfolio News: Sent 2 alerts"
+      "Next run: Kevin · Chief of Staff · Fairway Daughters daily check, today 6:00 PM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-22T16:45:45-06:00"
+    "at": "2026-12-22T17:40:38-06:00"
   },
-  "generatedAt": "2026-12-22T16:45:45-06:00"
+  "generatedAt": "2026-12-22T17:40:38-06:00"
 }
