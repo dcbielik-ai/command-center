@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:46:44-06:00",
+  "updatedAt": "2026-12-22T16:45:45-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -563,10 +563,9 @@
           ]
         }
       ],
-      "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-22T15:40:58-06:00",
+      "lastRun": "Sent 2 alerts",
+      "lastRunAt": "2026-12-22T16:45:44-06:00",
       "runTimes": [
-        "2026-12-18T10:41:39-06:00",
         "2026-12-18T11:38:37-06:00",
         "2026-12-18T12:41:31-06:00",
         "2026-12-18T13:50:29-06:00",
@@ -595,17 +594,18 @@
         "2026-12-22T12:41:32-06:00",
         "2026-12-22T13:38:12-06:00",
         "2026-12-22T14:41:01-06:00",
-        "2026-12-22T15:40:58-06:00"
+        "2026-12-22T15:40:58-06:00",
+        "2026-12-22T16:45:44-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-22T16:35:00-06:00",
-      "latestFinding": "Alerts delivered privately",
+      "nextRunAt": "2026-12-22T17:35:00-06:00",
+      "latestFinding": "Sent 2 alerts",
       "waitingOnYou": [],
-      "runsCompleted": 658,
+      "runsCompleted": 659,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-07T12:40:00-06:00",
+      "firstSeenAt": "2026-12-07T13:40:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-22T15:40:58-06:00",
+      "updatedAt": "2026-12-22T16:45:44-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2034,6 +2034,11 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-22T16:45:44-06:00",
+      "text": "Sent 2 alerts"
+    },
+    {
       "bot": "technical-analyst",
       "at": "2026-12-22T15:46:44-06:00",
       "text": "After-close check (Dec 22): 680 liquid scanned, 318 buy hits, 0 strong sell warnings; big-move alert prepared (chip selloff, SHOP confirmed).",
@@ -2114,20 +2119,15 @@
       "at": "2026-12-22T07:54:08-06:00",
       "text": "Added 7 new deals; 972 deals tracked across TX and OK",
       "finding": "972 deals tracked"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-22T07:46:17-06:00",
-      "text": "Sent 1 alert"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 4:35 PM CT",
-      "Latest: Mark · Technical Analyst: After-close check (Dec 22): 680 liquid scanned, 318 buy hits, 0 strong sell warnings;…"
+      "Next run: Phil · Portfolio News · News check, today 5:35 PM CT",
+      "Latest: Phil · Portfolio News: Sent 2 alerts"
     ],
-    "at": "2026-12-22T15:46:44-06:00"
+    "at": "2026-12-22T16:45:45-06:00"
   },
-  "generatedAt": "2026-12-22T15:46:44-06:00"
+  "generatedAt": "2026-12-22T16:45:45-06:00"
 }
