@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:38:12-06:00",
+  "updatedAt": "2026-12-22T14:41:02-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -563,9 +563,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-22T13:38:12-06:00",
+      "lastRunAt": "2026-12-22T14:41:01-06:00",
       "runTimes": [
-        "2026-12-18T08:40:18-06:00",
         "2026-12-18T09:41:01-06:00",
         "2026-12-18T10:41:39-06:00",
         "2026-12-18T11:38:37-06:00",
@@ -594,17 +593,18 @@
         "2026-12-22T10:42:58-06:00",
         "2026-12-22T11:44:42-06:00",
         "2026-12-22T12:41:32-06:00",
-        "2026-12-22T13:38:12-06:00"
+        "2026-12-22T13:38:12-06:00",
+        "2026-12-22T14:41:01-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-22T14:35:00-06:00",
+      "nextRunAt": "2026-12-22T15:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 656,
+      "runsCompleted": 657,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-07T10:46:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-22T13:38:12-06:00",
+      "updatedAt": "2026-12-22T14:41:01-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -967,7 +967,6 @@
       "lastRun": "Working on brand designs",
       "lastRunAt": "2026-12-22T09:25:13.404000-06:00",
       "runTimes": [
-        "2026-12-07T10:25:00-06:00",
         "2026-12-08T09:18:00-06:00",
         "2026-12-09T09:18:00-06:00",
         "2026-12-09T10:02:00-06:00",
@@ -995,7 +994,7 @@
       "waitingSince": "2026-11-12T20:08:31.768959-06:00",
       "runsCompleted": 83,
       "created": "2026-10-07",
-      "firstSeenAt": "2026-12-07T10:25:00-06:00",
+      "firstSeenAt": "2026-12-08T09:18:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-22T09:25:13.404000-06:00",
       "avatar": {
@@ -2035,6 +2034,12 @@
   "feed": [
     {
       "bot": "portfolio-news",
+      "at": "2026-12-22T14:41:01-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2026-12-22T13:38:12-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
@@ -2113,21 +2118,15 @@
       "at": "2026-12-22T07:33:00-06:00",
       "text": "Tuesday brief Dec 22. Semis & AI infrastructure sell off premarket after House passed the Export Controls Modernization / MATCH Act 331-0 Mon night (heading to Trump's desk) and Commerce moves to shut China AI data-center loophole: NVDA -4.9%, AMD -4.8%, ASML -3.1%, LRCX -6.3%, COHR -8%, ETN -4%. 10Y yield holds >5% ahead of Dec consumer confidence (today) and Nov PCE (Wed).",
       "finding": "Major unusual Reddit spikes vs Mon: ASTS #28->#3 (9->140 mentions, 1,971 upvotes; +16.75% Mon close after AT&T/Verizon/T-Mobile JV picked it as first direct-to-device satellite partner) and XRX #167->#16 (1->24 mentions; +40%+ surge + options spike on AI-cyberattack printing demand narrative & short-squeeze chatter). Broad volume surged: SPY #1 (121->294), NVDA #2 (130->280; export curbs + Jensen Huang holiday trust letter), MU #4 (69->114), SPCX #7 (12->47; Trump Accounts), AMD #10 (9->37), MSTR #11 (9->34; 1,500 BTC buy), VT #15 (6->25; global rotation)."
-    },
-    {
-      "bot": "chief-of-staff",
-      "at": "2026-12-21T19:16:41-06:00",
-      "text": "Evening command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
-      "finding": "Evening refresh Mon Dec 21 (since the morning refresh): Stock Investing: Technical after-close check (3:46 PM CT): 680 liquid scanned, 304 buy hits, 4 sell warnings; alert sent (SHOP broke out above 172.05, LEN closed at a 2-year closing low). Fundamentals after-close brief (6:52 PM CT): 5 Buys (WDC, JBL, CORT, ATLC, ARW), 2 Holds (TT, SEI), 2 Red-Flag Sells (NKE, NBIS). Portfolio News sent 1 alert at the 3:35 PM CT check (House passed a chip export-control package); later checks through 6:35 PM CT found no new big portfolio news. The Shop: Trend Scout saved its Dec 21 weekly report; Valentine's demand is ramping early; still waiting on Dennis about Etsy and product yes/no decisions. Fairway Daughters: Dec 21 daily post draft held, and the Monday store and Pinterest check found no change since Dec 14; nothing posted or spent; still waiting on Post N, the Pinterest account, and the shop path. AI Lab: AI Guide midday check found nothing new meeting the immediate-alert bar. Real Estate: no new VA Deal Scout run since Sat Dec 19. Command HQ: New Bot bid log now has a Mon Dec 21 ~7:30 AM CT entry (no new relevant open bids), but its status file is still missing, so it stays marked as needing attention. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters (Post N decision, Pinterest account, shop path); Trend Scout (Etsy connection and product decisions); Listings & Marketing (backup brand names); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 2:35 PM CT",
+      "Next run: Phil · Portfolio News · News check, today 3:35 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-22T13:38:12-06:00"
+    "at": "2026-12-22T14:41:02-06:00"
   },
-  "generatedAt": "2026-12-22T13:38:12-06:00"
+  "generatedAt": "2026-12-22T14:41:02-06:00"
 }
