@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T08:16:17-06:00",
+  "updatedAt": "2026-12-22T08:43:41-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -332,7 +332,7 @@
       ],
       "nextRun": "",
       "nextRunAt": "2026-12-22T19:10:00-06:00",
-      "latestFinding": "Morning refresh Tue Dec 22 (since the Mon Dec 21 evening refresh): Stock Investing: Investing Buzz Tuesday brief (7:33 AM CT): semis and AI infrastructure sold off premarket after the House passed the chip export-control package Mon night; unusual Reddit spikes in ASTS and XRX. Technical pre-market scan (7:41 AM CT): 680 liquid scanned, 304 buy hits, 3 strong sell warnings (none new); SHOP, GM and CIBR closed Dec 21 above their 20-day breakout levels; QQQ premarket down 1.4%, under its 50-day. Portfolio News sent 1 alert at the 7:35 AM CT check (alert details stay private). Fundamentals premarket trending heads-up (8:09 AM CT): 10 trending names screened, 6 pass fundamentals (5 Buys NVDA, AVGO, ASML, MU, SNDK; 1 Hold AMD), 4 hype-only (ASTS, MP, GILD, INTC). Real Estate: VA Deal Scout 3-day check (7:54 AM CT) added 7 VA-assumable rows (4 OK, 3 TX) and logged a price cut on a tracked 3.125% TX listing (972 rows tracked). Command HQ: New Bot status file is still missing and the bid log has no Tue Dec 22 entry yet, so it stays marked as needing attention. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters (Post N decision, Pinterest account, shop path); Trend Scout (Etsy connection and product decisions); Listings & Marketing (backup brand names); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot.",
+      "latestFinding": "Morning refresh Tue Dec 22 (since the Mon Dec 21 evening refresh): Stock Investing: Investing Buzz Tuesday brief (7:33 AM CT): semis and AI infrastructure sold off premarket after the House passed the chip export-control package Mon night; unusual Reddit spikes in ASTS and XRX. Technical pre-market scan (7:41 AM CT): 680 liquid scanned, 304 buy hits, 3 strong sell warnings (none new); SHOP, GM and CIBR closed Dec 21 above their 20-day breakout levels; QQQ premarket down 1.4%, under its 50-day. Portfolio News sent 1 alert at the 7:35 AM CT check (premarket chip selloff after the export-control vote; China threatened countermeasures). Fundamentals premarket trending heads-up (8:09 AM CT): 10 trending names screened, 6 pass fundamentals (5 Buys NVDA, AVGO, ASML, MU, SNDK; 1 Hold AMD), 4 hype-only (ASTS, MP, GILD, INTC). Real Estate: VA Deal Scout 3-day check (7:54 AM CT) added 7 VA-assumable rows (4 OK, 3 TX) and logged a price cut on a tracked 3.125% TX listing (972 rows tracked). Command HQ: New Bot status file is still missing and the bid log has no Tue Dec 22 entry yet, so it stays marked as needing attention. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters (Post N decision, Pinterest account, shop path); Trend Scout (Etsy connection and product decisions); Listings & Marketing (backup brand names); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot.",
       "waitingOnYou": [],
       "runsCompleted": 112,
       "created": "2026-10-04",
@@ -564,10 +564,9 @@
           ]
         }
       ],
-      "lastRun": "Sent 1 alert",
-      "lastRunAt": "2026-12-22T07:46:17-06:00",
+      "lastRun": "Completed a news check",
+      "lastRunAt": "2026-12-22T08:43:41-06:00",
       "runTimes": [
-        "2026-12-17T14:45:40-06:00",
         "2026-12-17T15:44:32-06:00",
         "2026-12-17T16:47:39-06:00",
         "2026-12-17T17:46:28-06:00",
@@ -596,17 +595,18 @@
         "2026-12-21T16:41:53-06:00",
         "2026-12-21T17:47:13-06:00",
         "2026-12-21T18:56:11-06:00",
-        "2026-12-22T07:46:17-06:00"
+        "2026-12-22T07:46:17-06:00",
+        "2026-12-22T08:43:41-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-22T08:35:00-06:00",
-      "latestFinding": "Sent 1 alert",
+      "nextRunAt": "2026-12-22T09:35:00-06:00",
+      "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 650,
+      "runsCompleted": 651,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-07T08:42:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-22T07:46:17-06:00",
+      "updatedAt": "2026-12-22T08:43:41-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -882,7 +882,6 @@
       "lastRun": "Sent a safety alert",
       "lastRunAt": "2026-12-21T12:51:36-06:00",
       "runTimes": [
-        "2026-12-07T07:58:00-06:00",
         "2026-12-07T12:58:00-06:00",
         "2026-12-08T12:54:46-06:00",
         "2026-12-09T12:54:25-06:00",
@@ -908,7 +907,7 @@
       "waitingOnYou": [],
       "runsCompleted": 97,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-07T07:58:00-06:00",
+      "firstSeenAt": "2026-12-07T12:58:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-21T12:51:36-06:00",
       "avatar": {
@@ -2038,10 +2037,16 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-22T08:43:41-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "chief-of-staff",
       "at": "2026-12-22T08:16:16-06:00",
       "text": "Morning command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
-      "finding": "Morning refresh Tue Dec 22 (since the Mon Dec 21 evening refresh): Stock Investing: Investing Buzz Tuesday brief (7:33 AM CT): semis and AI infrastructure sold off premarket after the House passed the chip export-control package Mon night; unusual Reddit spikes in ASTS and XRX. Technical pre-market scan (7:41 AM CT): 680 liquid scanned, 304 buy hits, 3 strong sell warnings (none new); SHOP, GM and CIBR closed Dec 21 above their 20-day breakout levels; QQQ premarket down 1.4%, under its 50-day. Portfolio News sent 1 alert at the 7:35 AM CT check (alert details stay private). Fundamentals premarket trending heads-up (8:09 AM CT): 10 trending names screened, 6 pass fundamentals (5 Buys NVDA, AVGO, ASML, MU, SNDK; 1 Hold AMD), 4 hype-only (ASTS, MP, GILD, INTC). Real Estate: VA Deal Scout 3-day check (7:54 AM CT) added 7 VA-assumable rows (4 OK, 3 TX) and logged a price cut on a tracked 3.125% TX listing (972 rows tracked). Command HQ: New Bot status file is still missing and the bid log has no Tue Dec 22 entry yet, so it stays marked as needing attention. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters (Post N decision, Pinterest account, shop path); Trend Scout (Etsy connection and product decisions); Listings & Marketing (backup brand names); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot."
+      "finding": "Morning refresh Tue Dec 22 (since the Mon Dec 21 evening refresh): Stock Investing: Investing Buzz Tuesday brief (7:33 AM CT): semis and AI infrastructure sold off premarket after the House passed the chip export-control package Mon night; unusual Reddit spikes in ASTS and XRX. Technical pre-market scan (7:41 AM CT): 680 liquid scanned, 304 buy hits, 3 strong sell warnings (none new); SHOP, GM and CIBR closed Dec 21 above their 20-day breakout levels; QQQ premarket down 1.4%, under its 50-day. Portfolio News sent 1 alert at the 7:35 AM CT check (premarket chip selloff after the export-control vote; China threatened countermeasures). Fundamentals premarket trending heads-up (8:09 AM CT): 10 trending names screened, 6 pass fundamentals (5 Buys NVDA, AVGO, ASML, MU, SNDK; 1 Hold AMD), 4 hype-only (ASTS, MP, GILD, INTC). Real Estate: VA Deal Scout 3-day check (7:54 AM CT) added 7 VA-assumable rows (4 OK, 3 TX) and logged a price cut on a tracked 3.125% TX listing (972 rows tracked). Command HQ: New Bot status file is still missing and the bid log has no Tue Dec 22 entry yet, so it stays marked as needing attention. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters (Post N decision, Pinterest account, shop path); Trend Scout (Etsy connection and product decisions); Listings & Marketing (backup brand names); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot."
     },
     {
       "bot": "fundamentals-analyst",
@@ -2076,7 +2081,7 @@
       "bot": "chief-of-staff",
       "at": "2026-12-21T19:16:41-06:00",
       "text": "Evening command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
-      "finding": "Evening refresh Mon Dec 21 (since the morning refresh): Stock Investing: Technical after-close check (3:46 PM CT): 680 liquid scanned, 304 buy hits, 4 sell warnings; alert sent (SHOP broke out above 172.05, LEN closed at a 2-year closing low). Fundamentals after-close brief (6:52 PM CT): 5 Buys (WDC, JBL, CORT, ATLC, ARW), 2 Holds (TT, SEI), 2 Red-Flag Sells (NKE, NBIS). Portfolio News sent 1 alert at the 3:35 PM CT check (alert details stay private); later checks through 6:35 PM CT found no new big portfolio news. The Shop: Trend Scout saved its Dec 21 weekly report; Valentine's demand is ramping early; still waiting on Dennis about Etsy and product yes/no decisions. Fairway Daughters: Dec 21 daily post draft held, and the Monday store and Pinterest check found no change since Dec 14; nothing posted or spent; still waiting on Post N, the Pinterest account, and the shop path. AI Lab: AI Guide midday check found nothing new meeting the immediate-alert bar. Real Estate: no new VA Deal Scout run since Sat Dec 19. Command HQ: New Bot bid log now has a Mon Dec 21 ~7:30 AM CT entry (no new relevant open bids), but its status file is still missing, so it stays marked as needing attention. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters (Post N decision, Pinterest account, shop path); Trend Scout (Etsy connection and product decisions); Listings & Marketing (backup brand names); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot."
+      "finding": "Evening refresh Mon Dec 21 (since the morning refresh): Stock Investing: Technical after-close check (3:46 PM CT): 680 liquid scanned, 304 buy hits, 4 sell warnings; alert sent (SHOP broke out above 172.05, LEN closed at a 2-year closing low). Fundamentals after-close brief (6:52 PM CT): 5 Buys (WDC, JBL, CORT, ATLC, ARW), 2 Holds (TT, SEI), 2 Red-Flag Sells (NKE, NBIS). Portfolio News sent 1 alert at the 3:35 PM CT check (House passed a chip export-control package); later checks through 6:35 PM CT found no new big portfolio news. The Shop: Trend Scout saved its Dec 21 weekly report; Valentine's demand is ramping early; still waiting on Dennis about Etsy and product yes/no decisions. Fairway Daughters: Dec 21 daily post draft held, and the Monday store and Pinterest check found no change since Dec 14; nothing posted or spent; still waiting on Post N, the Pinterest account, and the shop path. AI Lab: AI Guide midday check found nothing new meeting the immediate-alert bar. Real Estate: no new VA Deal Scout run since Sat Dec 19. Command HQ: New Bot bid log now has a Mon Dec 21 ~7:30 AM CT entry (no new relevant open bids), but its status file is still missing, so it stays marked as needing attention. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters (Post N decision, Pinterest account, shop path); Trend Scout (Etsy connection and product decisions); Listings & Marketing (backup brand names); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot."
     },
     {
       "bot": "portfolio-news",
@@ -2118,21 +2123,15 @@
       "bot": "portfolio-news",
       "at": "2026-12-21T15:53:04-06:00",
       "text": "Sent 1 alert"
-    },
-    {
-      "bot": "technical-analyst",
-      "at": "2026-12-21T15:46:49-06:00",
-      "text": "After-close check (Dec 21): 680 liquid scanned, 304 buy hits, 4 sell warnings; alert sent (SHOP broke out above 172.05, LEN closed at a 2-year closing low on 2.4x volume).",
-      "finding": "Dec 21 close: SPY 731.48 (+0.56%), QQQ 677.99 (+0.01%) closed just above its 50-day (676.67); SHOP 173.65 (+4.79%) cleared 172.05 on 1.9x volume; LEN 62.88 (-1.78%) broke 63.22 on 2.4x volume; VIX 17.00."
     }
   ],
   "briefing": {
     "lines": [
       "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 8:35 AM CT",
-      "Latest: Kevin · Chief of Staff: Morning command center refresh: synced 42 bots across 16 zones, built and published…"
+      "Next run: Phil · Portfolio News · News check, today 9:35 AM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-22T08:16:17-06:00"
+    "at": "2026-12-22T08:43:41-06:00"
   },
-  "generatedAt": "2026-12-22T08:16:17-06:00"
+  "generatedAt": "2026-12-22T08:43:41-06:00"
 }
