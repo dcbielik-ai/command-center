@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:37:18-06:00",
+  "updatedAt": "2026-12-23T09:25:39-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -967,7 +967,7 @@
       "routines": "Not confirmed yet",
       "slots": [],
       "lastRun": "Working on brand designs",
-      "lastRunAt": "2026-12-22T09:25:13.404000-06:00",
+      "lastRunAt": "2026-12-23T09:25:38.937000-06:00",
       "runTimes": [
         "2026-12-08T09:18:00-06:00",
         "2026-12-09T09:18:00-06:00",
@@ -986,7 +986,8 @@
         "2026-12-20T09:17:18-06:00",
         "2026-12-21T09:20:45-06:00",
         "2026-12-21T10:16:45.629000-06:00",
-        "2026-12-22T09:25:13.404000-06:00"
+        "2026-12-22T09:25:13.404000-06:00",
+        "2026-12-23T09:25:38.937000-06:00"
       ],
       "nextRun": "Not scheduled yet",
       "latestFinding": "Details stay private until launch",
@@ -994,11 +995,11 @@
         "Needs a decision from you"
       ],
       "waitingSince": "2026-11-12T20:08:31.768959-06:00",
-      "runsCompleted": 83,
+      "runsCompleted": 84,
       "created": "2026-10-07",
       "firstSeenAt": "2026-12-08T09:18:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-22T09:25:13.404000-06:00",
+      "updatedAt": "2026-12-23T09:25:38.937000-06:00",
       "avatar": {
         "hat": "visor",
         "head": "#ffe6ee",
@@ -1524,7 +1525,6 @@
       "lastRun": "Wednesday brief Dec 23. Chip export bill uncertainty hangs over markets after NVDA fell 4.6% Tue and Nasdaq slipped ~1%; Trump texted WSJ fearing the 331-0 bill could spark a trade war, leaving veto/sign unclear as TSMC fell >3% in Asia. US futures edge higher ahead of Nov PCE inflation (headline 3.7% est., core 3.4% est.) with 10Y yield near 5% and oil lower after Trump said no immediate Iran strikes planned. SpaceX (SPCX) hit #1 on r/investing (2,133 upvotes) on 9.2M Trump Accounts share distribution and Starship double-catch buzz.",
       "lastRunAt": "2026-12-23T07:33:00-06:00",
       "runTimes": [
-        "2026-12-08T07:30:00-06:00",
         "2026-12-09T07:30:00-06:00",
         "2026-12-10T07:30:00-06:00",
         "2026-12-11T07:30:00-06:00",
@@ -1545,7 +1545,7 @@
       "waitingOnYou": [],
       "runsCompleted": 48,
       "created": "2026-10-29",
-      "firstSeenAt": "2026-12-08T07:30:00-06:00",
+      "firstSeenAt": "2026-12-09T07:30:00-06:00",
       "notes": "Rolling 30-day lookback. Skip Saturday.",
       "updatedAt": "2026-12-23T07:35:12.859000-06:00",
       "avatar": {
@@ -2036,6 +2036,12 @@
   ],
   "feed": [
     {
+      "bot": "fairway-daughters",
+      "at": "2026-12-23T09:25:38.937000-06:00",
+      "text": "Working on brand designs",
+      "finding": "Details stay private until launch"
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-23T08:37:18-06:00",
       "text": "Completed a news check",
@@ -2116,21 +2122,15 @@
       "at": "2026-12-22T15:40:58-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-22T14:41:01-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
-      "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
+      "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
       "Next run: Phil · Portfolio News · News check, today 9:35 AM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Latest: Margo · Fairway Daughters: Working on brand designs"
     ],
-    "at": "2026-12-23T08:37:18-06:00"
+    "at": "2026-12-23T09:25:39-06:00"
   },
-  "generatedAt": "2026-12-23T08:37:18-06:00"
+  "generatedAt": "2026-12-23T09:25:39-06:00"
 }
