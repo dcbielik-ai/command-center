@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:36:12-06:00",
+  "updatedAt": "2026-12-23T15:43:48-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -469,8 +469,8 @@
           ]
         }
       ],
-      "lastRun": "Pre-market scan (Dec 22 close): 680 liquid scanned, 318 buy hits, 0 strong sell warnings; brief prepared.",
-      "lastRunAt": "2026-12-23T07:42:14-06:00",
+      "lastRun": "After-close check (Dec 23): 680 liquid scanned, 238 buy hits, 0 strong sell warnings; alert prepared on QQQ, HCA and FTNT.",
+      "lastRunAt": "2026-12-23T15:43:48-06:00",
       "runTimes": [
         "2026-12-08T15:50:00-06:00",
         "2026-12-09T07:45:00-06:00",
@@ -493,17 +493,18 @@
         "2026-12-21T15:46:49-06:00",
         "2026-12-22T07:41:52-06:00",
         "2026-12-22T15:46:44-06:00",
-        "2026-12-23T07:42:14-06:00"
+        "2026-12-23T07:42:14-06:00",
+        "2026-12-23T15:43:48-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-23T15:38:00-06:00",
-      "latestFinding": "Dec 22 close: SPY 728.70, QQQ 669.19 (under its 50-day 675.13), SMH 443.85; top setups SHOP 176.01 (holding breakout above 172.05), FTNT 196.73 and V 438.72 (just under 441.49).",
+      "nextRunAt": "2026-12-24T07:38:00-06:00",
+      "latestFinding": "Dec 23 close: QQQ 677.26 (+1.2%, back above its 50-day 673.80), SPY 734.44 (+0.8%); HCA 509.41 cleared 506.43 on 0.95x volume; FTNT 199.41 cleared 197.40 on 0.55x volume.",
       "waitingOnYou": [],
-      "runsCompleted": 112,
+      "runsCompleted": 113,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-08T15:50:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-23T07:42:14-06:00",
+      "updatedAt": "2026-12-23T15:43:48-06:00",
       "avatar": {
         "hat": "antenna",
         "head": "#bfe9ff",
@@ -602,7 +603,7 @@
       "waitingOnYou": [],
       "runsCompleted": 670,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-08T12:46:53-06:00",
+      "firstSeenAt": "2026-12-08T13:46:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-23T15:36:12-06:00",
       "avatar": {
@@ -2034,6 +2035,12 @@
   ],
   "feed": [
     {
+      "bot": "technical-analyst",
+      "at": "2026-12-23T15:43:48-06:00",
+      "text": "After-close check (Dec 23): 680 liquid scanned, 238 buy hits, 0 strong sell warnings; alert prepared on QQQ, HCA and FTNT.",
+      "finding": "Dec 23 close: QQQ 677.26 (+1.2%, back above its 50-day 673.80), SPY 734.44 (+0.8%); HCA 509.41 cleared 506.43 on 0.95x volume; FTNT 199.41 cleared 197.40 on 0.55x volume."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-23T15:36:12-06:00",
       "text": "Sent 1 alert"
@@ -2114,21 +2121,15 @@
       "bot": "portfolio-news",
       "at": "2026-12-23T07:45:16-06:00",
       "text": "Sent 4 alerts"
-    },
-    {
-      "bot": "technical-analyst",
-      "at": "2026-12-23T07:42:14-06:00",
-      "text": "Pre-market scan (Dec 22 close): 680 liquid scanned, 318 buy hits, 0 strong sell warnings; brief prepared.",
-      "finding": "Dec 22 close: SPY 728.70, QQQ 669.19 (under its 50-day 675.13), SMH 443.85; top setups SHOP 176.01 (holding breakout above 172.05), FTNT 196.73 and V 438.72 (just under 441.49)."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Mark · Technical Analyst · After-close big-move alert, today 3:38 PM CT",
-      "Latest: Phil · Portfolio News: Sent 1 alert"
+      "Next run: Phil · Portfolio News · News check, today 4:35 PM CT",
+      "Latest: Mark · Technical Analyst: After-close check (Dec 23): 680 liquid scanned, 238 buy hits, 0 strong sell warnings;…"
     ],
-    "at": "2026-12-23T15:36:12-06:00"
+    "at": "2026-12-23T15:43:48-06:00"
   },
-  "generatedAt": "2026-12-23T15:36:12-06:00"
+  "generatedAt": "2026-12-23T15:43:48-06:00"
 }
