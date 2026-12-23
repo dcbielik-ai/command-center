@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:04:19-06:00",
+  "updatedAt": "2026-12-23T17:20:08-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -472,7 +472,6 @@
       "lastRun": "After-close check (Dec 23): 680 liquid scanned, 238 buy hits, 0 strong sell warnings; alert prepared on QQQ, HCA and FTNT.",
       "lastRunAt": "2026-12-23T15:43:48-06:00",
       "runTimes": [
-        "2026-12-08T15:50:00-06:00",
         "2026-12-09T07:45:00-06:00",
         "2026-12-09T15:49:00-06:00",
         "2026-12-10T07:43:00-06:00",
@@ -502,7 +501,7 @@
       "waitingOnYou": [],
       "runsCompleted": 113,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-08T15:50:00-06:00",
+      "firstSeenAt": "2026-12-09T07:45:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-23T15:43:48-06:00",
       "avatar": {
@@ -603,7 +602,7 @@
       "waitingOnYou": [],
       "runsCompleted": 671,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-08T16:46:59-06:00",
+      "firstSeenAt": "2026-12-08T17:43:45-06:00",
       "notes": "",
       "updatedAt": "2026-12-23T16:42:59-06:00",
       "avatar": {
@@ -968,7 +967,7 @@
       "routines": "Not confirmed yet",
       "slots": [],
       "lastRun": "Working on brand designs",
-      "lastRunAt": "2026-12-23T09:57:24.613000-06:00",
+      "lastRunAt": "2026-12-23T17:20:08-06:00",
       "runTimes": [
         "2026-12-09T09:18:00-06:00",
         "2026-12-09T10:02:00-06:00",
@@ -988,7 +987,8 @@
         "2026-12-21T10:16:45.629000-06:00",
         "2026-12-22T09:25:13.404000-06:00",
         "2026-12-23T09:25:38.937000-06:00",
-        "2026-12-23T09:57:24.613000-06:00"
+        "2026-12-23T09:57:24.613000-06:00",
+        "2026-12-23T17:20:08-06:00"
       ],
       "nextRun": "Not scheduled yet",
       "latestFinding": "Details stay private until launch",
@@ -1000,7 +1000,7 @@
       "created": "2026-10-07",
       "firstSeenAt": "2026-12-09T09:18:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-23T09:57:24.613000-06:00",
+      "updatedAt": "2026-12-23T17:20:08-06:00",
       "avatar": {
         "hat": "visor",
         "head": "#ffe6ee",
@@ -2037,6 +2037,12 @@
   ],
   "feed": [
     {
+      "bot": "fairway-daughters",
+      "at": "2026-12-23T17:20:08-06:00",
+      "text": "Working on brand designs",
+      "finding": "Details stay private until launch"
+    },
+    {
       "bot": "listings-marketing",
       "at": "2026-12-23T17:02:02-06:00",
       "text": "Completed a run",
@@ -2118,21 +2124,15 @@
       "at": "2026-12-23T09:57:24.613000-06:00",
       "text": "Working on brand designs",
       "finding": "Details stay private until launch"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-23T09:41:11-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
       "Next run: Phil · Portfolio News · News check, today 5:35 PM CT",
-      "Latest: Chris · Listings & Marketing: Completed a run"
+      "Latest: Margo · Fairway Daughters: Working on brand designs"
     ],
-    "at": "2026-12-23T17:04:19-06:00"
+    "at": "2026-12-23T17:20:08-06:00"
   },
-  "generatedAt": "2026-12-23T17:04:19-06:00"
+  "generatedAt": "2026-12-23T17:20:08-06:00"
 }
