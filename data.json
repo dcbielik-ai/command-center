@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T19:14:09-06:00",
+  "updatedAt": "2026-12-23T07:35:13-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -474,7 +474,6 @@
       "lastRun": "After-close check (Dec 22): 680 liquid scanned, 318 buy hits, 0 strong sell warnings; big-move alert prepared (chip selloff, SHOP confirmed).",
       "lastRunAt": "2026-12-22T15:46:44-06:00",
       "runTimes": [
-        "2026-12-07T16:03:00-06:00",
         "2026-12-08T07:43:52-06:00",
         "2026-12-08T15:50:00-06:00",
         "2026-12-09T07:45:00-06:00",
@@ -504,7 +503,7 @@
       "waitingOnYou": [],
       "runsCompleted": 111,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-07T16:03:00-06:00",
+      "firstSeenAt": "2026-12-08T07:43:52-06:00",
       "notes": "",
       "updatedAt": "2026-12-22T15:46:44-06:00",
       "avatar": {
@@ -605,7 +604,7 @@
       "waitingOnYou": [],
       "runsCompleted": 661,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-07T16:49:09-06:00",
+      "firstSeenAt": "2026-12-07T17:39:30-06:00",
       "notes": "",
       "updatedAt": "2026-12-22T18:38:01-06:00",
       "avatar": {
@@ -1521,8 +1520,8 @@
           ]
         }
       ],
-      "lastRun": "Tuesday brief Dec 22. Semis & AI infrastructure sell off premarket after House passed the Export Controls Modernization / MATCH Act 331-0 Mon night (heading to Trump's desk) and Commerce moves to shut China AI data-center loophole: NVDA -4.9%, AMD -4.8%, ASML -3.1%, LRCX -6.3%, COHR -8%, ETN -4%. 10Y yield holds >5% ahead of Dec consumer confidence (today) and Nov PCE (Wed).",
-      "lastRunAt": "2026-12-22T07:33:00-06:00",
+      "lastRun": "Wednesday brief Dec 23. Chip export bill uncertainty hangs over markets after NVDA fell 4.6% Tue and Nasdaq slipped ~1%; Trump texted WSJ fearing the 331-0 bill could spark a trade war, leaving veto/sign unclear as TSMC fell >3% in Asia. US futures edge higher ahead of Nov PCE inflation (headline 3.7% est., core 3.4% est.) with 10Y yield near 5% and oil lower after Trump said no immediate Iran strikes planned. SpaceX (SPCX) hit #1 on r/investing (2,133 upvotes) on 9.2M Trump Accounts share distribution and Starship double-catch buzz.",
+      "lastRunAt": "2026-12-23T07:33:00-06:00",
       "runTimes": [
         "2026-12-08T07:30:00-06:00",
         "2026-12-09T07:30:00-06:00",
@@ -1536,17 +1535,18 @@
         "2026-12-18T07:35:00-06:00",
         "2026-12-20T07:35:00-06:00",
         "2026-12-21T07:35:00-06:00",
-        "2026-12-22T07:33:00-06:00"
+        "2026-12-22T07:33:00-06:00",
+        "2026-12-23T07:33:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-23T07:30:00-06:00",
-      "latestFinding": "Major unusual Reddit spikes vs Mon: ASTS #28->#3 (9->140 mentions, 1,971 upvotes; +16.75% Mon close after AT&T/Verizon/T-Mobile JV picked it as first direct-to-device satellite partner) and XRX #167->#16 (1->24 mentions; +40%+ surge + options spike on AI-cyberattack printing demand narrative & short-squeeze chatter). Broad volume surged: SPY #1 (121->294), NVDA #2 (130->280; export curbs + Jensen Huang holiday trust letter), MU #4 (69->114), SPCX #7 (12->47; Trump Accounts), AMD #10 (9->37), MSTR #11 (9->34; 1,500 BTC buy), VT #15 (6->25; global rotation).",
+      "nextRunAt": "2026-12-24T07:30:00-06:00",
+      "latestFinding": "Unusual Reddit spikes vs Tue: XRX jumped #19->#7 (22->54 mentions; +56-67% 2-day surge on heavy call volume & AI-cyberattack paper-backup narrative), SMH spiked #343->#23 (2->17 mentions, 269 upvotes) and SOXL #42->#22 (8->18) on chip selloff, SPCX climbed #7->#5 (48->70 mentions, 2,210 upvotes; #1 on r/investing), QQQ #5->#3 (99->173, 1,207 upvotes) ahead of PCE, AMD #12->#8 (36->53), MSTR #10->#9 (34->43; +6% overnight on BTC rebound). ASTS cooled sharply #3->#14 (140->28).",
       "waitingOnYou": [],
-      "runsCompleted": 47,
+      "runsCompleted": 48,
       "created": "2026-10-29",
       "firstSeenAt": "2026-12-08T07:30:00-06:00",
       "notes": "Rolling 30-day lookback. Skip Saturday.",
-      "updatedAt": "2026-12-22T07:36:55.458000-06:00",
+      "updatedAt": "2026-12-23T07:35:12.859000-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#d4f5e8",
@@ -2035,6 +2035,12 @@
   ],
   "feed": [
     {
+      "bot": "investing-buzz",
+      "at": "2026-12-23T07:33:00-06:00",
+      "text": "Wednesday brief Dec 23. Chip export bill uncertainty hangs over markets after NVDA fell 4.6% Tue and Nasdaq slipped ~1%; Trump texted WSJ fearing the 331-0 bill could spark a trade war, leaving veto/sign unclear as TSMC fell >3% in Asia. US futures edge higher ahead of Nov PCE inflation (headline 3.7% est., core 3.4% est.) with 10Y yield near 5% and oil lower after Trump said no immediate Iran strikes planned. SpaceX (SPCX) hit #1 on r/investing (2,133 upvotes) on 9.2M Trump Accounts share distribution and Starship double-catch buzz.",
+      "finding": "Unusual Reddit spikes vs Tue: XRX jumped #19->#7 (22->54 mentions; +56-67% 2-day surge on heavy call volume & AI-cyberattack paper-backup narrative), SMH spiked #343->#23 (2->17 mentions, 269 upvotes) and SOXL #42->#22 (8->18) on chip selloff, SPCX climbed #7->#5 (48->70 mentions, 2,210 upvotes; #1 on r/investing), QQQ #5->#3 (99->173, 1,207 upvotes) ahead of PCE, AMD #12->#8 (36->53), MSTR #10->#9 (34->43; +6% overnight on BTC rebound). ASTS cooled sharply #3->#14 (140->28)."
+    },
+    {
       "bot": "chief-of-staff",
       "at": "2026-12-22T19:14:07-06:00",
       "text": "Evening command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
@@ -2115,20 +2121,15 @@
       "at": "2026-12-22T10:42:58-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-22T09:44:47-06:00",
-      "text": "Sent 1 alert"
     }
   ],
   "briefing": {
     "lines": [
-      "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
-      "Next run: Kevin · Chief of Staff · Japan trip bots quality check, tomorrow 7:00 AM CT",
-      "Latest: Kevin · Chief of Staff: Evening command center refresh: synced 42 bots across 16 zones, built and published…"
+      "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
+      "Next run: Mark · Technical Analyst · Pre-market technical scan, today 7:38 AM CT",
+      "Latest: Norbert · Investing Buzz: Wednesday brief Dec 23. Chip export bill uncertainty hangs over markets after NVDA…"
     ],
-    "at": "2026-12-22T19:14:09-06:00"
+    "at": "2026-12-23T07:35:13-06:00"
   },
-  "generatedAt": "2026-12-22T19:14:09-06:00"
+  "generatedAt": "2026-12-23T07:35:13-06:00"
 }
