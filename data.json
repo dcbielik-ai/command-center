@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T18:45:58-06:00",
+  "updatedAt": "2026-12-22T18:47:27-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -386,7 +386,7 @@
           ]
         }
       ],
-      "lastRun": "Dec 22 after-close fundamentals brief: 8 names covered (4 Buys: TER, SNDK, COHR, REPX; 2 Holds: CDNS on -13.9% selloff, TEAM on repeat CEO buying; 2 Red-Flag Sells: KBH on Q4 miss/margin compression, IONQ on Dec 22 8-K resale filing & cash burn).",
+      "lastRun": "Dec 22 after-close brief: Teradyne and Riley Exploration are new Buys after the China export-bill selloff. Sandisk and Coherent stay Holds. Cadence and Atlassian are Holds. KB Home and IonQ are Sells on red flags.",
       "lastRunAt": "2026-12-22T18:45:00-06:00",
       "runTimes": [
         "2026-12-07T18:43:59-06:00",
@@ -416,7 +416,7 @@
       ],
       "nextRun": "",
       "nextRunAt": "2026-12-23T08:01:00-06:00",
-      "latestFinding": "House passage of the China AI chip export bill dragged tech lower (Nasdaq -1.1%), creating 20%+ growth-at-value entries in TER (21.2x Fwd P/E, 0.59 PEG), SNDK (2.9x Fwd P/E, $17.4B FCF), COHR (21.3x Fwd P/E, 0.37 PEG), plus small-cap energy grower REPX (3.3x Fwd P/E, +73% rev). Red flags: KBH missed Q4 EPS by 11% with gross margin down 290 bps to 14.1%; IONQ filed an 8-K registering 3.45M shares for resale.",
+      "latestFinding": "Teradyne fell 8.4% to $223.92; my $304 target implies +36%. Riley Exploration trades at 3.3x forward earnings with 20%+ growth, my $54 target implies +48%. Sandisk closed $86.34, +15% to my conservative $99. Coherent fell 12.6% to $248.63, +18% to my $293, but free cash flow is still -$1.83B.",
       "waitingOnYou": [],
       "runsCompleted": 104,
       "created": "2026-10-04",
@@ -604,7 +604,7 @@
       "waitingOnYou": [],
       "runsCompleted": 661,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-07T15:50:00-06:00",
+      "firstSeenAt": "2026-12-07T16:49:09-06:00",
       "notes": "",
       "updatedAt": "2026-12-22T18:38:01-06:00",
       "avatar": {
@@ -2040,6 +2040,12 @@
       "finding": "House passage of the China AI chip export bill dragged tech lower (Nasdaq -1.1%), creating 20%+ growth-at-value entries in TER (21.2x Fwd P/E, 0.59 PEG), SNDK (2.9x Fwd P/E, $17.4B FCF), COHR (21.3x Fwd P/E, 0.37 PEG), plus small-cap energy grower REPX (3.3x Fwd P/E, +73% rev). Red flags: KBH missed Q4 EPS by 11% with gross margin down 290 bps to 14.1%; IONQ filed an 8-K registering 3.45M shares for resale."
     },
     {
+      "bot": "fundamentals-analyst",
+      "at": "2026-12-22T18:45:00-06:00",
+      "text": "Dec 22 after-close brief: Teradyne and Riley Exploration are new Buys after the China export-bill selloff. Sandisk and Coherent stay Holds. Cadence and Atlassian are Holds. KB Home and IonQ are Sells on red flags.",
+      "finding": "Teradyne fell 8.4% to $223.92; my $304 target implies +36%. Riley Exploration trades at 3.3x forward earnings with 20%+ growth, my $54 target implies +48%. Sandisk closed $86.34, +15% to my conservative $99. Coherent fell 12.6% to $248.63, +18% to my $293, but free cash flow is still -$1.83B."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-22T18:38:01-06:00",
       "text": "Completed a news check",
@@ -2113,12 +2119,6 @@
       "at": "2026-12-22T09:25:13.404000-06:00",
       "text": "Working on brand designs",
       "finding": "Details stay private until launch"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-22T08:43:41-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
@@ -2127,7 +2127,7 @@
       "Next run: Kevin · Chief of Staff · Command center refresh, today 7:10 PM CT",
       "Latest: Tim · Fundamentals Analyst: Dec 22 after-close fundamentals brief: 8 names covered (4 Buys: TER, SNDK, COHR, REPX;…"
     ],
-    "at": "2026-12-22T18:45:58-06:00"
+    "at": "2026-12-22T18:47:27-06:00"
   },
-  "generatedAt": "2026-12-22T18:45:58-06:00"
+  "generatedAt": "2026-12-22T18:47:27-06:00"
 }
