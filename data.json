@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T17:40:38-06:00",
+  "updatedAt": "2026-12-22T18:38:02-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -564,9 +564,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-22T17:40:37-06:00",
+      "lastRunAt": "2026-12-22T18:38:01-06:00",
       "runTimes": [
-        "2026-12-18T12:41:31-06:00",
         "2026-12-18T13:50:29-06:00",
         "2026-12-18T14:43:47-06:00",
         "2026-12-18T15:45:10-06:00",
@@ -595,17 +594,18 @@
         "2026-12-22T14:41:01-06:00",
         "2026-12-22T15:40:58-06:00",
         "2026-12-22T16:45:44-06:00",
-        "2026-12-22T17:40:37-06:00"
+        "2026-12-22T17:40:37-06:00",
+        "2026-12-22T18:38:01-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-22T18:35:00-06:00",
+      "nextRunAt": "2026-12-23T07:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 660,
+      "runsCompleted": 661,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-07T13:40:00-06:00",
+      "firstSeenAt": "2026-12-07T14:48:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-22T17:40:37-06:00",
+      "updatedAt": "2026-12-22T18:38:01-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2034,6 +2034,12 @@
   "feed": [
     {
       "bot": "portfolio-news",
+      "at": "2026-12-22T18:38:01-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2026-12-22T17:40:37-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
@@ -2112,21 +2118,15 @@
       "at": "2026-12-22T08:16:16-06:00",
       "text": "Morning command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
       "finding": "Morning refresh Tue Dec 22 (since the Mon Dec 21 evening refresh): Stock Investing: Investing Buzz Tuesday brief (7:33 AM CT): semis and AI infrastructure sold off premarket after the House passed the chip export-control package Mon night; unusual Reddit spikes in ASTS and XRX. Technical pre-market scan (7:41 AM CT): 680 liquid scanned, 304 buy hits, 3 strong sell warnings (none new); SHOP, GM and CIBR closed Dec 21 above their 20-day breakout levels; QQQ premarket down 1.4%, under its 50-day. Portfolio News sent 1 alert at the 7:35 AM CT check (premarket chip selloff after the export-control vote; China threatened countermeasures). Fundamentals premarket trending heads-up (8:09 AM CT): 10 trending names screened, 6 pass fundamentals (5 Buys NVDA, AVGO, ASML, MU, SNDK; 1 Hold AMD), 4 hype-only (ASTS, MP, GILD, INTC). Real Estate: VA Deal Scout 3-day check (7:54 AM CT) added 7 VA-assumable rows (4 OK, 3 TX) and logged a price cut on a tracked 3.125% TX listing (972 rows tracked). Command HQ: New Bot status file is still missing and the bid log has no Tue Dec 22 entry yet, so it stays marked as needing attention. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters (Post N decision, Pinterest account, shop path); Trend Scout (Etsy connection and product decisions); Listings & Marketing (backup brand names); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot."
-    },
-    {
-      "bot": "fundamentals-analyst",
-      "at": "2026-12-22T08:09:14-06:00",
-      "text": "Dec 22 premarket trending heads-up: 10 trending names screened (6 pass fundamentals: 5 Buys NVDA, AVGO, ASML, MU, SNDK + 1 Hold AMD on U.S. AI chip export-curb dip; 4 hype-only: ASTS, MP, GILD, INTC).",
-      "finding": "House AI chip export-control bill knocked semis down 3.5%-6.8% premarket; NVDA (9.8x Fwd P/E, +93% rev), AVGO (20.2x Fwd P/E, +67% rev), ASML (22.6x Fwd P/E), MU (4.2x Fwd P/E), and SNDK (3.0x Fwd P/E) pass fundamentals as Buys; ASTS (+15x Reddit spike on carrier JV) and MP (+6.7% on China curbs) lack EPS."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Kevin · Chief of Staff · Fairway Daughters daily check, today 6:00 PM CT",
+      "Next run: Tim · Fundamentals Analyst · After-close fundamentals brief, today 6:40 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-22T17:40:38-06:00"
+    "at": "2026-12-22T18:38:02-06:00"
   },
-  "generatedAt": "2026-12-22T17:40:38-06:00"
+  "generatedAt": "2026-12-22T18:38:02-06:00"
 }
