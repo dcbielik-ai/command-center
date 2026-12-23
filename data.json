@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:25:39-06:00",
+  "updatedAt": "2026-12-23T09:41:11-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -474,7 +474,6 @@
       "lastRun": "Pre-market scan (Dec 22 close): 680 liquid scanned, 318 buy hits, 0 strong sell warnings; brief prepared.",
       "lastRunAt": "2026-12-23T07:42:14-06:00",
       "runTimes": [
-        "2026-12-08T07:43:52-06:00",
         "2026-12-08T15:50:00-06:00",
         "2026-12-09T07:45:00-06:00",
         "2026-12-09T15:49:00-06:00",
@@ -504,7 +503,7 @@
       "waitingOnYou": [],
       "runsCompleted": 112,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-08T07:43:52-06:00",
+      "firstSeenAt": "2026-12-08T15:50:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-23T07:42:14-06:00",
       "avatar": {
@@ -566,9 +565,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-23T08:37:18-06:00",
+      "lastRunAt": "2026-12-23T09:41:11-06:00",
       "runTimes": [
-        "2026-12-18T15:45:10-06:00",
         "2026-12-18T16:40:00-06:00",
         "2026-12-18T17:39:28-06:00",
         "2026-12-18T18:46:07-06:00",
@@ -597,17 +595,18 @@
         "2026-12-22T17:40:37-06:00",
         "2026-12-22T18:38:01-06:00",
         "2026-12-23T07:45:16-06:00",
-        "2026-12-23T08:37:18-06:00"
+        "2026-12-23T08:37:18-06:00",
+        "2026-12-23T09:41:11-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-23T09:35:00-06:00",
+      "nextRunAt": "2026-12-23T10:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 663,
+      "runsCompleted": 664,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-08T07:46:50-06:00",
       "notes": "",
-      "updatedAt": "2026-12-23T08:37:18-06:00",
+      "updatedAt": "2026-12-23T09:41:11-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2036,6 +2035,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-23T09:41:11-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "fairway-daughters",
       "at": "2026-12-23T09:25:38.937000-06:00",
       "text": "Working on brand designs",
@@ -2116,21 +2121,15 @@
       "at": "2026-12-22T15:46:44-06:00",
       "text": "After-close check (Dec 22): 680 liquid scanned, 318 buy hits, 0 strong sell warnings; big-move alert prepared (chip selloff, SHOP confirmed).",
       "finding": "Dec 22 close: SMH 443.85 (-4.7%), QQQ 669.19 (-1.3%) back under its 50-day, SPY 728.70 (-0.4%), VIX 17.35; SHOP 176.01 (+1.4%) held its breakout above 172.05 on 2.0x volume; CDNS 277.71 (-13.9%) on 1.7x volume."
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-22T15:40:58-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 9:35 AM CT",
-      "Latest: Margo · Fairway Daughters: Working on brand designs"
+      "Next run: Phil · Portfolio News · News check, today 10:35 AM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-23T09:25:39-06:00"
+    "at": "2026-12-23T09:41:11-06:00"
   },
-  "generatedAt": "2026-12-23T09:25:39-06:00"
+  "generatedAt": "2026-12-23T09:41:11-06:00"
 }
