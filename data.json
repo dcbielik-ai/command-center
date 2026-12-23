@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:02:02-06:00",
+  "updatedAt": "2026-12-23T17:04:19-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -2114,16 +2114,16 @@
       "finding": "Details stay private until launch"
     },
     {
+      "bot": "fairway-daughters",
+      "at": "2026-12-23T09:57:24.613000-06:00",
+      "text": "Working on brand designs",
+      "finding": "Details stay private until launch"
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-23T09:41:11-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "fairway-daughters",
-      "at": "2026-12-23T09:25:38.937000-06:00",
-      "text": "Working on brand designs",
-      "finding": "Details stay private until launch"
     }
   ],
   "briefing": {
@@ -2132,7 +2132,7 @@
       "Next run: Phil · Portfolio News · News check, today 5:35 PM CT",
       "Latest: Chris · Listings & Marketing: Completed a run"
     ],
-    "at": "2026-12-23T17:02:02-06:00"
+    "at": "2026-12-23T17:04:19-06:00"
   },
-  "generatedAt": "2026-12-23T17:02:02-06:00"
+  "generatedAt": "2026-12-23T17:04:19-06:00"
 }
