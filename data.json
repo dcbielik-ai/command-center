@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T18:38:02-06:00",
+  "updatedAt": "2026-12-22T18:45:58-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -386,8 +386,8 @@
           ]
         }
       ],
-      "lastRun": "Dec 22 premarket trending heads-up: 10 trending names screened (6 pass fundamentals: 5 Buys NVDA, AVGO, ASML, MU, SNDK + 1 Hold AMD on U.S. AI chip export-curb dip; 4 hype-only: ASTS, MP, GILD, INTC).",
-      "lastRunAt": "2026-12-22T08:09:14-06:00",
+      "lastRun": "Dec 22 after-close fundamentals brief: 8 names covered (4 Buys: TER, SNDK, COHR, REPX; 2 Holds: CDNS on -13.9% selloff, TEAM on repeat CEO buying; 2 Red-Flag Sells: KBH on Q4 miss/margin compression, IONQ on Dec 22 8-K resale filing & cash burn).",
+      "lastRunAt": "2026-12-22T18:45:00-06:00",
       "runTimes": [
         "2026-12-07T18:43:59-06:00",
         "2026-12-08T08:06:36-06:00",
@@ -411,17 +411,18 @@
         "2026-12-18T18:45:00-06:00",
         "2026-12-21T08:12:00-06:00",
         "2026-12-21T18:52:00-06:00",
-        "2026-12-22T08:09:14-06:00"
+        "2026-12-22T08:09:14-06:00",
+        "2026-12-22T18:45:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-22T18:40:00-06:00",
-      "latestFinding": "House AI chip export-control bill knocked semis down 3.5%-6.8% premarket; NVDA (9.8x Fwd P/E, +93% rev), AVGO (20.2x Fwd P/E, +67% rev), ASML (22.6x Fwd P/E), MU (4.2x Fwd P/E), and SNDK (3.0x Fwd P/E) pass fundamentals as Buys; ASTS (+15x Reddit spike on carrier JV) and MP (+6.7% on China curbs) lack EPS.",
+      "nextRunAt": "2026-12-23T08:01:00-06:00",
+      "latestFinding": "House passage of the China AI chip export bill dragged tech lower (Nasdaq -1.1%), creating 20%+ growth-at-value entries in TER (21.2x Fwd P/E, 0.59 PEG), SNDK (2.9x Fwd P/E, $17.4B FCF), COHR (21.3x Fwd P/E, 0.37 PEG), plus small-cap energy grower REPX (3.3x Fwd P/E, +73% rev). Red flags: KBH missed Q4 EPS by 11% with gross margin down 290 bps to 14.1%; IONQ filed an 8-K registering 3.45M shares for resale.",
       "waitingOnYou": [],
-      "runsCompleted": 103,
+      "runsCompleted": 104,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-07T18:43:59-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
-      "updatedAt": "2026-12-22T08:09:14-06:00",
+      "updatedAt": "2026-12-22T18:45:00-06:00",
       "avatar": {
         "hat": "mortarboard",
         "head": "#b9f5d0",
@@ -603,7 +604,7 @@
       "waitingOnYou": [],
       "runsCompleted": 661,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-07T14:48:00-06:00",
+      "firstSeenAt": "2026-12-07T15:50:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-22T18:38:01-06:00",
       "avatar": {
@@ -2033,6 +2034,12 @@
   ],
   "feed": [
     {
+      "bot": "fundamentals-analyst",
+      "at": "2026-12-22T18:45:00-06:00",
+      "text": "Dec 22 after-close fundamentals brief: 8 names covered (4 Buys: TER, SNDK, COHR, REPX; 2 Holds: CDNS on -13.9% selloff, TEAM on repeat CEO buying; 2 Red-Flag Sells: KBH on Q4 miss/margin compression, IONQ on Dec 22 8-K resale filing & cash burn).",
+      "finding": "House passage of the China AI chip export bill dragged tech lower (Nasdaq -1.1%), creating 20%+ growth-at-value entries in TER (21.2x Fwd P/E, 0.59 PEG), SNDK (2.9x Fwd P/E, $17.4B FCF), COHR (21.3x Fwd P/E, 0.37 PEG), plus small-cap energy grower REPX (3.3x Fwd P/E, +73% rev). Red flags: KBH missed Q4 EPS by 11% with gross margin down 290 bps to 14.1%; IONQ filed an 8-K registering 3.45M shares for resale."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-22T18:38:01-06:00",
       "text": "Completed a news check",
@@ -2112,21 +2119,15 @@
       "at": "2026-12-22T08:43:41-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "chief-of-staff",
-      "at": "2026-12-22T08:16:16-06:00",
-      "text": "Morning command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
-      "finding": "Morning refresh Tue Dec 22 (since the Mon Dec 21 evening refresh): Stock Investing: Investing Buzz Tuesday brief (7:33 AM CT): semis and AI infrastructure sold off premarket after the House passed the chip export-control package Mon night; unusual Reddit spikes in ASTS and XRX. Technical pre-market scan (7:41 AM CT): 680 liquid scanned, 304 buy hits, 3 strong sell warnings (none new); SHOP, GM and CIBR closed Dec 21 above their 20-day breakout levels; QQQ premarket down 1.4%, under its 50-day. Portfolio News sent 1 alert at the 7:35 AM CT check (premarket chip selloff after the export-control vote; China threatened countermeasures). Fundamentals premarket trending heads-up (8:09 AM CT): 10 trending names screened, 6 pass fundamentals (5 Buys NVDA, AVGO, ASML, MU, SNDK; 1 Hold AMD), 4 hype-only (ASTS, MP, GILD, INTC). Real Estate: VA Deal Scout 3-day check (7:54 AM CT) added 7 VA-assumable rows (4 OK, 3 TX) and logged a price cut on a tracked 3.125% TX listing (972 rows tracked). Command HQ: New Bot status file is still missing and the bid log has no Tue Dec 22 entry yet, so it stays marked as needing attention. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters (Post N decision, Pinterest account, shop path); Trend Scout (Etsy connection and product decisions); Listings & Marketing (backup brand names); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Tim · Fundamentals Analyst · After-close fundamentals brief, today 6:40 PM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Next run: Kevin · Chief of Staff · Command center refresh, today 7:10 PM CT",
+      "Latest: Tim · Fundamentals Analyst: Dec 22 after-close fundamentals brief: 8 names covered (4 Buys: TER, SNDK, COHR, REPX;…"
     ],
-    "at": "2026-12-22T18:38:02-06:00"
+    "at": "2026-12-22T18:45:58-06:00"
   },
-  "generatedAt": "2026-12-22T18:38:02-06:00"
+  "generatedAt": "2026-12-22T18:45:58-06:00"
 }
