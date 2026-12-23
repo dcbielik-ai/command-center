@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T16:43:03-06:00",
+  "updatedAt": "2026-12-23T16:46:29-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -603,7 +603,7 @@
       "waitingOnYou": [],
       "runsCompleted": 671,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-08T14:44:00-06:00",
+      "firstSeenAt": "2026-12-08T15:40:01-06:00",
       "notes": "",
       "updatedAt": "2026-12-23T16:42:59-06:00",
       "avatar": {
@@ -812,13 +812,14 @@
       "routines": "Not confirmed yet",
       "slots": [],
       "lastRun": "Completed a run",
-      "lastRunAt": "2026-12-23T16:42:54-06:00",
+      "lastRunAt": "2026-12-23T16:46:29-06:00",
       "runTimes": [
         "2026-10-10T13:09:12-05:00",
         "2026-12-12T15:29:00-06:00",
         "2026-12-12T15:41:42-06:00",
         "2026-12-13T09:04:52-06:00",
-        "2026-12-23T16:42:54-06:00"
+        "2026-12-23T16:42:54-06:00",
+        "2026-12-23T16:46:29-06:00"
       ],
       "nextRun": "Not scheduled yet",
       "latestFinding": "Details stay private until launch",
@@ -826,11 +827,11 @@
         "Needs your approval"
       ],
       "waitingSince": "2026-10-04T16:25:24-05:00",
-      "runsCompleted": 12,
+      "runsCompleted": 13,
       "created": "2026-10-04",
       "firstSeenAt": "2026-10-10T13:09:12-05:00",
       "notes": "",
-      "updatedAt": "2026-12-23T16:42:54-06:00",
+      "updatedAt": "2026-12-23T16:46:29-06:00",
       "avatar": {
         "hat": "headset",
         "head": "#d9fff0",
@@ -2035,6 +2036,12 @@
   ],
   "feed": [
     {
+      "bot": "listings-marketing",
+      "at": "2026-12-23T16:46:29-06:00",
+      "text": "Completed a run",
+      "finding": "Details stay private until launch"
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-23T16:42:59-06:00",
       "text": "Completed a news check",
@@ -2116,21 +2123,15 @@
       "at": "2026-12-23T08:37:18-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "chief-of-staff",
-      "at": "2026-12-23T08:15:04-06:00",
-      "text": "Morning command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
-      "finding": "Morning refresh Wed Dec 23 (since the Tue Dec 22 evening refresh): Stock Investing: Technical pre-market scan (7:42 AM CT): 680 liquid scanned, 318 buy hits, 0 strong sell warnings; brief prepared. Dec 22 close: SPY 728.70, QQQ 669.19 under its 50-day, SMH 443.85; top setups SHOP, FTNT and V. Fundamentals premarket heads-up (8:12 AM CT): 4 of 10 trending names pass; NVDA and MU are Buys after the export-bill dip; AMD and META are Holds. Investing Buzz Wednesday brief (7:33 AM CT): chip export-bill uncertainty still hangs over markets; SpaceX (SPCX) hit #1 on r/investing. Portfolio News 7:35 AM CT check: sent 4 alerts on new portfolio news. Fairway Daughters: no new status since the Dec 22 daily post hold; still waiting on Dennis. Today's daily post routine is around 9:00 AM CT. Command HQ: New Bot status file is still missing, and the bid log has no Dec 23 entry yet (latest is Tue Dec 22 ~8:15 AM CT, no new relevant open bids), so it stays marked as needing attention with the run count unconfirmed. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters (Post N decision, Pinterest account, shop path); Trend Scout (Etsy connection and product decisions); Listings & Marketing (backup brand names); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
       "Next run: Phil · Portfolio News · News check, today 5:35 PM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Latest: Chris · Listings & Marketing: Completed a run"
     ],
-    "at": "2026-12-23T16:43:03-06:00"
+    "at": "2026-12-23T16:46:29-06:00"
   },
-  "generatedAt": "2026-12-23T16:43:03-06:00"
+  "generatedAt": "2026-12-23T16:46:29-06:00"
 }
