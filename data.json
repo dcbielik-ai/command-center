@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:43:48-06:00",
+  "updatedAt": "2026-12-23T16:42:54-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -812,12 +812,13 @@
       "routines": "Not confirmed yet",
       "slots": [],
       "lastRun": "Completed a run",
-      "lastRunAt": "2026-12-13T09:04:52-06:00",
+      "lastRunAt": "2026-12-23T16:42:54-06:00",
       "runTimes": [
         "2026-10-10T13:09:12-05:00",
         "2026-12-12T15:29:00-06:00",
         "2026-12-12T15:41:42-06:00",
-        "2026-12-13T09:04:52-06:00"
+        "2026-12-13T09:04:52-06:00",
+        "2026-12-23T16:42:54-06:00"
       ],
       "nextRun": "Not scheduled yet",
       "latestFinding": "Details stay private until launch",
@@ -825,11 +826,11 @@
         "Needs your approval"
       ],
       "waitingSince": "2026-10-04T16:25:24-05:00",
-      "runsCompleted": 11,
+      "runsCompleted": 12,
       "created": "2026-10-04",
       "firstSeenAt": "2026-10-10T13:09:12-05:00",
       "notes": "",
-      "updatedAt": "2026-12-13T09:04:52-06:00",
+      "updatedAt": "2026-12-23T16:42:54-06:00",
       "avatar": {
         "hat": "headset",
         "head": "#d9fff0",
@@ -879,7 +880,6 @@
       "lastRun": "Sent a safety alert",
       "lastRunAt": "2026-12-23T12:52:29-06:00",
       "runTimes": [
-        "2026-12-08T12:54:46-06:00",
         "2026-12-09T12:54:25-06:00",
         "2026-12-10T12:54:17-06:00",
         "2026-12-11T13:00:38-06:00",
@@ -905,7 +905,7 @@
       "waitingOnYou": [],
       "runsCompleted": 99,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-08T12:54:46-06:00",
+      "firstSeenAt": "2026-12-09T12:54:25-06:00",
       "notes": "",
       "updatedAt": "2026-12-23T12:52:29-06:00",
       "avatar": {
@@ -2035,6 +2035,12 @@
   ],
   "feed": [
     {
+      "bot": "listings-marketing",
+      "at": "2026-12-23T16:42:54-06:00",
+      "text": "Completed a run",
+      "finding": "Details stay private until launch"
+    },
+    {
       "bot": "technical-analyst",
       "at": "2026-12-23T15:43:48-06:00",
       "text": "After-close check (Dec 23): 680 liquid scanned, 238 buy hits, 0 strong sell warnings; alert prepared on QQQ, HCA and FTNT.",
@@ -2116,20 +2122,15 @@
       "at": "2026-12-23T08:12:00-06:00",
       "text": "Dec 23 premarket trending heads-up: 4 of 10 trending names pass fundamentals (NVDA & MU are Buys after the export-bill dip; AMD & META are Holds). Rare-earth/crypto/biotech hype (MP, USAR, CMPS, MSTR, COIN, HOOD) fails the bar.",
       "finding": "NVDA ($134.65 pre, 9.4x fwd P/E, my target $202, +50%) and MU ($764.82 pre, 4.0x fwd P/E, my target $1,081, +41%) stand out as Buys on the chip selloff; MP (+7.5% pre) and USAR surge on the Jan 1 China magnet ban but remain unprofitable."
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-23T07:45:16-06:00",
-      "text": "Sent 4 alerts"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 4:35 PM CT",
-      "Latest: Mark · Technical Analyst: After-close check (Dec 23): 680 liquid scanned, 238 buy hits, 0 strong sell warnings;…"
+      "Next run: Phil · Portfolio News · News check, today 5:35 PM CT",
+      "Latest: Chris · Listings & Marketing: Completed a run"
     ],
-    "at": "2026-12-23T15:43:48-06:00"
+    "at": "2026-12-23T16:42:54-06:00"
   },
-  "generatedAt": "2026-12-23T15:43:48-06:00"
+  "generatedAt": "2026-12-23T16:42:54-06:00"
 }
