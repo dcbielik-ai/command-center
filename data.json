@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:44:16-06:00",
+  "updatedAt": "2026-12-23T14:43:39-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -563,9 +563,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-23T13:44:16-06:00",
+      "lastRunAt": "2026-12-23T14:43:39-06:00",
       "runTimes": [
-        "2026-12-21T08:40:00-06:00",
         "2026-12-21T09:40:00-06:00",
         "2026-12-21T10:39:42-06:00",
         "2026-12-21T11:39:29-06:00",
@@ -594,17 +593,18 @@
         "2026-12-23T10:39:14-06:00",
         "2026-12-23T11:39:49-06:00",
         "2026-12-23T12:45:52-06:00",
-        "2026-12-23T13:44:16-06:00"
+        "2026-12-23T13:44:16-06:00",
+        "2026-12-23T14:43:39-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-23T14:35:00-06:00",
+      "nextRunAt": "2026-12-23T15:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 668,
+      "runsCompleted": 669,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-08T10:45:43-06:00",
+      "firstSeenAt": "2026-12-08T11:41:38-06:00",
       "notes": "",
-      "updatedAt": "2026-12-23T13:44:16-06:00",
+      "updatedAt": "2026-12-23T14:43:39-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2035,6 +2035,12 @@
   "feed": [
     {
       "bot": "portfolio-news",
+      "at": "2026-12-23T14:43:39-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2026-12-23T13:44:16-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
@@ -2115,21 +2121,15 @@
       "at": "2026-12-23T07:33:00-06:00",
       "text": "Wednesday brief Dec 23. Chip export bill uncertainty hangs over markets after NVDA fell 4.6% Tue and Nasdaq slipped ~1%; Trump texted WSJ fearing the 331-0 bill could spark a trade war, leaving veto/sign unclear as TSMC fell >3% in Asia. US futures edge higher ahead of Nov PCE inflation (headline 3.7% est., core 3.4% est.) with 10Y yield near 5% and oil lower after Trump said no immediate Iran strikes planned. SpaceX (SPCX) hit #1 on r/investing (2,133 upvotes) on 9.2M Trump Accounts share distribution and Starship double-catch buzz.",
       "finding": "Unusual Reddit spikes vs Tue: XRX jumped #19->#7 (22->54 mentions; +56-67% 2-day surge on heavy call volume & AI-cyberattack paper-backup narrative), SMH spiked #343->#23 (2->17 mentions, 269 upvotes) and SOXL #42->#22 (8->18) on chip selloff, SPCX climbed #7->#5 (48->70 mentions, 2,210 upvotes; #1 on r/investing), QQQ #5->#3 (99->173, 1,207 upvotes) ahead of PCE, AMD #12->#8 (36->53), MSTR #10->#9 (34->43; +6% overnight on BTC rebound). ASTS cooled sharply #3->#14 (140->28)."
-    },
-    {
-      "bot": "chief-of-staff",
-      "at": "2026-12-22T19:14:07-06:00",
-      "text": "Evening command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
-      "finding": "Evening refresh Tue Dec 22 (since the Tue Dec 22 morning refresh): Stock Investing: Technical after-close check (3:46 PM CT): 680 liquid scanned, 318 buy hits, 0 strong sell warnings; big-move alert prepared (chip selloff, SHOP confirmed). SMH closed -4.7%, QQQ -1.3% back under its 50-day, SPY -0.4%; SHOP held its breakout; CDNS -13.9%. Fundamentals after-close brief (6:45 PM CT): Teradyne and Riley Exploration are new Buys after the China export-bill selloff; Sandisk and Coherent stay Holds; Cadence and Atlassian are Holds; KB Home and IonQ are Sells on red flags. Portfolio News 6:35 PM CT check: no new big portfolio news; no alert sent. AI Lab: AI Guide midday urgent check (12:54 PM CT) found nothing new meeting the immediate-alert bar. Fairway Daughters: Dec 22 daily post draft (9:25 AM CT) held while waiting on Dennis; nothing posted, generated, or spent. Command HQ: New Bot status file is still missing, but the bid log has a Tue Dec 22 ~8:15 AM CT entry (no new relevant open bids), so it stays marked as needing attention with the run count unconfirmed. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters (Post N decision, Pinterest account, shop path); Trend Scout (Etsy connection and product decisions); Listings & Marketing (backup brand names); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 2:35 PM CT",
+      "Next run: Phil · Portfolio News · News check, today 3:35 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-23T13:44:16-06:00"
+    "at": "2026-12-23T14:43:39-06:00"
   },
-  "generatedAt": "2026-12-23T13:44:16-06:00"
+  "generatedAt": "2026-12-23T14:43:39-06:00"
 }
