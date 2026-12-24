@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T07:34:12-06:00",
+  "updatedAt": "2026-12-24T07:44:36-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -563,9 +563,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-23T18:45:03-06:00",
+      "lastRunAt": "2026-12-24T07:44:36-06:00",
       "runTimes": [
-        "2026-12-21T13:40:00-06:00",
         "2026-12-21T14:43:29-06:00",
         "2026-12-21T15:53:04-06:00",
         "2026-12-21T16:41:53-06:00",
@@ -594,17 +593,18 @@
         "2026-12-23T15:36:12-06:00",
         "2026-12-23T16:42:59-06:00",
         "2026-12-23T17:44:05-06:00",
-        "2026-12-23T18:45:03-06:00"
+        "2026-12-23T18:45:03-06:00",
+        "2026-12-24T07:44:36-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-24T07:35:00-06:00",
+      "nextRunAt": "2026-12-24T08:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 673,
+      "runsCompleted": 674,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-09T07:41:01-06:00",
+      "firstSeenAt": "2026-12-09T08:42:32-06:00",
       "notes": "",
-      "updatedAt": "2026-12-23T18:45:03-06:00",
+      "updatedAt": "2026-12-24T07:44:36-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2036,6 +2036,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-24T07:44:36-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "investing-buzz",
       "at": "2026-12-24T07:33:00-06:00",
       "text": "Thursday brief Dec 24 (Christmas Eve early close 12:00 PM CT). US-China 6-month trade truce extension lifts futures (Dow +0.26%, S&P +0.27%, Nasdaq +0.36%) as Santa Claus rally window begins. NVDA (#1, 304m, 1,686↑) rebounded ~3% Wed; MU (#3, 113m) & SNDK (#10, 31m) bounced on dip-buying; SPCX (#4, 98m; #1 on r/investing) rose 3% after Dan Ives lifted PT to .",
@@ -2117,21 +2123,15 @@
       "at": "2026-12-23T14:43:39-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-23T13:44:16-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 7:35 AM CT",
-      "Latest: Norbert · Investing Buzz: Thursday brief Dec 24 (Christmas Eve early close 12:00 PM CT). US-China 6-month trade…"
+      "Next run: John · AI Guide · AI briefing, today 7:50 AM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-24T07:34:12-06:00"
+    "at": "2026-12-24T07:44:36-06:00"
   },
-  "generatedAt": "2026-12-24T07:34:12-06:00"
+  "generatedAt": "2026-12-24T07:44:36-06:00"
 }
