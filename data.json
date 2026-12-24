@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T15:47:17-06:00",
+  "updatedAt": "2026-12-24T16:44:37-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -389,7 +389,6 @@
       "lastRun": "Dec 24 trending heads-up: this run called Nvidia, Micron, Broadcom and Lam Research Buys. All four stay Holds on my standing targets and multiples.",
       "lastRunAt": "2026-12-24T08:05:33-06:00",
       "runTimes": [
-        "2026-12-09T18:52:58-06:00",
         "2026-12-10T08:08:07-06:00",
         "2026-12-10T18:48:12-06:00",
         "2026-12-11T08:14:44-06:00",
@@ -419,7 +418,7 @@
       "waitingOnYou": [],
       "runsCompleted": 107,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-09T18:52:58-06:00",
+      "firstSeenAt": "2026-12-10T08:08:07-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
       "updatedAt": "2026-12-24T08:05:33-06:00",
       "avatar": {
@@ -563,9 +562,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-24T15:43:03-06:00",
+      "lastRunAt": "2026-12-24T16:44:37-06:00",
       "runTimes": [
-        "2026-12-22T10:42:58-06:00",
         "2026-12-22T11:44:42-06:00",
         "2026-12-22T12:41:32-06:00",
         "2026-12-22T13:38:12-06:00",
@@ -594,17 +592,18 @@
         "2026-12-24T12:40:00-06:00",
         "2026-12-24T13:37:34-06:00",
         "2026-12-24T14:44:00-06:00",
-        "2026-12-24T15:43:03-06:00"
+        "2026-12-24T15:43:03-06:00",
+        "2026-12-24T16:44:37-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-24T16:35:00-06:00",
+      "nextRunAt": "2026-12-24T17:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 682,
+      "runsCompleted": 683,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-10T07:40:35-06:00",
       "notes": "",
-      "updatedAt": "2026-12-24T15:43:03-06:00",
+      "updatedAt": "2026-12-24T16:44:37-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2038,6 +2037,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-24T16:44:37-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "technical-analyst",
       "at": "2026-12-24T15:47:17-06:00",
       "text": "After-close check (Dec 24 half day): 680 liquid scanned, 277 buy hits, 1 strong sell warning (ROST).",
@@ -2118,21 +2123,15 @@
       "at": "2026-12-24T08:11:20-06:00",
       "text": "Morning command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
       "finding": "Morning refresh Thu Dec 24 (since the Wed Dec 23 evening refresh): Stock Investing: Investing Buzz Thursday brief (7:33 AM CT): Christmas Eve early close at 12:00 PM CT; US-China 6-month trade truce extension lifts futures as the Santa Claus rally window begins. Technical pre-market scan (7:49 AM CT): 680 liquid scanned, 238 buy hits, 0 strong sell warnings. Dec 23 close: SPY 734.44 (+0.8%), QQQ 677.26 (+1.2%). Portfolio News 7:35 AM CT check: no new big portfolio news; no alert sent. Fundamentals trending heads-up (8:05 AM CT): this run called Nvidia, Micron, Broadcom and Lam Research Buys; all four stay Holds on its standing targets and multiples. AI Lab: AI Guide sent the Thursday Dec 24 AI briefing (7:53 AM CT), including the Anthropic/METR agent-control audit and OpenAI EIM-1 investigation. Command HQ: New Bot status file is still missing, and the bid log has no Thu Dec 24 entry. Scan files from this morning exist, but no completed result was recorded, so it stays marked as needing attention with the run count unconfirmed. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters (Post N decision, app update for the private preview, in Shopify, which brand 'My Store' is for); Listings & Marketing (review the multi-page Bielik & Co preview); Trend Scout (Etsy connection and product decisions); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot."
-    },
-    {
-      "bot": "fundamentals-analyst",
-      "at": "2026-12-24T08:05:33-06:00",
-      "text": "Dec 24 trending heads-up: 4 trending AI/semi names pass the 20%+ growth bar (NVDA, MU, AVGO, LRCX — all Buys); 6 hype-only names flagged (ORCL, NFLX, HOOD, XIFR Holds; CRWV Avoid; GPRO Sell).",
-      "finding": "NVDA ($140.81, 9.8x fwd P/E), MU ($771.03, 4.0x fwd P/E), AVGO ($399.65, 20.2x fwd P/E), and LRCX ($181.28, 17.7x fwd P/E) lead trending tickers with 54%-366% YoY revenue growth; XIFR surged 94% premarket on an $11 Ares buyout."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 4:35 PM CT",
-      "Latest: Mark · Technical Analyst: After-close check (Dec 24 half day): 680 liquid scanned, 277 buy hits, 1 strong sell…"
+      "Next run: Phil · Portfolio News · News check, today 5:35 PM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-24T15:47:17-06:00"
+    "at": "2026-12-24T16:44:37-06:00"
   },
-  "generatedAt": "2026-12-24T15:47:17-06:00"
+  "generatedAt": "2026-12-24T16:44:37-06:00"
 }
