@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:05:33-06:00",
+  "updatedAt": "2026-12-24T08:06:32-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -385,7 +385,7 @@
           ]
         }
       ],
-      "lastRun": "Dec 24 trending heads-up: 4 trending AI/semi names pass the 20%+ growth bar (NVDA, MU, AVGO, LRCX — all Buys); 6 hype-only names flagged (ORCL, NFLX, HOOD, XIFR Holds; CRWV Avoid; GPRO Sell).",
+      "lastRun": "Dec 24 trending heads-up: this run called Nvidia, Micron, Broadcom and Lam Research Buys. All four stay Holds on my standing targets and multiples.",
       "lastRunAt": "2026-12-24T08:05:33-06:00",
       "runTimes": [
         "2026-12-09T18:52:58-06:00",
@@ -414,7 +414,7 @@
       ],
       "nextRun": "",
       "nextRunAt": "2026-12-24T18:40:00-06:00",
-      "latestFinding": "NVDA ($140.81, 9.8x fwd P/E), MU ($771.03, 4.0x fwd P/E), AVGO ($399.65, 20.2x fwd P/E), and LRCX ($181.28, 17.7x fwd P/E) lead trending tickers with 54%-366% YoY revenue growth; XIFR surged 94% premarket on an $11 Ares buyout.",
+      "latestFinding": "Nvidia closed $140.81, +30% to my $183. Micron $771.03, +5-17% to $811-901. Broadcom $399.65, +9% to $435. Lam Research $181.28, +7-28% to $194-233 on a lower EPS estimate.",
       "waitingOnYou": [],
       "runsCompleted": 107,
       "created": "2026-10-04",
@@ -601,7 +601,7 @@
       "waitingOnYou": [],
       "runsCompleted": 674,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-09T08:42:32-06:00",
+      "firstSeenAt": "2026-12-09T09:40:43-06:00",
       "notes": "",
       "updatedAt": "2026-12-24T07:44:36-06:00",
       "avatar": {
@@ -2042,6 +2042,12 @@
       "finding": "NVDA ($140.81, 9.8x fwd P/E), MU ($771.03, 4.0x fwd P/E), AVGO ($399.65, 20.2x fwd P/E), and LRCX ($181.28, 17.7x fwd P/E) lead trending tickers with 54%-366% YoY revenue growth; XIFR surged 94% premarket on an $11 Ares buyout."
     },
     {
+      "bot": "fundamentals-analyst",
+      "at": "2026-12-24T08:05:33-06:00",
+      "text": "Dec 24 trending heads-up: this run called Nvidia, Micron, Broadcom and Lam Research Buys. All four stay Holds on my standing targets and multiples.",
+      "finding": "Nvidia closed $140.81, +30% to my $183. Micron $771.03, +5-17% to $811-901. Broadcom $399.65, +9% to $435. Lam Research $181.28, +7-28% to $194-233 on a lower EPS estimate."
+    },
+    {
       "bot": "ai-guide",
       "at": "2026-12-24T07:53:46-06:00",
       "text": "Sent a safety alert",
@@ -2118,12 +2124,6 @@
       "at": "2026-12-23T16:42:59-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "listings-marketing",
-      "at": "2026-12-23T16:42:54-06:00",
-      "text": "Completed a run",
-      "finding": "Details stay private until launch"
     }
   ],
   "briefing": {
@@ -2132,7 +2132,7 @@
       "Next run: Kevin · Chief of Staff · Command center refresh, today 8:10 AM CT",
       "Latest: Tim · Fundamentals Analyst: Dec 24 trending heads-up: 4 trending AI/semi names pass the 20%+ growth bar (NVDA, MU,…"
     ],
-    "at": "2026-12-24T08:05:33-06:00"
+    "at": "2026-12-24T08:06:32-06:00"
   },
-  "generatedAt": "2026-12-24T08:05:33-06:00"
+  "generatedAt": "2026-12-24T08:06:32-06:00"
 }
