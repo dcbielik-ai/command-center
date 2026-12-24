@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T09:23:10-06:00",
+  "updatedAt": "2026-12-24T09:42:17-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -562,10 +562,9 @@
           ]
         }
       ],
-      "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-24T08:39:05-06:00",
+      "lastRun": "Sent 2 alerts",
+      "lastRunAt": "2026-12-24T09:42:17-06:00",
       "runTimes": [
-        "2026-12-21T15:53:04-06:00",
         "2026-12-21T16:41:53-06:00",
         "2026-12-21T17:47:13-06:00",
         "2026-12-21T18:56:11-06:00",
@@ -594,17 +593,18 @@
         "2026-12-23T17:44:05-06:00",
         "2026-12-23T18:45:03-06:00",
         "2026-12-24T07:44:36-06:00",
-        "2026-12-24T08:39:05-06:00"
+        "2026-12-24T08:39:05-06:00",
+        "2026-12-24T09:42:17-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-24T09:35:00-06:00",
-      "latestFinding": "Alerts delivered privately",
+      "nextRunAt": "2026-12-24T10:35:00-06:00",
+      "latestFinding": "Sent 2 alerts",
       "waitingOnYou": [],
-      "runsCompleted": 675,
+      "runsCompleted": 676,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-09T10:41:50-06:00",
+      "firstSeenAt": "2026-12-09T12:38:41-06:00",
       "notes": "",
-      "updatedAt": "2026-12-24T08:39:05-06:00",
+      "updatedAt": "2026-12-24T09:42:17-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -1332,19 +1332,20 @@
       "schedule": "On request",
       "routines": "None (works on request)",
       "slots": [],
-      "lastRun": "Re-reviewed a revised social post preview; passed for private preview.",
-      "lastRunAt": "2026-12-01T19:23:06-06:00",
+      "lastRun": "Re-checked a social post caption; passed for private preview.",
+      "lastRunAt": "2026-12-24T09:26:24-06:00",
       "runTimes": [
-        "2026-12-01T19:23:06-06:00"
+        "2026-12-01T19:23:06-06:00",
+        "2026-12-24T09:26:24-06:00"
       ],
       "nextRun": "On demand",
-      "latestFinding": "Revised social post preview cleared for private review; owner approval still required.",
+      "latestFinding": "Social post preview cleared for private review; owner approval still required.",
       "waitingOnYou": [],
-      "runsCompleted": 51,
+      "runsCompleted": 53,
       "created": "2026-10-20",
       "firstSeenAt": "2026-12-01T19:23:06-06:00",
       "notes": "",
-      "updatedAt": "2026-12-01T19:23:06-06:00",
+      "updatedAt": "2026-12-24T09:26:24-06:00",
       "avatar": {
         "hat": "antenna",
         "head": "#fff4d6",
@@ -2036,6 +2037,17 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-24T09:42:17-06:00",
+      "text": "Sent 2 alerts"
+    },
+    {
+      "bot": "quality-desk",
+      "at": "2026-12-24T09:26:24-06:00",
+      "text": "Re-checked a social post caption; passed for private preview.",
+      "finding": "Social post preview cleared for private review; owner approval still required."
+    },
+    {
       "bot": "fairway-daughters",
       "at": "2026-12-24T09:22:00-06:00",
       "text": "Working on brand designs",
@@ -2112,27 +2124,15 @@
       "at": "2026-12-23T18:45:03-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-23T17:44:05-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "fairway-daughters",
-      "at": "2026-12-23T17:20:08-06:00",
-      "text": "Working on brand designs",
-      "finding": "Details stay private until launch"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 9:35 AM CT",
-      "Latest: Margo · Fairway Daughters: Working on brand designs"
+      "Next run: Tom · Sports Picks · Research session, today 10:00 AM CT",
+      "Latest: Phil · Portfolio News: Sent 2 alerts"
     ],
-    "at": "2026-12-24T09:23:10-06:00"
+    "at": "2026-12-24T09:42:17-06:00"
   },
-  "generatedAt": "2026-12-24T09:23:10-06:00"
+  "generatedAt": "2026-12-24T09:42:17-06:00"
 }
