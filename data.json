@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T19:12:59-06:00",
+  "updatedAt": "2026-12-24T07:34:12-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -331,7 +331,7 @@
       ],
       "nextRun": "",
       "nextRunAt": "2026-12-24T08:10:00-06:00",
-      "latestFinding": "Evening refresh Wed Dec 23 (since the Wed Dec 23 morning refresh): Stock Investing: Technical after-close check (3:43 PM CT): 680 liquid scanned, 238 buy hits, 0 strong sell warnings; alert prepared on QQQ, HCA and FTNT. Dec 23 close: QQQ 677.26 (+1.2%, back above its 50-day), SPY 734.44 (+0.8%). Fundamentals after-close brief (6:50 PM CT): Celestica, TSMC and Vertiv are Buys (Vertiv up from Hold); Marvell, FTAI and Atlassian are Holds; KB Home and Hub Group are Sells. Portfolio News 6:35 PM CT check: no new big portfolio news; no alert sent. (details stay private) AI Lab: AI Guide midday urgent check (12:52 PM CT) found nothing new meeting the immediate-alert bar. The Shop: Listings & Marketing built the Bielik & Co private preview into a multi-page site (~5:02 PM CT); waiting on Dennis to review it. Fairway Daughters: drafted the Dec 28-Jan 3 content calendar and fixed it at 6:25 PM CT; still a held draft, nothing posted, generated, or spent. Command HQ: New Bot status file is still missing, but the bid log has a Wed Dec 23 ~7:30 AM CT entry (no new relevant open bids), so it stays marked as needing attention with the run count unconfirmed. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters (Post N decision, app update for the private preview, in Shopify, which brand 'My Store' is for); Listings & Marketing (review the multi-page Bielik & Co preview); Trend Scout (Etsy connection and product decisions); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot.",
+      "latestFinding": "Evening refresh Wed Dec 23 (since the Wed Dec 23 morning refresh): Stock Investing: Technical after-close check (3:43 PM CT): 680 liquid scanned, 238 buy hits, 0 strong sell warnings; alert prepared on QQQ, HCA and FTNT. Dec 23 close: QQQ 677.26 (+1.2%, back above its 50-day), SPY 734.44 (+0.8%). Fundamentals after-close brief (6:50 PM CT): Celestica, TSMC and Vertiv are Buys (Vertiv up from Hold); Marvell, FTAI and Atlassian are Holds; KB Home and Hub Group are Sells. Portfolio News 6:35 PM CT check: no new big portfolio news; no alert sent. The US and China agreed to extend their trade truce six months, to July 10, 2027. AI Lab: AI Guide midday urgent check (12:52 PM CT) found nothing new meeting the immediate-alert bar. The Shop: Listings & Marketing built the Bielik & Co private preview into a multi-page site (~5:02 PM CT); waiting on Dennis to review it. Fairway Daughters: drafted the Dec 28-Jan 3 content calendar and fixed it at 6:25 PM CT; still a held draft, nothing posted, generated, or spent. Command HQ: New Bot status file is still missing, but the bid log has a Wed Dec 23 ~7:30 AM CT entry (no new relevant open bids), so it stays marked as needing attention with the run count unconfirmed. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters (Post N decision, app update for the private preview, in Shopify, which brand 'My Store' is for); Listings & Marketing (review the multi-page Bielik & Co preview); Trend Scout (Etsy connection and product decisions); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot.",
       "waitingOnYou": [],
       "runsCompleted": 115,
       "created": "2026-10-04",
@@ -1522,10 +1522,9 @@
           ]
         }
       ],
-      "lastRun": "Wednesday brief Dec 23. Chip export bill uncertainty hangs over markets after NVDA fell 4.6% Tue and Nasdaq slipped ~1%; Trump texted WSJ fearing the 331-0 bill could spark a trade war, leaving veto/sign unclear as TSMC fell >3% in Asia. US futures edge higher ahead of Nov PCE inflation (headline 3.7% est., core 3.4% est.) with 10Y yield near 5% and oil lower after Trump said no immediate Iran strikes planned. SpaceX (SPCX) hit #1 on r/investing (2,133 upvotes) on 9.2M Trump Accounts share distribution and Starship double-catch buzz.",
-      "lastRunAt": "2026-12-23T07:33:00-06:00",
+      "lastRun": "Thursday brief Dec 24 (Christmas Eve early close 12:00 PM CT). US-China 6-month trade truce extension lifts futures (Dow +0.26%, S&P +0.27%, Nasdaq +0.36%) as Santa Claus rally window begins. NVDA (#1, 304m, 1,686↑) rebounded ~3% Wed; MU (#3, 113m) & SNDK (#10, 31m) bounced on dip-buying; SPCX (#4, 98m; #1 on r/investing) rose 3% after Dan Ives lifted PT to .",
+      "lastRunAt": "2026-12-24T07:33:00-06:00",
       "runTimes": [
-        "2026-12-09T07:30:00-06:00",
         "2026-12-10T07:30:00-06:00",
         "2026-12-11T07:30:00-06:00",
         "2026-12-13T07:30:00-06:00",
@@ -1537,17 +1536,18 @@
         "2026-12-20T07:35:00-06:00",
         "2026-12-21T07:35:00-06:00",
         "2026-12-22T07:33:00-06:00",
-        "2026-12-23T07:33:00-06:00"
+        "2026-12-23T07:33:00-06:00",
+        "2026-12-24T07:33:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-24T07:30:00-06:00",
-      "latestFinding": "Unusual Reddit spikes vs Tue: XRX jumped #19->#7 (22->54 mentions; +56-67% 2-day surge on heavy call volume & AI-cyberattack paper-backup narrative), SMH spiked #343->#23 (2->17 mentions, 269 upvotes) and SOXL #42->#22 (8->18) on chip selloff, SPCX climbed #7->#5 (48->70 mentions, 2,210 upvotes; #1 on r/investing), QQQ #5->#3 (99->173, 1,207 upvotes) ahead of PCE, AMD #12->#8 (36->53), MSTR #10->#9 (34->43; +6% overnight on BTC rebound). ASTS cooled sharply #3->#14 (140->28).",
+      "nextRunAt": "2026-12-25T07:30:00-06:00",
+      "latestFinding": "Unusual Reddit spikes vs Wed: AMZN jumped #18->#5 (22->75 mentions; WSB 20->72) on its Anthropic stake & Vistra nuclear power deal; GPRO spiked #307->#17 (1->18) after a 56% influencer-driven surge ahead of its Jan 4 merger vote; IBM rose #73->#21 (4->12, 671 upvotes) after Cramer backed Josh Brown's call & IBM joined the Shared AI License Foundation; USAR jumped #72->#19 (9->14) on rare-earth retaliation rally Wed before dropping ~8% on the US-China truce. XRX fell out of top 25.",
       "waitingOnYou": [],
-      "runsCompleted": 48,
+      "runsCompleted": 49,
       "created": "2026-10-29",
-      "firstSeenAt": "2026-12-09T07:30:00-06:00",
+      "firstSeenAt": "2026-12-10T07:30:00-06:00",
       "notes": "Rolling 30-day lookback. Skip Saturday.",
-      "updatedAt": "2026-12-23T07:35:12.859000-06:00",
+      "updatedAt": "2026-12-24T07:34:11.440000-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#d4f5e8",
@@ -2036,10 +2036,16 @@
   ],
   "feed": [
     {
+      "bot": "investing-buzz",
+      "at": "2026-12-24T07:33:00-06:00",
+      "text": "Thursday brief Dec 24 (Christmas Eve early close 12:00 PM CT). US-China 6-month trade truce extension lifts futures (Dow +0.26%, S&P +0.27%, Nasdaq +0.36%) as Santa Claus rally window begins. NVDA (#1, 304m, 1,686↑) rebounded ~3% Wed; MU (#3, 113m) & SNDK (#10, 31m) bounced on dip-buying; SPCX (#4, 98m; #1 on r/investing) rose 3% after Dan Ives lifted PT to .",
+      "finding": "Unusual Reddit spikes vs Wed: AMZN jumped #18->#5 (22->75 mentions; WSB 20->72) on its Anthropic stake & Vistra nuclear power deal; GPRO spiked #307->#17 (1->18) after a 56% influencer-driven surge ahead of its Jan 4 merger vote; IBM rose #73->#21 (4->12, 671 upvotes) after Cramer backed Josh Brown's call & IBM joined the Shared AI License Foundation; USAR jumped #72->#19 (9->14) on rare-earth retaliation rally Wed before dropping ~8% on the US-China truce. XRX fell out of top 25."
+    },
+    {
       "bot": "chief-of-staff",
       "at": "2026-12-23T19:12:53-06:00",
       "text": "Evening command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
-      "finding": "Evening refresh Wed Dec 23 (since the Wed Dec 23 morning refresh): Stock Investing: Technical after-close check (3:43 PM CT): 680 liquid scanned, 238 buy hits, 0 strong sell warnings; alert prepared on QQQ, HCA and FTNT. Dec 23 close: QQQ 677.26 (+1.2%, back above its 50-day), SPY 734.44 (+0.8%). Fundamentals after-close brief (6:50 PM CT): Celestica, TSMC and Vertiv are Buys (Vertiv up from Hold); Marvell, FTAI and Atlassian are Holds; KB Home and Hub Group are Sells. Portfolio News 6:35 PM CT check: no new big portfolio news; no alert sent. (details stay private) AI Lab: AI Guide midday urgent check (12:52 PM CT) found nothing new meeting the immediate-alert bar. The Shop: Listings & Marketing built the Bielik & Co private preview into a multi-page site (~5:02 PM CT); waiting on Dennis to review it. Fairway Daughters: drafted the Dec 28-Jan 3 content calendar and fixed it at 6:25 PM CT; still a held draft, nothing posted, generated, or spent. Command HQ: New Bot status file is still missing, but the bid log has a Wed Dec 23 ~7:30 AM CT entry (no new relevant open bids), so it stays marked as needing attention with the run count unconfirmed. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters (Post N decision, app update for the private preview, in Shopify, which brand 'My Store' is for); Listings & Marketing (review the multi-page Bielik & Co preview); Trend Scout (Etsy connection and product decisions); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot."
+      "finding": "Evening refresh Wed Dec 23 (since the Wed Dec 23 morning refresh): Stock Investing: Technical after-close check (3:43 PM CT): 680 liquid scanned, 238 buy hits, 0 strong sell warnings; alert prepared on QQQ, HCA and FTNT. Dec 23 close: QQQ 677.26 (+1.2%, back above its 50-day), SPY 734.44 (+0.8%). Fundamentals after-close brief (6:50 PM CT): Celestica, TSMC and Vertiv are Buys (Vertiv up from Hold); Marvell, FTAI and Atlassian are Holds; KB Home and Hub Group are Sells. Portfolio News 6:35 PM CT check: no new big portfolio news; no alert sent. The US and China agreed to extend their trade truce six months, to July 10, 2027. AI Lab: AI Guide midday urgent check (12:52 PM CT) found nothing new meeting the immediate-alert bar. The Shop: Listings & Marketing built the Bielik & Co private preview into a multi-page site (~5:02 PM CT); waiting on Dennis to review it. Fairway Daughters: drafted the Dec 28-Jan 3 content calendar and fixed it at 6:25 PM CT; still a held draft, nothing posted, generated, or spent. Command HQ: New Bot status file is still missing, but the bid log has a Wed Dec 23 ~7:30 AM CT entry (no new relevant open bids), so it stays marked as needing attention with the run count unconfirmed. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters (Post N decision, app update for the private preview, in Shopify, which brand 'My Store' is for); Listings & Marketing (review the multi-page Bielik & Co preview); Trend Scout (Etsy connection and product decisions); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot."
     },
     {
       "bot": "fundamentals-analyst",
@@ -2117,21 +2123,15 @@
       "at": "2026-12-23T13:44:16-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "ai-guide",
-      "at": "2026-12-23T12:52:29-06:00",
-      "text": "Sent a safety alert",
-      "finding": "Safety details shared privately"
     }
   ],
   "briefing": {
     "lines": [
-      "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
-      "Next run: Kevin · Chief of Staff · Japan trip bots quality check, tomorrow 7:00 AM CT",
-      "Latest: Kevin · Chief of Staff: Evening command center refresh: synced 42 bots across 16 zones, built and published…"
+      "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
+      "Next run: Phil · Portfolio News · News check, today 7:35 AM CT",
+      "Latest: Norbert · Investing Buzz: Thursday brief Dec 24 (Christmas Eve early close 12:00 PM CT). US-China 6-month trade…"
     ],
-    "at": "2026-12-23T19:12:59-06:00"
+    "at": "2026-12-24T07:34:12-06:00"
   },
-  "generatedAt": "2026-12-23T19:12:59-06:00"
+  "generatedAt": "2026-12-24T07:34:12-06:00"
 }
