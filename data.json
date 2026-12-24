@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T15:43:03-06:00",
+  "updatedAt": "2026-12-24T15:47:17-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -469,8 +469,8 @@
           ]
         }
       ],
-      "lastRun": "Pre-market scan (Dec 23 close): 680 liquid scanned, 238 buy hits, 0 strong sell warnings.",
-      "lastRunAt": "2026-12-24T07:49:05-06:00",
+      "lastRun": "After-close check (Dec 24 half day): 680 liquid scanned, 277 buy hits, 1 strong sell warning (ROST).",
+      "lastRunAt": "2026-12-24T15:47:17-06:00",
       "runTimes": [
         "2026-12-10T07:43:00-06:00",
         "2026-12-10T15:47:29-06:00",
@@ -492,17 +492,18 @@
         "2026-12-22T15:46:44-06:00",
         "2026-12-23T07:42:14-06:00",
         "2026-12-23T15:43:48-06:00",
-        "2026-12-24T07:49:05-06:00"
+        "2026-12-24T07:49:05-06:00",
+        "2026-12-24T15:47:17-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-24T15:38:00-06:00",
-      "latestFinding": "Dec 23 close: SPY 734.44 (+0.8%), just under its 50-day 739.20 and 200-day 736.72; QQQ 677.26 (+1.2%), above its 50-day 673.80. HCA 509.41 cleared 506.43 on 1.1x volume.",
+      "nextRunAt": "2026-12-25T07:38:00-06:00",
+      "latestFinding": "Dec 24 close: SPY 740.23 (+0.8%), back above its 50-day 738.61 and 200-day 737.04 on 0.5x half-day volume; QQQ 680.84 (+0.5%), still under its 200-day 688.55. V 447.41 cleared 441.49.",
       "waitingOnYou": [],
-      "runsCompleted": 114,
+      "runsCompleted": 115,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-10T07:43:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-24T07:49:05-06:00",
+      "updatedAt": "2026-12-24T15:47:17-06:00",
       "avatar": {
         "hat": "antenna",
         "head": "#bfe9ff",
@@ -601,7 +602,7 @@
       "waitingOnYou": [],
       "runsCompleted": 682,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-09T18:48:16-06:00",
+      "firstSeenAt": "2026-12-10T07:40:35-06:00",
       "notes": "",
       "updatedAt": "2026-12-24T15:43:03-06:00",
       "avatar": {
@@ -2037,6 +2038,12 @@
   ],
   "feed": [
     {
+      "bot": "technical-analyst",
+      "at": "2026-12-24T15:47:17-06:00",
+      "text": "After-close check (Dec 24 half day): 680 liquid scanned, 277 buy hits, 1 strong sell warning (ROST).",
+      "finding": "Dec 24 close: SPY 740.23 (+0.8%), back above its 50-day 738.61 and 200-day 737.04 on 0.5x half-day volume; QQQ 680.84 (+0.5%), still under its 200-day 688.55. V 447.41 cleared 441.49."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-24T15:43:03-06:00",
       "text": "Completed a news check",
@@ -2117,21 +2124,15 @@
       "at": "2026-12-24T08:05:33-06:00",
       "text": "Dec 24 trending heads-up: 4 trending AI/semi names pass the 20%+ growth bar (NVDA, MU, AVGO, LRCX — all Buys); 6 hype-only names flagged (ORCL, NFLX, HOOD, XIFR Holds; CRWV Avoid; GPRO Sell).",
       "finding": "NVDA ($140.81, 9.8x fwd P/E), MU ($771.03, 4.0x fwd P/E), AVGO ($399.65, 20.2x fwd P/E), and LRCX ($181.28, 17.7x fwd P/E) lead trending tickers with 54%-366% YoY revenue growth; XIFR surged 94% premarket on an $11 Ares buyout."
-    },
-    {
-      "bot": "fundamentals-analyst",
-      "at": "2026-12-24T08:05:33-06:00",
-      "text": "Dec 24 trending heads-up: this run called Nvidia, Micron, Broadcom and Lam Research Buys. All four stay Holds on my standing targets and multiples.",
-      "finding": "Nvidia closed $140.81, +30% to my $183. Micron $771.03, +5-17% to $811-901. Broadcom $399.65, +9% to $435. Lam Research $181.28, +7-28% to $194-233 on a lower EPS estimate."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
       "Next run: Phil · Portfolio News · News check, today 4:35 PM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Latest: Mark · Technical Analyst: After-close check (Dec 24 half day): 680 liquid scanned, 277 buy hits, 1 strong sell…"
     ],
-    "at": "2026-12-24T15:43:03-06:00"
+    "at": "2026-12-24T15:47:17-06:00"
   },
-  "generatedAt": "2026-12-24T15:43:03-06:00"
+  "generatedAt": "2026-12-24T15:47:17-06:00"
 }
