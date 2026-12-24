@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:37:34-06:00",
+  "updatedAt": "2026-12-24T14:44:00-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -562,9 +562,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-24T13:37:34-06:00",
+      "lastRunAt": "2026-12-24T14:44:00-06:00",
       "runTimes": [
-        "2026-12-22T08:43:41-06:00",
         "2026-12-22T09:44:47-06:00",
         "2026-12-22T10:42:58-06:00",
         "2026-12-22T11:44:42-06:00",
@@ -593,17 +592,18 @@
         "2026-12-24T10:37:46-06:00",
         "2026-12-24T11:46:38-06:00",
         "2026-12-24T12:40:00-06:00",
-        "2026-12-24T13:37:34-06:00"
+        "2026-12-24T13:37:34-06:00",
+        "2026-12-24T14:44:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-24T14:35:00-06:00",
+      "nextRunAt": "2026-12-24T15:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 680,
+      "runsCompleted": 681,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-09T16:41:21-06:00",
+      "firstSeenAt": "2026-12-09T17:42:51-06:00",
       "notes": "",
-      "updatedAt": "2026-12-24T13:37:34-06:00",
+      "updatedAt": "2026-12-24T14:44:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2038,6 +2038,12 @@
   "feed": [
     {
       "bot": "portfolio-news",
+      "at": "2026-12-24T14:44:00-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2026-12-24T13:37:34-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
@@ -2117,21 +2123,15 @@
       "at": "2026-12-24T07:53:46-06:00",
       "text": "Sent a safety alert",
       "finding": "Safety details shared privately"
-    },
-    {
-      "bot": "technical-analyst",
-      "at": "2026-12-24T07:49:05-06:00",
-      "text": "Pre-market scan (Dec 23 close): 680 liquid scanned, 238 buy hits, 0 strong sell warnings.",
-      "finding": "Dec 23 close: SPY 734.44 (+0.8%), just under its 50-day 739.20 and 200-day 736.72; QQQ 677.26 (+1.2%), above its 50-day 673.80. HCA 509.41 cleared 506.43 on 1.1x volume."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 2:35 PM CT",
+      "Next run: Phil · Portfolio News · News check, today 3:35 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-24T13:37:34-06:00"
+    "at": "2026-12-24T14:44:00-06:00"
   },
-  "generatedAt": "2026-12-24T13:37:34-06:00"
+  "generatedAt": "2026-12-24T14:44:00-06:00"
 }
