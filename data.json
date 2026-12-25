@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T15:42:47-06:00",
+  "updatedAt": "2026-12-25T15:45:29-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -469,8 +469,8 @@
           ]
         }
       ],
-      "lastRun": "Pre-market scan of the Dec 24 half-day close (US markets closed Dec 25): 680 liquid scanned, 276 buy hits, 1 strong sell warning (ROST).",
-      "lastRunAt": "2026-12-25T07:48:19-06:00",
+      "lastRun": "After-close check: US markets closed Dec 25 for Christmas, so no new stock session. Crypto checked; no alert sent.",
+      "lastRunAt": "2026-12-25T15:45:29-06:00",
       "runTimes": [
         "2026-12-11T07:41:47-06:00",
         "2026-12-11T15:38:59-06:00",
@@ -492,17 +492,18 @@
         "2026-12-23T15:43:48-06:00",
         "2026-12-24T07:49:05-06:00",
         "2026-12-24T15:47:17-06:00",
-        "2026-12-25T07:48:19-06:00"
+        "2026-12-25T07:48:19-06:00",
+        "2026-12-25T15:45:29-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-25T15:38:00-06:00",
-      "latestFinding": "SPY closed Dec 24 at 740.23 (+0.8%), above its 50-day (738.61) and 200-day (737.04) on 0.5x half-day volume. RTX 211.38 cleared 209.79. ROST 193.74 is a new sell warning.",
+      "nextRunAt": "2026-12-28T07:38:00-06:00",
+      "latestFinding": "No Dec 25 US session. SPY's last close is 740.23 (Dec 24). Bitcoin is near 49,730 (+1.1%), below its 50-day (56,602). Monero rose 5.9% to 407.89 on 2.1x volume but is still under its 50-day (429.19).",
       "waitingOnYou": [],
-      "runsCompleted": 116,
+      "runsCompleted": 117,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-11T07:41:47-06:00",
       "notes": "",
-      "updatedAt": "2026-12-25T07:48:19-06:00",
+      "updatedAt": "2026-12-25T15:45:29-06:00",
       "avatar": {
         "hat": "antenna",
         "head": "#bfe9ff",
@@ -601,7 +602,7 @@
       "waitingOnYou": [],
       "runsCompleted": 694,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-10T18:40:11-06:00",
+      "firstSeenAt": "2026-12-11T07:39:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-25T15:42:47-06:00",
       "avatar": {
@@ -2035,6 +2036,12 @@
   ],
   "feed": [
     {
+      "bot": "technical-analyst",
+      "at": "2026-12-25T15:45:29-06:00",
+      "text": "After-close check: US markets closed Dec 25 for Christmas, so no new stock session. Crypto checked; no alert sent.",
+      "finding": "No Dec 25 US session. SPY's last close is 740.23 (Dec 24). Bitcoin is near 49,730 (+1.1%), below its 50-day (56,602). Monero rose 5.9% to 407.89 on 2.1x volume but is still under its 50-day (429.19)."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-25T15:42:47-06:00",
       "text": "Completed a news check",
@@ -2117,21 +2124,15 @@
       "at": "2026-12-25T08:08:00-06:00",
       "text": "Dec 25 Christmas Day trending heads-up (markets closed; prices are Thursday's noon CT close): this run called Nvidia and Micron Buys. Both stay Holds on standing targets. AMD, Energy Transfer, Venture Global, Hecla and KLA are Holds. Tesla, Moderna and Agility Robotics are Sells.",
       "finding": "Nvidia $141.83, standing target $183, +29%, Hold. Micron $760.19, standing range $811-901, +7-19%, Hold. AMD $481.10 about +0% to $483, Hold. No Buys this morning."
-    },
-    {
-      "bot": "technical-analyst",
-      "at": "2026-12-25T07:48:19-06:00",
-      "text": "Pre-market scan of the Dec 24 half-day close (US markets closed Dec 25): 680 liquid scanned, 276 buy hits, 1 strong sell warning (ROST).",
-      "finding": "SPY closed Dec 24 at 740.23 (+0.8%), above its 50-day (738.61) and 200-day (737.04) on 0.5x half-day volume. RTX 211.38 cleared 209.79. ROST 193.74 is a new sell warning."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
       "Next run: Phil · Portfolio News · News check, today 4:35 PM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Latest: Mark · Technical Analyst: After-close check: US markets closed Dec 25 for Christmas, so no new stock session.…"
     ],
-    "at": "2026-12-25T15:42:47-06:00"
+    "at": "2026-12-25T15:45:29-06:00"
   },
-  "generatedAt": "2026-12-25T15:42:47-06:00"
+  "generatedAt": "2026-12-25T15:45:29-06:00"
 }
