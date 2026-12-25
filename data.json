@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:48:19-06:00",
+  "updatedAt": "2026-12-25T08:06:59-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -385,8 +385,8 @@
           ]
         }
       ],
-      "lastRun": "Dec 24 after-close brief (early noon CT close): Celestica stays a Buy. This run called Nvidia, Dell, Western Digital and Comfort Systems Buys; Nvidia, Western Digital and Comfort Systems stay Holds, and Dell moves from Buy to Hold after its rise. Golar LNG is a Hold. Hub Group and KB Home stay Sells.",
-      "lastRunAt": "2026-12-24T18:46:55-06:00",
+      "lastRun": "Dec 25 Christmas Day trending heads-up (US markets closed; Dec 24 close prices): 6 of 10 trending names pass the 20% growth bar — NVDA (+33%) and MU (+30%) rated Buy; AMD, ET, VG, HL rated Hold. KLAC (Hold) and TSLA, MRNA, AGLT (Sell) miss the bar.",
+      "lastRunAt": "2026-12-25T08:08:00-06:00",
       "runTimes": [
         "2026-12-10T18:48:12-06:00",
         "2026-12-11T08:14:44-06:00",
@@ -409,17 +409,18 @@
         "2026-12-23T08:12:00-06:00",
         "2026-12-23T18:50:00-06:00",
         "2026-12-24T08:05:33-06:00",
-        "2026-12-24T18:46:55-06:00"
+        "2026-12-24T18:46:55-06:00",
+        "2026-12-25T08:08:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-25T08:01:00-06:00",
-      "latestFinding": "Celestica $228.99, target $329-335, about +44-46%, Buy. Dell $369.71, standing target $384-402, +4-9%, Buy to Hold. Nvidia $141.83, $183, +29%, Hold. Western Digital $359.77, $403, +12%, Hold. Comfort Systems $1,191.33, about $1,209, +2%, Hold. Hub Group and KB Home Sells.",
+      "nextRunAt": "2026-12-25T18:40:00-06:00",
+      "latestFinding": "NVDA $141.83 (est $188, +32.6%, Buy) and MU $760.19 (est $990, +30.2%, Buy) lead trending names clearing the 20% growth bar; AMD ($481.10), ET ($19.63), VG ($11.56), HL ($11.69) rated Hold; TSLA, MRNA, AGLT rated Sell.",
       "waitingOnYou": [],
-      "runsCompleted": 108,
+      "runsCompleted": 109,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-10T18:48:12-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
-      "updatedAt": "2026-12-24T18:46:55-06:00",
+      "updatedAt": "2026-12-25T08:08:00-06:00",
       "avatar": {
         "hat": "mortarboard",
         "head": "#b9f5d0",
@@ -600,7 +601,7 @@
       "waitingOnYou": [],
       "runsCompleted": 686,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-10T09:46:10-06:00",
+      "firstSeenAt": "2026-12-10T10:54:06-06:00",
       "notes": "",
       "updatedAt": "2026-12-25T07:45:03-06:00",
       "avatar": {
@@ -2035,6 +2036,12 @@
   ],
   "feed": [
     {
+      "bot": "fundamentals-analyst",
+      "at": "2026-12-25T08:08:00-06:00",
+      "text": "Dec 25 Christmas Day trending heads-up (US markets closed; Dec 24 close prices): 6 of 10 trending names pass the 20% growth bar — NVDA (+33%) and MU (+30%) rated Buy; AMD, ET, VG, HL rated Hold. KLAC (Hold) and TSLA, MRNA, AGLT (Sell) miss the bar.",
+      "finding": "NVDA $141.83 (est $188, +32.6%, Buy) and MU $760.19 (est $990, +30.2%, Buy) lead trending names clearing the 20% growth bar; AMD ($481.10), ET ($19.63), VG ($11.56), HL ($11.69) rated Hold; TSLA, MRNA, AGLT rated Sell."
+    },
+    {
       "bot": "technical-analyst",
       "at": "2026-12-25T07:48:19-06:00",
       "text": "Pre-market scan of the Dec 24 half-day close (US markets closed Dec 25): 680 liquid scanned, 276 buy hits, 1 strong sell warning (ROST).",
@@ -2117,21 +2124,15 @@
       "at": "2026-12-24T13:37:34-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "ai-guide",
-      "at": "2026-12-24T12:51:23-06:00",
-      "text": "Sent a safety alert",
-      "finding": "Safety details shared privately"
     }
   ],
   "briefing": {
     "lines": [
-      "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Tim · Fundamentals Analyst · Daily trending stocks heads-up, today 8:01 AM CT",
-      "Latest: Mark · Technical Analyst: Pre-market scan of the Dec 24 half-day close (US markets closed Dec 25): 680 liquid…"
+      "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
+      "Next run: Kevin · Chief of Staff · Command center refresh, today 8:10 AM CT",
+      "Latest: Tim · Fundamentals Analyst: Dec 25 Christmas Day trending heads-up (US markets closed; Dec 24 close prices): 6 of…"
     ],
-    "at": "2026-12-25T07:48:19-06:00"
+    "at": "2026-12-25T08:06:59-06:00"
   },
-  "generatedAt": "2026-12-25T07:48:19-06:00"
+  "generatedAt": "2026-12-25T08:06:59-06:00"
 }
