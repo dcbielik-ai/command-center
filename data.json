@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T08:06:59-06:00",
+  "updatedAt": "2026-12-25T08:07:59-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -385,7 +385,7 @@
           ]
         }
       ],
-      "lastRun": "Dec 25 Christmas Day trending heads-up (US markets closed; Dec 24 close prices): 6 of 10 trending names pass the 20% growth bar — NVDA (+33%) and MU (+30%) rated Buy; AMD, ET, VG, HL rated Hold. KLAC (Hold) and TSLA, MRNA, AGLT (Sell) miss the bar.",
+      "lastRun": "Dec 25 Christmas Day trending heads-up (markets closed; prices are Thursday's noon CT close): this run called Nvidia and Micron Buys. Both stay Holds on standing targets. AMD, Energy Transfer, Venture Global, Hecla and KLA are Holds. Tesla, Moderna and Agility Robotics are Sells.",
       "lastRunAt": "2026-12-25T08:08:00-06:00",
       "runTimes": [
         "2026-12-10T18:48:12-06:00",
@@ -414,7 +414,7 @@
       ],
       "nextRun": "",
       "nextRunAt": "2026-12-25T18:40:00-06:00",
-      "latestFinding": "NVDA $141.83 (est $188, +32.6%, Buy) and MU $760.19 (est $990, +30.2%, Buy) lead trending names clearing the 20% growth bar; AMD ($481.10), ET ($19.63), VG ($11.56), HL ($11.69) rated Hold; TSLA, MRNA, AGLT rated Sell.",
+      "latestFinding": "Nvidia $141.83, standing target $183, +29%, Hold. Micron $760.19, standing range $811-901, +7-19%, Hold. AMD $481.10 about +0% to $483, Hold. No Buys this morning.",
       "waitingOnYou": [],
       "runsCompleted": 109,
       "created": "2026-10-04",
@@ -1449,7 +1449,6 @@
       "lastRun": "Working on sports research",
       "lastRunAt": "2026-12-24T10:05:00-06:00",
       "runTimes": [
-        "2026-12-10T10:03:43-06:00",
         "2026-12-10T10:13:33-06:00",
         "2026-12-17T10:13:04-06:00",
         "2026-12-24T10:05:00-06:00"
@@ -1459,7 +1458,7 @@
       "waitingOnYou": [],
       "runsCompleted": 16,
       "created": "2026-10-24",
-      "firstSeenAt": "2026-12-10T10:03:43-06:00",
+      "firstSeenAt": "2026-12-10T10:13:33-06:00",
       "notes": "",
       "updatedAt": "2026-12-24T10:05:00-06:00",
       "avatar": {
@@ -2042,6 +2041,12 @@
       "finding": "NVDA $141.83 (est $188, +32.6%, Buy) and MU $760.19 (est $990, +30.2%, Buy) lead trending names clearing the 20% growth bar; AMD ($481.10), ET ($19.63), VG ($11.56), HL ($11.69) rated Hold; TSLA, MRNA, AGLT rated Sell."
     },
     {
+      "bot": "fundamentals-analyst",
+      "at": "2026-12-25T08:08:00-06:00",
+      "text": "Dec 25 Christmas Day trending heads-up (markets closed; prices are Thursday's noon CT close): this run called Nvidia and Micron Buys. Both stay Holds on standing targets. AMD, Energy Transfer, Venture Global, Hecla and KLA are Holds. Tesla, Moderna and Agility Robotics are Sells.",
+      "finding": "Nvidia $141.83, standing target $183, +29%, Hold. Micron $760.19, standing range $811-901, +7-19%, Hold. AMD $481.10 about +0% to $483, Hold. No Buys this morning."
+    },
+    {
       "bot": "technical-analyst",
       "at": "2026-12-25T07:48:19-06:00",
       "text": "Pre-market scan of the Dec 24 half-day close (US markets closed Dec 25): 680 liquid scanned, 276 buy hits, 1 strong sell warning (ROST).",
@@ -2118,12 +2123,6 @@
       "at": "2026-12-24T14:44:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-24T13:37:34-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
@@ -2132,7 +2131,7 @@
       "Next run: Kevin · Chief of Staff · Command center refresh, today 8:10 AM CT",
       "Latest: Tim · Fundamentals Analyst: Dec 25 Christmas Day trending heads-up (US markets closed; Dec 24 close prices): 6 of…"
     ],
-    "at": "2026-12-25T08:06:59-06:00"
+    "at": "2026-12-25T08:07:59-06:00"
   },
-  "generatedAt": "2026-12-25T08:06:59-06:00"
+  "generatedAt": "2026-12-25T08:07:59-06:00"
 }
