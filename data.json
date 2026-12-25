@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T15:45:29-06:00",
+  "updatedAt": "2026-12-25T16:41:17-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -389,7 +389,6 @@
       "lastRun": "Dec 25 Christmas Day trending heads-up (markets closed; prices are Thursday's noon CT close): this run called Nvidia and Micron Buys. Both stay Holds on standing targets. AMD, Energy Transfer, Venture Global, Hecla and KLA are Holds. Tesla, Moderna and Agility Robotics are Sells.",
       "lastRunAt": "2026-12-25T08:08:00-06:00",
       "runTimes": [
-        "2026-12-10T18:48:12-06:00",
         "2026-12-11T08:14:44-06:00",
         "2026-12-11T18:55:18-06:00",
         "2026-12-14T08:20:00-06:00",
@@ -419,7 +418,7 @@
       "waitingOnYou": [],
       "runsCompleted": 109,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-10T18:48:12-06:00",
+      "firstSeenAt": "2026-12-11T08:14:44-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
       "updatedAt": "2026-12-25T08:08:00-06:00",
       "avatar": {
@@ -563,9 +562,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-25T15:42:47-06:00",
+      "lastRunAt": "2026-12-25T16:41:17-06:00",
       "runTimes": [
-        "2026-12-23T10:39:14-06:00",
         "2026-12-23T11:39:49-06:00",
         "2026-12-23T12:45:52-06:00",
         "2026-12-23T13:44:16-06:00",
@@ -594,17 +592,18 @@
         "2026-12-25T12:40:18-06:00",
         "2026-12-25T13:35:49-06:00",
         "2026-12-25T14:36:47-06:00",
-        "2026-12-25T15:42:47-06:00"
+        "2026-12-25T15:42:47-06:00",
+        "2026-12-25T16:41:17-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-25T16:35:00-06:00",
+      "nextRunAt": "2026-12-25T17:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 694,
+      "runsCompleted": 695,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-11T07:39:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-25T15:42:47-06:00",
+      "updatedAt": "2026-12-25T16:41:17-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2036,6 +2035,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-25T16:41:17-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "technical-analyst",
       "at": "2026-12-25T15:45:29-06:00",
       "text": "After-close check: US markets closed Dec 25 for Christmas, so no new stock session. Crypto checked; no alert sent.",
@@ -2118,21 +2123,15 @@
       "at": "2026-12-25T08:08:00-06:00",
       "text": "Dec 25 Christmas Day trending heads-up (US markets closed; Dec 24 close prices): 6 of 10 trending names pass the 20% growth bar — NVDA (+33%) and MU (+30%) rated Buy; AMD, ET, VG, HL rated Hold. KLAC (Hold) and TSLA, MRNA, AGLT (Sell) miss the bar.",
       "finding": "NVDA $141.83 (est $188, +32.6%, Buy) and MU $760.19 (est $990, +30.2%, Buy) lead trending names clearing the 20% growth bar; AMD ($481.10), ET ($19.63), VG ($11.56), HL ($11.69) rated Hold; TSLA, MRNA, AGLT rated Sell."
-    },
-    {
-      "bot": "fundamentals-analyst",
-      "at": "2026-12-25T08:08:00-06:00",
-      "text": "Dec 25 Christmas Day trending heads-up (markets closed; prices are Thursday's noon CT close): this run called Nvidia and Micron Buys. Both stay Holds on standing targets. AMD, Energy Transfer, Venture Global, Hecla and KLA are Holds. Tesla, Moderna and Agility Robotics are Sells.",
-      "finding": "Nvidia $141.83, standing target $183, +29%, Hold. Micron $760.19, standing range $811-901, +7-19%, Hold. AMD $481.10 about +0% to $483, Hold. No Buys this morning."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 4:35 PM CT",
-      "Latest: Mark · Technical Analyst: After-close check: US markets closed Dec 25 for Christmas, so no new stock session.…"
+      "Next run: Phil · Portfolio News · News check, today 5:35 PM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-25T15:45:29-06:00"
+    "at": "2026-12-25T16:41:17-06:00"
   },
-  "generatedAt": "2026-12-25T15:45:29-06:00"
+  "generatedAt": "2026-12-25T16:41:17-06:00"
 }
