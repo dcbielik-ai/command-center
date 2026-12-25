@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:45:03-06:00",
+  "updatedAt": "2026-12-25T07:48:19-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -467,8 +467,8 @@
           ]
         }
       ],
-      "lastRun": "After-close check (Dec 24 half day): 680 liquid scanned, 277 buy hits, 1 strong sell warning (ROST).",
-      "lastRunAt": "2026-12-24T15:47:17-06:00",
+      "lastRun": "Pre-market scan of the Dec 24 half-day close (US markets closed Dec 25): 680 liquid scanned, 276 buy hits, 1 strong sell warning (ROST).",
+      "lastRunAt": "2026-12-25T07:48:19-06:00",
       "runTimes": [
         "2026-12-10T15:47:29-06:00",
         "2026-12-11T07:41:47-06:00",
@@ -490,17 +490,18 @@
         "2026-12-23T07:42:14-06:00",
         "2026-12-23T15:43:48-06:00",
         "2026-12-24T07:49:05-06:00",
-        "2026-12-24T15:47:17-06:00"
+        "2026-12-24T15:47:17-06:00",
+        "2026-12-25T07:48:19-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-25T07:38:00-06:00",
-      "latestFinding": "Dec 24 close: SPY 740.23 (+0.8%), back above its 50-day 738.61 and 200-day 737.04 on 0.5x half-day volume; QQQ 680.84 (+0.5%), still under its 200-day 688.55. V 447.41 cleared 441.49.",
+      "nextRunAt": "2026-12-25T15:38:00-06:00",
+      "latestFinding": "SPY closed Dec 24 at 740.23 (+0.8%), above its 50-day (738.61) and 200-day (737.04) on 0.5x half-day volume. RTX 211.38 cleared 209.79. ROST 193.74 is a new sell warning.",
       "waitingOnYou": [],
-      "runsCompleted": 115,
+      "runsCompleted": 116,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-10T15:47:29-06:00",
       "notes": "",
-      "updatedAt": "2026-12-24T15:47:17-06:00",
+      "updatedAt": "2026-12-25T07:48:19-06:00",
       "avatar": {
         "hat": "antenna",
         "head": "#bfe9ff",
@@ -966,7 +967,6 @@
       "lastRun": "Working on brand designs",
       "lastRunAt": "2026-12-24T09:22:00-06:00",
       "runTimes": [
-        "2026-12-10T09:26:36-06:00",
         "2026-12-11T09:25:07-06:00",
         "2026-12-12T09:24:00-06:00",
         "2026-12-14T09:20:00-06:00",
@@ -994,7 +994,7 @@
       "waitingSince": "2026-11-12T20:08:31.768959-06:00",
       "runsCompleted": 86,
       "created": "2026-10-07",
-      "firstSeenAt": "2026-12-10T09:26:36-06:00",
+      "firstSeenAt": "2026-12-11T09:25:07-06:00",
       "notes": "",
       "updatedAt": "2026-12-24T18:26:39-06:00",
       "avatar": {
@@ -2035,6 +2035,12 @@
   ],
   "feed": [
     {
+      "bot": "technical-analyst",
+      "at": "2026-12-25T07:48:19-06:00",
+      "text": "Pre-market scan of the Dec 24 half-day close (US markets closed Dec 25): 680 liquid scanned, 276 buy hits, 1 strong sell warning (ROST).",
+      "finding": "SPY closed Dec 24 at 740.23 (+0.8%), above its 50-day (738.61) and 200-day (737.04) on 0.5x half-day volume. RTX 211.38 cleared 209.79. ROST 193.74 is a new sell warning."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-25T07:45:03-06:00",
       "text": "Completed a news check",
@@ -2117,21 +2123,15 @@
       "at": "2026-12-24T12:51:23-06:00",
       "text": "Sent a safety alert",
       "finding": "Safety details shared privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-24T12:40:00-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
       "Next run: Tim · Fundamentals Analyst · Daily trending stocks heads-up, today 8:01 AM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Latest: Mark · Technical Analyst: Pre-market scan of the Dec 24 half-day close (US markets closed Dec 25): 680 liquid…"
     ],
-    "at": "2026-12-25T07:45:03-06:00"
+    "at": "2026-12-25T07:48:19-06:00"
   },
-  "generatedAt": "2026-12-25T07:45:03-06:00"
+  "generatedAt": "2026-12-25T07:48:19-06:00"
 }
