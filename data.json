@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:36:59-06:00",
+  "updatedAt": "2026-12-25T10:38:56-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -563,9 +563,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-25T09:36:58-06:00",
+      "lastRunAt": "2026-12-25T10:38:55-06:00",
       "runTimes": [
-        "2026-12-22T16:45:44-06:00",
         "2026-12-22T17:40:37-06:00",
         "2026-12-22T18:38:01-06:00",
         "2026-12-23T07:45:16-06:00",
@@ -594,17 +593,18 @@
         "2026-12-24T18:40:44-06:00",
         "2026-12-25T07:45:03-06:00",
         "2026-12-25T08:37:29-06:00",
-        "2026-12-25T09:36:58-06:00"
+        "2026-12-25T09:36:58-06:00",
+        "2026-12-25T10:38:55-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-25T10:35:00-06:00",
+      "nextRunAt": "2026-12-25T11:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 688,
+      "runsCompleted": 689,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-10T12:42:09-06:00",
+      "firstSeenAt": "2026-12-10T13:46:09-06:00",
       "notes": "",
-      "updatedAt": "2026-12-25T09:36:58-06:00",
+      "updatedAt": "2026-12-25T10:38:55-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2037,6 +2037,12 @@
   "feed": [
     {
       "bot": "portfolio-news",
+      "at": "2026-12-25T10:38:55-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2026-12-25T09:36:58-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
@@ -2118,21 +2124,15 @@
       "at": "2026-12-24T18:46:55-06:00",
       "text": "Dec 24 after-close brief (early noon CT close): Celestica stays a Buy. This run called Nvidia, Dell, Western Digital and Comfort Systems Buys; Nvidia, Western Digital and Comfort Systems stay Holds, and Dell moves from Buy to Hold after its rise. Golar LNG is a Hold. Hub Group and KB Home stay Sells.",
       "finding": "Celestica $228.99, target $329-335, about +44-46%, Buy. Dell $369.71, standing target $384-402, +4-9%, Buy to Hold. Nvidia $141.83, $183, +29%, Hold. Western Digital $359.77, $403, +12%, Hold. Comfort Systems $1,191.33, about $1,209, +2%, Hold. Hub Group and KB Home Sells."
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-24T18:40:44-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 10:35 AM CT",
+      "Next run: Phil · Portfolio News · News check, today 11:35 AM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-25T09:36:59-06:00"
+    "at": "2026-12-25T10:38:56-06:00"
   },
-  "generatedAt": "2026-12-25T09:36:59-06:00"
+  "generatedAt": "2026-12-25T10:38:56-06:00"
 }
