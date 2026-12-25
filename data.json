@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:40:19-06:00",
+  "updatedAt": "2026-12-25T13:00:19-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -602,7 +602,7 @@
       "waitingOnYou": [],
       "runsCompleted": 691,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-10T15:44:00-06:00",
+      "firstSeenAt": "2026-12-10T16:46:56-06:00",
       "notes": "",
       "updatedAt": "2026-12-25T12:40:18-06:00",
       "avatar": {
@@ -877,7 +877,7 @@
         }
       ],
       "lastRun": "Sent a safety alert",
-      "lastRunAt": "2026-12-24T12:51:23-06:00",
+      "lastRunAt": "2026-12-25T13:00:18-06:00",
       "runTimes": [
         "2026-12-11T13:00:38-06:00",
         "2026-12-12T12:58:00-06:00",
@@ -896,17 +896,18 @@
         "2026-12-22T12:54:16-06:00",
         "2026-12-23T12:52:29-06:00",
         "2026-12-24T07:53:46-06:00",
-        "2026-12-24T12:51:23-06:00"
+        "2026-12-24T12:51:23-06:00",
+        "2026-12-25T13:00:18-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-25T12:50:00-06:00",
+      "nextRunAt": "2026-12-26T12:50:00-06:00",
       "latestFinding": "Safety details shared privately",
       "waitingOnYou": [],
-      "runsCompleted": 101,
+      "runsCompleted": 102,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-11T13:00:38-06:00",
       "notes": "",
-      "updatedAt": "2026-12-24T12:51:23-06:00",
+      "updatedAt": "2026-12-25T13:00:18-06:00",
       "avatar": {
         "hat": "dish",
         "head": "#dfe6ff",
@@ -2035,6 +2036,12 @@
   ],
   "feed": [
     {
+      "bot": "ai-guide",
+      "at": "2026-12-25T13:00:18-06:00",
+      "text": "Sent a safety alert",
+      "finding": "Safety details shared privately"
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-25T12:40:18-06:00",
       "text": "Completed a news check",
@@ -2117,21 +2124,15 @@
       "at": "2026-12-25T07:30:00-06:00",
       "text": "Friday Christmas Day brief Dec 25 (US markets closed; resumes Mon Dec 28). Thu Dec 24 shortened session closed strong (Dow +0.86% to 50,538.62, S&P +0.71% to 7,431.10, Nasdaq +0.63% to 25,187.15) for a 2nd straight winning week on US-China 6-month truce extension & Santa rally kickoff. Holiday Reddit volume cooled sharply (SPY #1 158m, NVDA #2 105m, MU #3 83m, QQQ #4 65m). Rolling 30-day leaders remain AI/semis, memory supercycle vs China chip curbs, SpaceX/space, and year-end index rebalancing (VOO/VTI).",
       "finding": "Unusual Reddit spikes vs Thu: Quantum computing cluster swept r/stocks (#1 IBM, #2 IONQ #561->#23 overall, #3 QBTS, #4 INFQ, #7 RGTI) on a viral retail valuation debate thread; XRX surged back #35->#11 (6->22m, 226↑) after doubling (+127-137% in 6 sessions) on AI-cyberattack paper-record buzz despite debt; IREN jumped #69->#17 (4->13m) after an 8.85% Christmas Eve bounce; RKLB spiked #568->#20 (1->12m) alongside ASTS (#33->#22) on backlog vs Neutron-delay chatter. AMZN (#5->#25) & USAR (#16->#107) cooled off."
-    },
-    {
-      "bot": "chief-of-staff",
-      "at": "2026-12-24T19:15:19-06:00",
-      "text": "Evening command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
-      "finding": "Evening refresh Thu Dec 24 (since the Thu Dec 24 morning refresh): Stock Investing: Technical after-close check (3:47 PM CT, half day): 680 liquid scanned, 277 buy hits, 1 strong sell warning (ROST). Dec 24 close: SPY 740.23 (+0.8%), back above its 50-day and 200-day; QQQ 680.84 (+0.5%), still under its 200-day. Fundamentals after-close brief (6:46 PM CT): Celestica stays a Buy. This run called Nvidia, Dell, Western Digital and Comfort Systems Buys; Nvidia, Western Digital and Comfort Systems stay Holds, and Dell moves from Buy to Hold. Golar LNG is a Hold. Hub Group and KB Home stay Sells. Portfolio News 6:35 PM CT check: no new big portfolio news; no alert sent. Sports Zone: Sports Picks posted the Thursday CFB/NFL card (10:05 AM CT) for NFL Week 16 and CFB bowls/CFP Dec 24-31; UFC is off until Jan 16. Fairway Daughters: Post O v1 (G&B Look 15) passed Quality Desk at 9:26 AM CT after a caption fix; waiting on Dennis's OK for the exact image and caption, plus photo-finished vs original Look 15. Nothing posted or spent. Command HQ: Quality Desk re-checked that social post caption at 9:26 AM CT and passed it for private preview. New Bot status file is still missing, and the bid log has no Thu Dec 24 entry, so it stays marked as needing attention with the run count unconfirmed. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters (OK Post O v1 and photo-finished vs original Look 15, app update for the private preview, in Shopify, which brand 'My Store' is for); Listings & Marketing (review the multi-page Bielik & Co preview); Trend Scout (Etsy connection and product decisions); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: John · AI Guide · Scam watch, today 12:50 PM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Next run: Phil · Portfolio News · News check, today 1:35 PM CT",
+      "Latest: John · AI Guide: Sent a safety alert"
     ],
-    "at": "2026-12-25T12:40:19-06:00"
+    "at": "2026-12-25T13:00:19-06:00"
   },
-  "generatedAt": "2026-12-25T12:40:19-06:00"
+  "generatedAt": "2026-12-25T13:00:19-06:00"
 }
