@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:19:49-06:00",
+  "updatedAt": "2026-12-25T09:20:12-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -602,7 +602,7 @@
       "waitingOnYou": [],
       "runsCompleted": 687,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-10T11:38:24-06:00",
+      "firstSeenAt": "2026-12-10T12:42:09-06:00",
       "notes": "",
       "updatedAt": "2026-12-25T08:37:29-06:00",
       "avatar": {
@@ -961,7 +961,7 @@
       "zone": "fairway",
       "className": "Brand Lead",
       "role": "Brand lead for a side venture: runs design direction, the product line, social, and launch planning. Details stay private until launch.",
-      "status": "Waiting on Quality Desk caption re-check for Post O, then Dennis",
+      "status": "Waiting on Dennis (Post O OK)",
       "schedule": "Not scheduled yet",
       "routines": "Not confirmed yet",
       "slots": [],
@@ -998,7 +998,7 @@
       "created": "2026-10-07",
       "firstSeenAt": "2026-12-11T09:25:07-06:00",
       "notes": "",
-      "updatedAt": "2026-12-25T09:19:49-06:00",
+      "updatedAt": "2026-12-25T09:20:12-06:00",
       "avatar": {
         "hat": "visor",
         "head": "#ffe6ee",
@@ -1331,20 +1331,21 @@
       "schedule": "On request",
       "routines": "None (works on request)",
       "slots": [],
-      "lastRun": "Re-checked a social post caption; passed for private preview.",
-      "lastRunAt": "2026-12-24T09:26:24-06:00",
+      "lastRun": "Re-checked a revised social caption; passed for private preview.",
+      "lastRunAt": "2026-12-25T09:20:02-06:00",
       "runTimes": [
         "2026-12-01T19:23:06-06:00",
-        "2026-12-24T09:26:24-06:00"
+        "2026-12-24T09:26:24-06:00",
+        "2026-12-25T09:20:02-06:00"
       ],
       "nextRun": "On demand",
-      "latestFinding": "Social post preview cleared for private review; owner approval still required.",
+      "latestFinding": "Caption update passed; owner approval still required before posting.",
       "waitingOnYou": [],
-      "runsCompleted": 53,
+      "runsCompleted": 54,
       "created": "2026-10-20",
       "firstSeenAt": "2026-12-01T19:23:06-06:00",
       "notes": "",
-      "updatedAt": "2026-12-24T09:26:24-06:00",
+      "updatedAt": "2026-12-25T09:20:02-06:00",
       "avatar": {
         "hat": "antenna",
         "head": "#fff4d6",
@@ -2035,6 +2036,12 @@
   ],
   "feed": [
     {
+      "bot": "quality-desk",
+      "at": "2026-12-25T09:20:02-06:00",
+      "text": "Re-checked a revised social caption; passed for private preview.",
+      "finding": "Caption update passed; owner approval still required before posting."
+    },
+    {
       "bot": "fairway-daughters",
       "at": "2026-12-25T09:19:03-06:00",
       "text": "Working on brand designs",
@@ -2117,21 +2124,15 @@
       "at": "2026-12-24T17:43:03-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-24T16:44:37-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
       "Next run: Phil · Portfolio News · News check, today 9:35 AM CT",
-      "Latest: Margo · Fairway Daughters: Working on brand designs"
+      "Latest: Dave · Quality Desk: Re-checked a revised social caption; passed for private preview."
     ],
-    "at": "2026-12-25T09:19:49-06:00"
+    "at": "2026-12-25T09:20:12-06:00"
   },
-  "generatedAt": "2026-12-25T09:19:49-06:00"
+  "generatedAt": "2026-12-25T09:20:12-06:00"
 }
