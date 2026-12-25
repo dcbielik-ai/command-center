@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:46:56-06:00",
+  "updatedAt": "2026-12-24T18:48:19-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -385,7 +385,7 @@
           ]
         }
       ],
-      "lastRun": "Dec 24 after-close fundamentals brief (early 12 PM CT close): 5 GARP Buys (NVDA, DELL, WDC, FIX, CLS), 1 insider-buy Hold (GLNG), and 2 red-flag Sells (HUBG EY auditor exit/restatement 8-K; KBH Q4 miss & margin collapse).",
+      "lastRun": "Dec 24 after-close brief (early noon CT close): Celestica stays a Buy. This run called Nvidia, Dell, Western Digital and Comfort Systems Buys; Nvidia, Western Digital and Comfort Systems stay Holds, and Dell moves from Buy to Hold after its rise. Golar LNG is a Hold. Hub Group and KB Home stay Sells.",
       "lastRunAt": "2026-12-24T18:46:55-06:00",
       "runTimes": [
         "2026-12-10T08:08:07-06:00",
@@ -414,7 +414,7 @@
       ],
       "nextRun": "",
       "nextRunAt": "2026-12-25T08:01:00-06:00",
-      "latestFinding": "Top GARP Buys: CLS ($228.99 -> $329, +43.7%), NVDA ($141.83 -> $183, +29.0%), FIX ($1,191.33 -> $1,510, +26.7%), WDC ($359.77 -> $444, +23.4%), DELL ($369.71 -> $448, +21.2%). Red flags: HUBG Sell ($14.50) after EY declined reappointment citing governance/restatement concerns; KBH Sell ($28) on -76% FY27E EPS collapse.",
+      "latestFinding": "Celestica $228.99, target $329-335, about +44-46%, Buy. Dell $369.71, standing target $384-402, +4-9%, Buy to Hold. Nvidia $141.83, $183, +29%, Hold. Western Digital $359.77, $403, +12%, Hold. Comfort Systems $1,191.33, about $1,209, +2%, Hold. Hub Group and KB Home Sells.",
       "waitingOnYou": [],
       "runsCompleted": 108,
       "created": "2026-10-04",
@@ -471,7 +471,6 @@
       "lastRun": "After-close check (Dec 24 half day): 680 liquid scanned, 277 buy hits, 1 strong sell warning (ROST).",
       "lastRunAt": "2026-12-24T15:47:17-06:00",
       "runTimes": [
-        "2026-12-10T07:43:00-06:00",
         "2026-12-10T15:47:29-06:00",
         "2026-12-11T07:41:47-06:00",
         "2026-12-11T15:38:59-06:00",
@@ -500,7 +499,7 @@
       "waitingOnYou": [],
       "runsCompleted": 115,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-10T07:43:00-06:00",
+      "firstSeenAt": "2026-12-10T15:47:29-06:00",
       "notes": "",
       "updatedAt": "2026-12-24T15:47:17-06:00",
       "avatar": {
@@ -2042,6 +2041,12 @@
       "finding": "Top GARP Buys: CLS ($228.99 -> $329, +43.7%), NVDA ($141.83 -> $183, +29.0%), FIX ($1,191.33 -> $1,510, +26.7%), WDC ($359.77 -> $444, +23.4%), DELL ($369.71 -> $448, +21.2%). Red flags: HUBG Sell ($14.50) after EY declined reappointment citing governance/restatement concerns; KBH Sell ($28) on -76% FY27E EPS collapse."
     },
     {
+      "bot": "fundamentals-analyst",
+      "at": "2026-12-24T18:46:55-06:00",
+      "text": "Dec 24 after-close brief (early noon CT close): Celestica stays a Buy. This run called Nvidia, Dell, Western Digital and Comfort Systems Buys; Nvidia, Western Digital and Comfort Systems stay Holds, and Dell moves from Buy to Hold after its rise. Golar LNG is a Hold. Hub Group and KB Home stay Sells.",
+      "finding": "Celestica $228.99, target $329-335, about +44-46%, Buy. Dell $369.71, standing target $384-402, +4-9%, Buy to Hold. Nvidia $141.83, $183, +29%, Hold. Western Digital $359.77, $403, +12%, Hold. Comfort Systems $1,191.33, about $1,209, +2%, Hold. Hub Group and KB Home Sells."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-24T18:40:44-06:00",
       "text": "Completed a news check",
@@ -2116,12 +2121,6 @@
       "bot": "portfolio-news",
       "at": "2026-12-24T09:42:17-06:00",
       "text": "Sent 2 alerts"
-    },
-    {
-      "bot": "quality-desk",
-      "at": "2026-12-24T09:26:24-06:00",
-      "text": "Re-checked a social post caption; passed for private preview.",
-      "finding": "Social post preview cleared for private review; owner approval still required."
     }
   ],
   "briefing": {
@@ -2130,7 +2129,7 @@
       "Next run: Kevin · Chief of Staff · Command center refresh, today 7:10 PM CT",
       "Latest: Tim · Fundamentals Analyst: Dec 24 after-close fundamentals brief (early 12 PM CT close): 5 GARP Buys (NVDA, DELL,…"
     ],
-    "at": "2026-12-24T18:46:56-06:00"
+    "at": "2026-12-24T18:48:19-06:00"
   },
-  "generatedAt": "2026-12-24T18:46:56-06:00"
+  "generatedAt": "2026-12-24T18:48:19-06:00"
 }
