@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:51:14-06:00",
+  "updatedAt": "2026-12-25T19:14:06-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -303,8 +303,8 @@
           ]
         }
       ],
-      "lastRun": "Morning command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
-      "lastRunAt": "2026-12-25T08:15:16-06:00",
+      "lastRun": "Evening command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file, but the bid log has a Fri Dec 25 entry.",
+      "lastRunAt": "2026-12-25T19:14:03-06:00",
       "runTimes": [
         "2026-12-11T08:14:47-06:00",
         "2026-12-11T19:16:04-06:00",
@@ -326,17 +326,18 @@
         "2026-12-23T19:12:53-06:00",
         "2026-12-24T08:11:20-06:00",
         "2026-12-24T19:15:19-06:00",
-        "2026-12-25T08:15:16-06:00"
+        "2026-12-25T08:15:16-06:00",
+        "2026-12-25T19:14:03-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-25T19:10:00-06:00",
-      "latestFinding": "Morning refresh Fri Dec 25 (since the Thu Dec 24 evening refresh): Stock Investing: Technical pre-market scan (7:48 AM CT) of the Dec 24 half-day close, with US markets closed Dec 25: 680 liquid scanned, 276 buy hits, 1 strong sell warning (ROST). SPY closed Dec 24 at 740.23 (+0.8%), above its 50-day and 200-day. Fundamentals Christmas Day trending heads-up (8:08 AM CT): this run called Nvidia and Micron Buys; both stay Holds on standing targets. AMD, Energy Transfer, Venture Global, Hecla and KLA are Holds. Tesla, Moderna and Agility Robotics are Sells. No Buys this morning on standing targets. Portfolio News 7:35 AM CT check: no new big portfolio news; no alert sent. US markets closed for Christmas. Investing Buzz Friday Christmas Day brief (7:30 AM CT): Thu Dec 24 shortened session closed strong for a 2nd straight winning week; holiday Reddit volume cooled, with a quantum-computing cluster and spikes in XRX, IREN and RKLB. Real Estate: VA Deal Scout 3-day check (7:45 AM CT) added 5 VA-assumable rows (4 TX, 1 OK) and logged 1 price cut on a tracked OK listing (977 rows tracked). Command HQ: New Bot status file is still missing, and the bid log has no Thu Dec 24 or Fri Dec 25 entry, so it stays marked as needing attention with the run count unconfirmed. Scan files from this morning are in scan-1225, but no completed result was recorded. No new teammates (unnamed agent e4236200 still has no description). No other zone posted a new status since the evening refresh. Still waiting on Dennis: Fairway Daughters (OK Post O v1 and photo-finished vs original Look 15; the Christmas Eve opener must change if it did not post Dec 24; app update for the private preview; in Shopify; which brand 'My Store' is for); Listings & Marketing (review the multi-page Bielik & Co preview); Trend Scout (Etsy connection and product decisions); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot.",
+      "nextRunAt": "2026-12-28T08:10:00-06:00",
+      "latestFinding": "Evening refresh Fri Dec 25 (since the Fri Dec 25 morning refresh): Stock Investing: Fundamentals after-close brief (6:48 PM CT; markets closed, prices are Thursday's noon CT close): Jabil stays a Buy. Sterling moves back to Buy after its pullback. This run also called Reddit, Seagate and Victory Capital Buys; Reddit and Seagate move to Hold, and Victory Capital is a Hold. American Public Education is a Hold. Super Micro stays a Hold. KB Home stays a Sell. Technical after-close check (3:45 PM CT): US markets closed Dec 25 for Christmas, so no new stock session. Crypto checked; no alert sent. Portfolio News 6:35 PM CT check: no new big portfolio news; no alert sent. US markets closed for Christmas. Fairway Daughters: Dec 25 daily draft left Post O waiting on Dennis and rewrote the stale Christmas Eve opener to evergreen 'Winter layers: blush on green.' Quality Desk passed the revised caption at 9:20 AM CT for private preview. Waiting on Dennis's OK for the exact image and caption, plus photo-finished vs original Look 15. Nothing posted or spent. Command HQ: Quality Desk re-checked that revised caption and passed it for private preview. New Bot status file is still missing, so it stays marked as needing attention with the run count unconfirmed. The bid log now has a Fri Dec 25 ~8:45 AM CT entry: no new relevant open bids. It notes Dec 24 scan artifacts exist but no Dec 24 check-log line was written. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters (OK Post O v1 and photo-finished vs original Look 15; app update for the private preview; in Shopify; which brand 'My Store' is for); Listings & Marketing (review the multi-page Bielik & Co preview); Trend Scout (Etsy connection and product decisions); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot.",
       "waitingOnYou": [],
-      "runsCompleted": 118,
+      "runsCompleted": 119,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-11T08:14:47-06:00",
       "notes": "",
-      "updatedAt": "2026-12-25T08:15:16-06:00",
+      "updatedAt": "2026-12-25T19:14:03-06:00",
       "avatar": {
         "hat": "crown",
         "head": "#c8d3f5",
@@ -388,7 +389,6 @@
       "lastRun": "Dec 25 after-close brief (markets closed; Thursday noon CT close): Jabil stays a Buy. Sterling moves back to Buy after its pullback. This run also called Reddit, Seagate and Victory Capital Buys; Reddit and Seagate move to Hold because the price rose to near my targets, and Victory Capital is a Hold because next year's EPS growth is only 11%. American Public Education is a Hold. Super Micro stays a Hold despite this run's Sell. KB Home stays a Sell.",
       "lastRunAt": "2026-12-25T18:48:00-06:00",
       "runTimes": [
-        "2026-12-11T08:14:44-06:00",
         "2026-12-11T18:55:18-06:00",
         "2026-12-14T08:20:00-06:00",
         "2026-12-14T19:05:00-06:00",
@@ -418,7 +418,7 @@
       "waitingOnYou": [],
       "runsCompleted": 110,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-11T08:14:44-06:00",
+      "firstSeenAt": "2026-12-11T18:55:18-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
       "updatedAt": "2026-12-25T18:48:00-06:00",
       "avatar": {
@@ -1733,10 +1733,10 @@
       "schedule": "Weekdays at 7:50 AM CT",
       "routines": "Tulsa landscaping bid watch (Weekdays at 7:50 AM CT)",
       "slots": [],
-      "lastRun": "Wed Dec 23, ~7:30 AM CT: Bid log entry: no new relevant open bids. No status file was written, so the run count stays unconfirmed.",
+      "lastRun": "Fri Dec 25, ~8:45 AM CT: Bid log entry: no new relevant open bids. No status file was written, so the run count stays unconfirmed.",
       "runTimes": [],
       "nextRun": "Mon Dec 28, 7:50 AM CT",
-      "latestFinding": "Needs attention: status file is still missing as of the Fri Dec 25 morning refresh. The bid log has no Thu Dec 24 or Fri Dec 25 entry; its latest entry is still Wed Dec 23 ~7:30 AM CT (no new relevant open bids). Scan files for Dec 24 are in scan-1224, and scan files for this morning are in scan-1225 (updated around 7:58–8:06 AM CT), but no completed result was recorded in the status file or bid log, so the Dec 24 and Dec 25 outcomes and the run count stay unconfirmed. Watch items from the Dec 23 entry, unchanged and not reported: City of Tulsa/Nabholz PR 25-16 Bid Package 1, Tulsa Zoo Demo West Entry (still demolition only); TMUA ES-2027-SOM1 landscape/restoration scope unconfirmed; Osage Casino Sand Springs Expansion Phase 1 has no landscape package listed. Already-reported River Parks Landscape Maintenance (COL-TUL-109458) notice unchanged, due 1/12/2027 9:00 AM CT.",
+      "latestFinding": "Needs attention: status file is still missing as of the Fri Dec 25 evening refresh. The bid log now has a Fri Dec 25 ~8:45 AM CT entry: no new relevant open bids. It says Dec 24 scan artifacts exist but no Dec 24 check-log line was written. The run count stays unconfirmed because no status file was written. Watch items unchanged and not reported: City of Tulsa/Nabholz PR 25-16 Tulsa Zoo Demo West Entry (still demolition only); TMUA ES-2027-SOM1 landscape/restoration scope still unconfirmed; Osage Casino Sand Springs Expansion Phase 1 has no landscape package listed. No email sent.",
       "waitingOnYou": [],
       "runsCompleted": 0,
       "created": "2026-11-23",
@@ -2033,6 +2033,12 @@
   ],
   "feed": [
     {
+      "bot": "chief-of-staff",
+      "at": "2026-12-25T19:14:03-06:00",
+      "text": "Evening command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file, but the bid log has a Fri Dec 25 entry.",
+      "finding": "Evening refresh Fri Dec 25 (since the Fri Dec 25 morning refresh): Stock Investing: Fundamentals after-close brief (6:48 PM CT; markets closed, prices are Thursday's noon CT close): Jabil stays a Buy. Sterling moves back to Buy after its pullback. This run also called Reddit, Seagate and Victory Capital Buys; Reddit and Seagate move to Hold, and Victory Capital is a Hold. American Public Education is a Hold. Super Micro stays a Hold. KB Home stays a Sell. Technical after-close check (3:45 PM CT): US markets closed Dec 25 for Christmas, so no new stock session. Crypto checked; no alert sent. Portfolio News 6:35 PM CT check: no new big portfolio news; no alert sent. US markets closed for Christmas. Fairway Daughters: Dec 25 daily draft left Post O waiting on Dennis and rewrote the stale Christmas Eve opener to evergreen 'Winter layers: blush on green.' Quality Desk passed the revised caption at 9:20 AM CT for private preview. Waiting on Dennis's OK for the exact image and caption, plus photo-finished vs original Look 15. Nothing posted or spent. Command HQ: Quality Desk re-checked that revised caption and passed it for private preview. New Bot status file is still missing, so it stays marked as needing attention with the run count unconfirmed. The bid log now has a Fri Dec 25 ~8:45 AM CT entry: no new relevant open bids. It notes Dec 24 scan artifacts exist but no Dec 24 check-log line was written. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters (OK Post O v1 and photo-finished vs original Look 15; app update for the private preview; in Shopify; which brand 'My Store' is for); Listings & Marketing (review the multi-page Bielik & Co preview); Trend Scout (Etsy connection and product decisions); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot."
+    },
+    {
       "bot": "fundamentals-analyst",
       "at": "2026-12-25T18:48:00-06:00",
       "text": "Dec 25 Christmas Day after-close fundamentals brief (US markets closed; prices from Thu Dec 24 noon CT close). Screened Russell 3000 GARP universe: 5 Buys (STRL, RDDT, STX, VCTR, JBL), 1 Hold on insider buying (APEI), and 2 Red-Flag Sells (SMCI, KBH).",
@@ -2115,21 +2121,15 @@
       "at": "2026-12-25T09:36:58-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "quality-desk",
-      "at": "2026-12-25T09:20:02-06:00",
-      "text": "Re-checked a revised social caption; passed for private preview.",
-      "finding": "Caption update passed; owner approval still required before posting."
     }
   ],
   "briefing": {
     "lines": [
-      "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Kevin · Chief of Staff · Command center refresh, today 7:10 PM CT",
-      "Latest: Tim · Fundamentals Analyst: Dec 25 Christmas Day after-close fundamentals brief (US markets closed; prices from…"
+      "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
+      "Next run: Kevin · Chief of Staff · Japan trip bots quality check, tomorrow 7:00 AM CT",
+      "Latest: Kevin · Chief of Staff: Evening command center refresh: synced 42 bots across 16 zones, built and published…"
     ],
-    "at": "2026-12-25T18:51:14-06:00"
+    "at": "2026-12-25T19:14:06-06:00"
   },
-  "generatedAt": "2026-12-25T18:51:14-06:00"
+  "generatedAt": "2026-12-25T19:14:06-06:00"
 }
