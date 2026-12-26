@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T17:43:50-06:00",
+  "updatedAt": "2026-12-25T18:42:50-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -561,9 +561,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-25T17:43:50-06:00",
+      "lastRunAt": "2026-12-25T18:42:49-06:00",
       "runTimes": [
-        "2026-12-23T12:45:52-06:00",
         "2026-12-23T13:44:16-06:00",
         "2026-12-23T14:43:39-06:00",
         "2026-12-23T15:36:12-06:00",
@@ -592,17 +591,18 @@
         "2026-12-25T14:36:47-06:00",
         "2026-12-25T15:42:47-06:00",
         "2026-12-25T16:41:17-06:00",
-        "2026-12-25T17:43:50-06:00"
+        "2026-12-25T17:43:50-06:00",
+        "2026-12-25T18:42:49-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-25T18:35:00-06:00",
+      "nextRunAt": "2026-12-28T07:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 696,
+      "runsCompleted": 697,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-11T07:39:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-25T17:43:50-06:00",
+      "updatedAt": "2026-12-25T18:42:49-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -1523,7 +1523,6 @@
       "lastRun": "Friday Christmas Day brief Dec 25 (US markets closed; resumes Mon Dec 28). Thu Dec 24 shortened session closed strong (Dow +0.86% to 50,538.62, S&P +0.71% to 7,431.10, Nasdaq +0.63% to 25,187.15) for a 2nd straight winning week on US-China 6-month truce extension & Santa rally kickoff. Holiday Reddit volume cooled sharply (SPY #1 158m, NVDA #2 105m, MU #3 83m, QQQ #4 65m). Rolling 30-day leaders remain AI/semis, memory supercycle vs China chip curbs, SpaceX/space, and year-end index rebalancing (VOO/VTI).",
       "lastRunAt": "2026-12-25T07:30:00-06:00",
       "runTimes": [
-        "2026-12-11T07:30:00-06:00",
         "2026-12-13T07:30:00-06:00",
         "2026-12-14T07:30:00-06:00",
         "2026-12-15T07:30:00-06:00",
@@ -1543,7 +1542,7 @@
       "waitingOnYou": [],
       "runsCompleted": 50,
       "created": "2026-10-29",
-      "firstSeenAt": "2026-12-11T07:30:00-06:00",
+      "firstSeenAt": "2026-12-13T07:30:00-06:00",
       "notes": "Rolling 30-day lookback. Skip Saturday.",
       "updatedAt": "2026-12-25T07:28:04.786000-06:00",
       "avatar": {
@@ -2035,6 +2034,12 @@
   "feed": [
     {
       "bot": "portfolio-news",
+      "at": "2026-12-25T18:42:49-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2026-12-25T17:43:50-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
@@ -2116,21 +2121,15 @@
       "at": "2026-12-25T08:37:29-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "chief-of-staff",
-      "at": "2026-12-25T08:15:16-06:00",
-      "text": "Morning command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
-      "finding": "Morning refresh Fri Dec 25 (since the Thu Dec 24 evening refresh): Stock Investing: Technical pre-market scan (7:48 AM CT) of the Dec 24 half-day close, with US markets closed Dec 25: 680 liquid scanned, 276 buy hits, 1 strong sell warning (ROST). SPY closed Dec 24 at 740.23 (+0.8%), above its 50-day and 200-day. Fundamentals Christmas Day trending heads-up (8:08 AM CT): this run called Nvidia and Micron Buys; both stay Holds on standing targets. AMD, Energy Transfer, Venture Global, Hecla and KLA are Holds. Tesla, Moderna and Agility Robotics are Sells. No Buys this morning on standing targets. Portfolio News 7:35 AM CT check: no new big portfolio news; no alert sent. US markets closed for Christmas. Investing Buzz Friday Christmas Day brief (7:30 AM CT): Thu Dec 24 shortened session closed strong for a 2nd straight winning week; holiday Reddit volume cooled, with a quantum-computing cluster and spikes in XRX, IREN and RKLB. Real Estate: VA Deal Scout 3-day check (7:45 AM CT) added 5 VA-assumable rows (4 TX, 1 OK) and logged 1 price cut on a tracked OK listing (977 rows tracked). Command HQ: New Bot status file is still missing, and the bid log has no Thu Dec 24 or Fri Dec 25 entry, so it stays marked as needing attention with the run count unconfirmed. Scan files from this morning are in scan-1225, but no completed result was recorded. No new teammates (unnamed agent e4236200 still has no description). No other zone posted a new status since the evening refresh. Still waiting on Dennis: Fairway Daughters (OK Post O v1 and photo-finished vs original Look 15; the Christmas Eve opener must change if it did not post Dec 24; app update for the private preview; in Shopify; which brand 'My Store' is for); Listings & Marketing (review the multi-page Bielik & Co preview); Trend Scout (Etsy connection and product decisions); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
-      "Next run: Kevin · Chief of Staff · Fairway Daughters daily check, today 6:00 PM CT",
+      "Next run: Kevin · Chief of Staff · Command center refresh, today 7:10 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-25T17:43:50-06:00"
+    "at": "2026-12-25T18:42:50-06:00"
   },
-  "generatedAt": "2026-12-25T17:43:50-06:00"
+  "generatedAt": "2026-12-25T18:42:50-06:00"
 }
