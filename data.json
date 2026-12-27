@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:57:30-06:00",
+  "updatedAt": "2026-12-27T07:30:51-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -966,7 +966,6 @@
       "lastRun": "Working on brand designs",
       "lastRunAt": "2026-12-26T09:19:31-06:00",
       "runTimes": [
-        "2026-12-11T09:25:07-06:00",
         "2026-12-12T09:24:00-06:00",
         "2026-12-14T09:20:00-06:00",
         "2026-12-14T10:21:04.429873-06:00",
@@ -995,7 +994,7 @@
       "waitingSince": "2026-11-12T20:08:31.768959-06:00",
       "runsCompleted": 88,
       "created": "2026-10-07",
-      "firstSeenAt": "2026-12-11T09:25:07-06:00",
+      "firstSeenAt": "2026-12-12T09:24:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-26T09:19:31-06:00",
       "avatar": {
@@ -1521,8 +1520,8 @@
           ]
         }
       ],
-      "lastRun": "Friday Christmas Day brief Dec 25 (US markets closed; resumes Mon Dec 28). Thu Dec 24 shortened session closed strong (Dow +0.86% to 50,538.62, S&P +0.71% to 7,431.10, Nasdaq +0.63% to 25,187.15) for a 2nd straight winning week on US-China 6-month truce extension & Santa rally kickoff. Holiday Reddit volume cooled sharply (SPY #1 158m, NVDA #2 105m, MU #3 83m, QQQ #4 65m). Rolling 30-day leaders remain AI/semis, memory supercycle vs China chip curbs, SpaceX/space, and year-end index rebalancing (VOO/VTI).",
-      "lastRunAt": "2026-12-25T07:30:00-06:00",
+      "lastRun": "Sunday brief Dec 27 (markets reopen Mon Dec 28 for 4 sessions; closed Fri Jan 1). Christmas week: S&P +1.78% to 7,430.93, Dow +1.95% to 50,539, Nasdaq +1.20%, but SOX -4.43% after Congress passed tighter AI-chip export limits to China (Trump says he'll sign; unsigned as of Sun AM). Weekend catalysts: Iran's unverified claim that 4 tankers hit mines near Hormuz, and FOMC minutes Wed Dec 30. Reddit weekend volume was very low (NVDA #1 28 mentions, VOO 26, SPY 26).",
+      "lastRunAt": "2026-12-27T07:30:00-06:00",
       "runTimes": [
         "2026-12-13T07:30:00-06:00",
         "2026-12-14T07:30:00-06:00",
@@ -1535,17 +1534,18 @@
         "2026-12-22T07:33:00-06:00",
         "2026-12-23T07:33:00-06:00",
         "2026-12-24T07:33:00-06:00",
-        "2026-12-25T07:30:00-06:00"
+        "2026-12-25T07:30:00-06:00",
+        "2026-12-27T07:30:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-27T07:30:00-06:00",
-      "latestFinding": "Unusual Reddit spikes vs Thu: Quantum computing cluster swept r/stocks (#1 IBM, #2 IONQ #561->#23 overall, #3 QBTS, #4 INFQ, #7 RGTI) on a viral retail valuation debate thread; XRX surged back #35->#11 (6->22m, 226↑) after doubling (+127-137% in 6 sessions) on AI-cyberattack paper-record buzz despite debt; IREN jumped #69->#17 (4->13m) after an 8.85% Christmas Eve bounce; RKLB spiked #568->#20 (1->12m) alongside ASTS (#33->#22) on backlog vs Neutron-delay chatter. AMZN (#5->#25) & USAR (#16->#107) cooled off.",
+      "nextRunAt": "2026-12-28T07:30:00-06:00",
+      "latestFinding": "Unusual Reddit spike: SGOV jumped from #34 to #4 (4->24 mentions; #1 on r/stocks) on 'T-bills beat NVDA/BTC/gold in 2026' and year-end cash-parking talk. Year-end rebalancing crowd also rose: VT #29->#6, SCHD #27->#9, GLD #317->#14. WSB was quiet: SPY/NVDA/AMD/QQQ, plus a TSLA thread with 191 upvotes. AGI/EU/MD/CD tickers are probably word collisions, not real stock chatter. MU dropped from #3 to #22 as chip chatter cooled.",
       "waitingOnYou": [],
-      "runsCompleted": 50,
+      "runsCompleted": 51,
       "created": "2026-10-29",
       "firstSeenAt": "2026-12-13T07:30:00-06:00",
       "notes": "Rolling 30-day lookback. Skip Saturday.",
-      "updatedAt": "2026-12-25T07:28:04.786000-06:00",
+      "updatedAt": "2026-12-27T07:30:50.884000-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#d4f5e8",
@@ -2034,6 +2034,12 @@
   ],
   "feed": [
     {
+      "bot": "investing-buzz",
+      "at": "2026-12-27T07:30:00-06:00",
+      "text": "Sunday brief Dec 27 (markets reopen Mon Dec 28 for 4 sessions; closed Fri Jan 1). Christmas week: S&P +1.78% to 7,430.93, Dow +1.95% to 50,539, Nasdaq +1.20%, but SOX -4.43% after Congress passed tighter AI-chip export limits to China (Trump says he'll sign; unsigned as of Sun AM). Weekend catalysts: Iran's unverified claim that 4 tankers hit mines near Hormuz, and FOMC minutes Wed Dec 30. Reddit weekend volume was very low (NVDA #1 28 mentions, VOO 26, SPY 26).",
+      "finding": "Unusual Reddit spike: SGOV jumped from #34 to #4 (4->24 mentions; #1 on r/stocks) on 'T-bills beat NVDA/BTC/gold in 2026' and year-end cash-parking talk. Year-end rebalancing crowd also rose: VT #29->#6, SCHD #27->#9, GLD #317->#14. WSB was quiet: SPY/NVDA/AMD/QQQ, plus a TSLA thread with 191 upvotes. AGI/EU/MD/CD tickers are probably word collisions, not real stock chatter. MU dropped from #3 to #22 as chip chatter cooled."
+    },
+    {
       "bot": "ai-guide",
       "at": "2026-12-26T12:57:29-06:00",
       "text": "Sent a safety alert",
@@ -2116,21 +2122,15 @@
       "at": "2026-12-25T12:40:18-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-25T11:38:07-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
-      "Next run: Kevin · Chief of Staff · Fairway Daughters daily check, today 6:00 PM CT",
-      "Latest: John · AI Guide: Sent a safety alert"
+      "Next run: John · AI Guide · Scam watch, today 12:50 PM CT",
+      "Latest: Norbert · Investing Buzz: Sunday brief Dec 27 (markets reopen Mon Dec 28 for 4 sessions; closed Fri Jan 1).…"
     ],
-    "at": "2026-12-26T12:57:30-06:00"
+    "at": "2026-12-27T07:30:51-06:00"
   },
-  "generatedAt": "2026-12-26T12:57:30-06:00"
+  "generatedAt": "2026-12-27T07:30:51-06:00"
 }
