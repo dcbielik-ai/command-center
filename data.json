@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T13:38:16-06:00",
+  "updatedAt": "2026-12-28T14:46:59-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -560,9 +560,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-28T13:38:00-06:00",
+      "lastRunAt": "2026-12-28T14:47:00-06:00",
       "runTimes": [
-        "2026-12-24T08:39:05-06:00",
         "2026-12-24T09:42:17-06:00",
         "2026-12-24T10:37:46-06:00",
         "2026-12-24T11:46:38-06:00",
@@ -591,17 +590,18 @@
         "2026-12-28T10:45:09-06:00",
         "2026-12-28T11:44:36-06:00",
         "2026-12-28T12:43:00-06:00",
-        "2026-12-28T13:38:00-06:00"
+        "2026-12-28T13:38:00-06:00",
+        "2026-12-28T14:47:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-28T14:35:00-06:00",
+      "nextRunAt": "2026-12-28T15:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 704,
+      "runsCompleted": 705,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-14T07:45:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-28T13:38:00-06:00",
+      "updatedAt": "2026-12-28T14:47:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -1525,7 +1525,6 @@
       "lastRun": "Mon Dec 28 brief (final 4 sessions of 2026). Futures lower premarket: Nasdaq-100 about -0.9% to -1%, S&P about -0.5%, Dow about -0.3%. Drivers: a US military strike on Cuba Monday morning, and Trump saying Sunday he won't sign the AI-chip export bill but will let it become law (effective Jan 1; blocks Blackwell sales to China). NVDA was about -3% premarket. FOMC minutes are due Wed Dec 30.",
       "lastRunAt": "2026-12-28T07:30:00-06:00",
       "runTimes": [
-        "2026-12-14T07:30:00-06:00",
         "2026-12-15T07:30:00-06:00",
         "2026-12-16T07:30:00-06:00",
         "2026-12-17T07:30:00-06:00",
@@ -1545,7 +1544,7 @@
       "waitingOnYou": [],
       "runsCompleted": 52,
       "created": "2026-10-29",
-      "firstSeenAt": "2026-12-14T07:30:00-06:00",
+      "firstSeenAt": "2026-12-15T07:30:00-06:00",
       "notes": "Rolling 30-day lookback. Skip Saturday.",
       "updatedAt": "2026-12-28T07:29:37.338000-06:00",
       "avatar": {
@@ -2036,6 +2035,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-28T14:47:00-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "va-deal-scout",
       "at": "2026-12-28T14:13:38-06:00",
       "text": "Added 91 new deals; 1068 deals tracked across TX and OK",
@@ -2118,21 +2123,15 @@
       "at": "2026-12-28T08:20:00-06:00",
       "text": "Dec 28 morning trending heads-up: chip names trending lower premarket on the export-control law and OpenAI target reports. This run called Nvidia and Micron Buys; both stay Holds on standing targets. Sandisk, Super Micro, AMD and Arista are Holds.",
       "finding": "NVDA $141.83 (Dec 24 close), standing target $183, +29%, Hold. MU $760.19, standing range $811–901, +7–19%, Hold. SNDK $87.46, conservative target $99, +13%, Hold."
-    },
-    {
-      "bot": "chief-of-staff",
-      "at": "2026-12-28T08:14:34-06:00",
-      "text": "Morning command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file.",
-      "finding": "Morning refresh Mon Dec 28 (since the Fri Dec 25 evening refresh): Stock Investing: Investing Buzz Sunday Dec 27 brief and Monday Dec 28 brief (7:30 AM CT). Monday futures were lower premarket; drivers named were a US military strike on Cuba and Trump saying he won't sign the AI-chip export bill but will let it become law. Fundamentals Monday morning trending heads-up: chip names trending lower premarket; Nvidia and Micron stay Holds on standing targets, and Sandisk, Super Micro, AMD and Arista are Holds. Technical pre-market scan (7:44 AM CT): stocks still on Thursday's Dec 24 close; 265 buy hits; ROST remains the only strong sell. Portfolio News 7:35 AM CT check: no new big portfolio news since Friday evening; no alert sent. Real Estate: VA Deal Scout Monday 3-day check (8:13 AM CT) added 91 VA-assumable rows and logged 57 price changes (1068 rows tracked). Monday Dec 28 briefing covered the chip export controls bill becoming law without Trump's signature, the NY RAISE Act taking effect Jan 1, and the FaceStealer scam. Fairway Daughters: Dec 26 daily draft left Post O waiting with no reminder; Dec 27 sent one reminder. Still waiting on Dennis's OK for the exact image and caption, plus photo-finished vs original Look 15. Nothing posted or spent. Monday's 9 AM draft had not run yet at this refresh. Command HQ: New Bot status file is still missing. Dec 28 scan files exist, but the bid log has no Dec 28 line, so it stays marked as needing attention with the run count unconfirmed. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters (OK Post O v1 and photo-finished vs original Look 15; app update for the private preview; in Shopify; which brand 'My Store' is for); Listings & Marketing (review the multi-page Bielik & Co preview); Trend Scout (Etsy connection and product decisions); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot."
     }
   ],
   "briefing": {
     "lines": [
       "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 2:35 PM CT",
-      "Latest: Jerry · VA Deal Scout: Added 91 new deals; 1068 deals tracked across TX and OK"
+      "Next run: Phil · Portfolio News · News check, today 3:35 PM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-28T13:38:16-06:00"
+    "at": "2026-12-28T14:46:59-06:00"
   },
-  "generatedAt": "2026-12-28T13:38:16-06:00"
+  "generatedAt": "2026-12-28T14:46:59-06:00"
 }
