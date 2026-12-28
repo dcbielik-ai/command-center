@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T15:43:26-06:00",
+  "updatedAt": "2026-12-28T15:44:54-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -467,10 +467,9 @@
           ]
         }
       ],
-      "lastRun": "Pre-market scan for Monday: stocks still on Thursday's Dec 24 close after the Christmas holiday; crypto through Sunday Dec 27. 265 buy hits. ROST remains the only strong sell.",
-      "lastRunAt": "2026-12-28T07:44:00-06:00",
+      "lastRun": "After-close scan for Monday Dec 28: indexes barely moved on light volume. ABNB, from this morning's list, closed below its 20-day support. ROST remains the only strong sell.",
+      "lastRunAt": "2026-12-28T15:48:00-06:00",
       "runTimes": [
-        "2026-12-14T07:50:00-06:00",
         "2026-12-14T15:50:00-06:00",
         "2026-12-15T07:50:00-06:00",
         "2026-12-15T15:50:00-06:00",
@@ -490,17 +489,18 @@
         "2026-12-24T15:47:17-06:00",
         "2026-12-25T07:48:19-06:00",
         "2026-12-25T15:45:29-06:00",
-        "2026-12-28T07:44:00-06:00"
+        "2026-12-28T07:44:00-06:00",
+        "2026-12-28T15:48:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-28T15:38:00-06:00",
-      "latestFinding": "S&P futures were down 0.6% around 7:30 AM CT and the VIX was 17.06, up from 14.82 on Dec 24. SPY's last close is 740.23, just above its 50-day (738.61) and 200-day (737.04). ETH fell off the buy list after the weekend (Sunday close 1,577.55).",
+      "nextRunAt": "2026-12-29T07:38:00-06:00",
+      "latestFinding": "SPY fell 0.2% to 738.58 on 0.7x volume, still just above its 50-day (737.95) and 200-day (737.40). ABNB fell 1.2% to 182.44 on 0.4x volume and closed below its 20-day (183.91). RACE (413.94) and SOLV (89.23) closed back under their breakout levels.",
       "waitingOnYou": [],
-      "runsCompleted": 118,
+      "runsCompleted": 119,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-14T07:50:00-06:00",
+      "firstSeenAt": "2026-12-14T15:50:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-28T07:44:00-06:00",
+      "updatedAt": "2026-12-28T15:48:00-06:00",
       "avatar": {
         "hat": "antenna",
         "head": "#bfe9ff",
@@ -2035,6 +2035,12 @@
   ],
   "feed": [
     {
+      "bot": "technical-analyst",
+      "at": "2026-12-28T15:48:00-06:00",
+      "text": "After-close scan for Monday Dec 28: indexes barely moved on light volume. ABNB, from this morning's list, closed below its 20-day support. ROST remains the only strong sell.",
+      "finding": "SPY fell 0.2% to 738.58 on 0.7x volume, still just above its 50-day (737.95) and 200-day (737.40). ABNB fell 1.2% to 182.44 on 0.4x volume and closed below its 20-day (183.91). RACE (413.94) and SOLV (89.23) closed back under their breakout levels."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-28T15:43:16-06:00",
       "text": "Completed a news check",
@@ -2117,21 +2123,15 @@
       "at": "2026-12-28T08:35:32-06:00",
       "text": "Completed a run",
       "finding": "Details stay private until launch"
-    },
-    {
-      "bot": "fundamentals-analyst",
-      "at": "2026-12-28T08:20:00-06:00",
-      "text": "Dec 28 morning trending heads-up: chip names (NVDA, MU, SNDK, AMD) trending lower in premarket on the chip export-control law news; NVDA and MU are Buys, SNDK, SMCI, AMD and ANET are Holds; USAR, CRWV and NBIS are hype without the fundamentals.",
-      "finding": "NVDA $141.83 (Dec 24 close), fwd P/E 9.8, target $188 (+33%), Buy. MU $760.19, target $901 (+19%), Buy. SNDK $87.46, target $113 (+29%) but share count up 7.6%, Hold."
     }
   ],
   "briefing": {
     "lines": [
       "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
       "Next run: Phil · Portfolio News · News check, today 4:35 PM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Latest: Mark · Technical Analyst: After-close scan for Monday Dec 28: indexes barely moved on light volume. ABNB, from…"
     ],
-    "at": "2026-12-28T15:43:26-06:00"
+    "at": "2026-12-28T15:44:54-06:00"
   },
-  "generatedAt": "2026-12-28T15:43:26-06:00"
+  "generatedAt": "2026-12-28T15:44:54-06:00"
 }
