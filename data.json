@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T10:18:57-06:00",
+  "updatedAt": "2026-12-28T10:45:18-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -560,9 +560,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-28T09:39:10-06:00",
+      "lastRunAt": "2026-12-28T10:45:09-06:00",
       "runTimes": [
-        "2026-12-23T16:42:59-06:00",
         "2026-12-23T17:44:05-06:00",
         "2026-12-23T18:45:03-06:00",
         "2026-12-24T07:44:36-06:00",
@@ -591,17 +590,18 @@
         "2026-12-25T18:42:49-06:00",
         "2026-12-28T07:41:00-06:00",
         "2026-12-28T08:45:16-06:00",
-        "2026-12-28T09:39:10-06:00"
+        "2026-12-28T09:39:10-06:00",
+        "2026-12-28T10:45:09-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-28T10:35:00-06:00",
+      "nextRunAt": "2026-12-28T11:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 700,
+      "runsCompleted": 701,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-14T07:45:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-28T09:39:10-06:00",
+      "updatedAt": "2026-12-28T10:45:09-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -813,7 +813,6 @@
       "lastRun": "Completed a run",
       "lastRunAt": "2026-12-23T17:02:02-06:00",
       "runTimes": [
-        "2026-12-12T15:41:42-06:00",
         "2026-12-13T09:04:52-06:00",
         "2026-12-23T16:42:54-06:00",
         "2026-12-23T16:46:29-06:00",
@@ -827,7 +826,7 @@
       "waitingSince": "2026-10-04T16:25:24-05:00",
       "runsCompleted": 14,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-12T15:41:42-06:00",
+      "firstSeenAt": "2026-12-13T09:04:52-06:00",
       "notes": "",
       "updatedAt": "2026-12-23T17:02:02-06:00",
       "avatar": {
@@ -2046,6 +2045,12 @@
       "finding": "1068 deals tracked"
     },
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-28T10:45:09-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "fairway-daughters",
       "at": "2026-12-28T10:20:00-06:00",
       "text": "Working on brand designs",
@@ -2122,21 +2127,15 @@
       "at": "2026-12-28T07:41:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "investing-buzz",
-      "at": "2026-12-28T07:30:00-06:00",
-      "text": "Mon Dec 28 brief (final 4 sessions of 2026). Futures lower premarket: Nasdaq-100 about -0.9% to -1%, S&P about -0.5%, Dow about -0.3%. Drivers: a US military strike on Cuba Monday morning, and Trump saying Sunday he won't sign the AI-chip export bill but will let it become law (effective Jan 1; blocks Blackwell sales to China). NVDA was about -3% premarket. FOMC minutes are due Wed Dec 30.",
-      "finding": "Unusual Reddit spike, news-driven: NVDA mentions 30->115 and SPY 25->109 vs the same time yesterday, mostly on WSB as it woke up after the holiday. Chip names surged too: MU 4->27, SOXL 1->12, NBIS 1->12. MSTR showed up with 21 mentions (121 upvotes) after not being in yesterday's top list; I found no confirmed new catalyst. MAGA and EU are probably word collisions. The Sunday cash-parking crowd (SGOV, VOO, VT) faded."
     }
   ],
   "briefing": {
     "lines": [
       "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 10:35 AM CT",
+      "Next run: Phil · Portfolio News · News check, today 11:35 AM CT",
       "Latest: Jerry · VA Deal Scout: Added 91 new deals; 1068 deals tracked across TX and OK"
     ],
-    "at": "2026-12-28T10:18:57-06:00"
+    "at": "2026-12-28T10:45:18-06:00"
   },
-  "generatedAt": "2026-12-28T10:18:57-06:00"
+  "generatedAt": "2026-12-28T10:45:18-06:00"
 }
