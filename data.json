@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T15:44:54-06:00",
+  "updatedAt": "2026-12-28T15:45:09-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -468,7 +468,7 @@
         }
       ],
       "lastRun": "After-close scan for Monday Dec 28: indexes barely moved on light volume. ABNB, from this morning's list, closed below its 20-day support. ROST remains the only strong sell.",
-      "lastRunAt": "2026-12-28T15:48:00-06:00",
+      "lastRunAt": "2026-12-28T15:45:00-06:00",
       "runTimes": [
         "2026-12-14T15:50:00-06:00",
         "2026-12-15T07:50:00-06:00",
@@ -490,6 +490,7 @@
         "2026-12-25T07:48:19-06:00",
         "2026-12-25T15:45:29-06:00",
         "2026-12-28T07:44:00-06:00",
+        "2026-12-28T15:45:00-06:00",
         "2026-12-28T15:48:00-06:00"
       ],
       "nextRun": "",
@@ -500,7 +501,7 @@
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-14T15:50:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-28T15:48:00-06:00",
+      "updatedAt": "2026-12-28T15:45:00-06:00",
       "avatar": {
         "hat": "antenna",
         "head": "#bfe9ff",
@@ -876,7 +877,6 @@
       "lastRun": "Sent a safety alert",
       "lastRunAt": "2026-12-28T13:02:00-06:00",
       "runTimes": [
-        "2026-12-14T08:05:00-06:00",
         "2026-12-14T12:55:00-06:00",
         "2026-12-15T12:58:00-06:00",
         "2026-12-16T12:58:00-06:00",
@@ -903,7 +903,7 @@
       "waitingOnYou": [],
       "runsCompleted": 106,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-14T08:05:00-06:00",
+      "firstSeenAt": "2026-12-14T12:55:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-28T13:02:00-06:00",
       "avatar": {
@@ -2041,6 +2041,12 @@
       "finding": "SPY fell 0.2% to 738.58 on 0.7x volume, still just above its 50-day (737.95) and 200-day (737.40). ABNB fell 1.2% to 182.44 on 0.4x volume and closed below its 20-day (183.91). RACE (413.94) and SOLV (89.23) closed back under their breakout levels."
     },
     {
+      "bot": "technical-analyst",
+      "at": "2026-12-28T15:45:00-06:00",
+      "text": "After-close scan for Monday Dec 28: indexes barely moved on light volume. ABNB, from this morning's list, closed below its 20-day support. ROST remains the only strong sell.",
+      "finding": "SPY fell 0.2% to 738.58 on 0.7x volume, still just above its 50-day (737.95) and 200-day (737.40). ABNB fell 1.2% to 182.44 on 0.4x volume and closed below its 20-day (183.91). RACE (413.94) and SOLV (89.23) closed back under their breakout levels."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-28T15:43:16-06:00",
       "text": "Completed a news check",
@@ -2117,12 +2123,6 @@
       "at": "2026-12-28T08:45:16-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "trend-scout",
-      "at": "2026-12-28T08:35:32-06:00",
-      "text": "Completed a run",
-      "finding": "Details stay private until launch"
     }
   ],
   "briefing": {
@@ -2131,7 +2131,7 @@
       "Next run: Phil · Portfolio News · News check, today 4:35 PM CT",
       "Latest: Mark · Technical Analyst: After-close scan for Monday Dec 28: indexes barely moved on light volume. ABNB, from…"
     ],
-    "at": "2026-12-28T15:44:54-06:00"
+    "at": "2026-12-28T15:45:09-06:00"
   },
-  "generatedAt": "2026-12-28T15:44:54-06:00"
+  "generatedAt": "2026-12-28T15:45:09-06:00"
 }
