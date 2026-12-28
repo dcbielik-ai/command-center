@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:14:36-06:00",
+  "updatedAt": "2026-12-28T08:35:16-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -601,7 +601,7 @@
       "waitingOnYou": [],
       "runsCompleted": 698,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-11T18:36:00-06:00",
+      "firstSeenAt": "2026-12-14T07:45:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-28T07:41:00-06:00",
       "avatar": {
@@ -740,23 +740,24 @@
       "routines": "Set up",
       "slots": [],
       "lastRun": "Completed a run",
-      "lastRunAt": "2026-12-21T08:38:47-06:00",
+      "lastRunAt": "2026-12-28T08:55:00-06:00",
       "runTimes": [
         "2026-12-14T08:38:59-06:00",
-        "2026-12-21T08:38:47-06:00"
+        "2026-12-21T08:38:47-06:00",
+        "2026-12-28T08:55:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-28T08:31:00-06:00",
+      "nextRunAt": "2027-01-04T08:31:00-06:00",
       "latestFinding": "Details stay private until launch",
       "waitingOnYou": [
-        "Needs your approval"
+        "Needs a decision from you"
       ],
       "waitingSince": "2026-10-12T09:06:54-05:00",
-      "runsCompleted": 14,
+      "runsCompleted": 15,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-14T08:38:59-06:00",
       "notes": "",
-      "updatedAt": "2026-12-21T08:38:47-06:00",
+      "updatedAt": "2026-12-28T08:55:00-06:00",
       "avatar": {
         "hat": "beanie",
         "head": "#ffe0f0",
@@ -1975,7 +1976,7 @@
     },
     {
       "bot": "trend-scout",
-      "text": "Needs your approval",
+      "text": "Needs a decision from you",
       "since": "2026-10-12T09:06:54-05:00"
     },
     {
@@ -2045,6 +2046,12 @@
       "at": "2026-12-28T14:13:38-06:00",
       "text": "Added 91 new deals; 1068 deals tracked across TX and OK",
       "finding": "1068 deals tracked"
+    },
+    {
+      "bot": "trend-scout",
+      "at": "2026-12-28T08:55:00-06:00",
+      "text": "Completed a run",
+      "finding": "Details stay private until launch"
     },
     {
       "bot": "fundamentals-analyst",
@@ -2123,21 +2130,15 @@
       "at": "2026-12-26T09:19:31-06:00",
       "text": "Working on brand designs",
       "finding": "Details stay private until launch"
-    },
-    {
-      "bot": "chief-of-staff",
-      "at": "2026-12-25T19:14:03-06:00",
-      "text": "Evening command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file, but the bid log has a Fri Dec 25 entry.",
-      "finding": "Evening refresh Fri Dec 25 (since the Fri Dec 25 morning refresh): Stock Investing: Fundamentals after-close brief (6:48 PM CT; markets closed, prices are Thursday's noon CT close): Jabil stays a Buy. Sterling moves back to Buy after its pullback. This run also called Reddit, Seagate and Victory Capital Buys; Reddit and Seagate move to Hold, and Victory Capital is a Hold. American Public Education is a Hold. Super Micro stays a Hold. KB Home stays a Sell. Technical after-close check (3:45 PM CT): US markets closed Dec 25 for Christmas, so no new stock session. Crypto checked; no alert sent. Portfolio News 6:35 PM CT check: no new big portfolio news; no alert sent. US markets closed for Christmas. Fairway Daughters: Dec 25 daily draft left Post O waiting on Dennis and rewrote the stale Christmas Eve opener to evergreen 'Winter layers: blush on green.' Quality Desk passed the revised caption at 9:20 AM CT for private preview. Waiting on Dennis's OK for the exact image and caption, plus photo-finished vs original Look 15. Nothing posted or spent. Command HQ: Quality Desk re-checked that revised caption and passed it for private preview. New Bot status file is still missing, so it stays marked as needing attention with the run count unconfirmed. The bid log now has a Fri Dec 25 ~8:45 AM CT entry: no new relevant open bids. It notes Dec 24 scan artifacts exist but no Dec 24 check-log line was written. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters (OK Post O v1 and photo-finished vs original Look 15; app update for the private preview; in Shopify; which brand 'My Store' is for); Listings & Marketing (review the multi-page Bielik & Co preview); Trend Scout (Etsy connection and product decisions); Travel Agent (trip-plan option); plus older open asks from Merch Lead, Puppy Media, Game Studio, Product Lab, Deal Desk, Sleep Affirmations, Coach Bot and Survivor Bot."
     }
   ],
   "briefing": {
     "lines": [
       "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 8:35 AM CT",
+      "Next run: Kevin · Chief of Staff · Fairway Pinterest readiness check-in, today 9:00 AM CT",
       "Latest: Jerry · VA Deal Scout: Added 91 new deals; 1068 deals tracked across TX and OK"
     ],
-    "at": "2026-12-28T08:14:36-06:00"
+    "at": "2026-12-28T08:35:16-06:00"
   },
-  "generatedAt": "2026-12-28T08:14:36-06:00"
+  "generatedAt": "2026-12-28T08:35:16-06:00"
 }
