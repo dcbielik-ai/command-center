@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T16:47:30-06:00",
+  "updatedAt": "2026-12-28T16:47:56-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -738,7 +738,6 @@
       "lastRun": "Completed a run",
       "lastRunAt": "2026-12-28T08:35:32-06:00",
       "runTimes": [
-        "2026-12-14T08:38:59-06:00",
         "2026-12-21T08:38:47-06:00",
         "2026-12-28T08:35:32-06:00",
         "2026-12-28T08:55:00-06:00"
@@ -752,7 +751,7 @@
       "waitingSince": "2026-10-12T09:06:54-05:00",
       "runsCompleted": 15,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-14T08:38:59-06:00",
+      "firstSeenAt": "2026-12-21T08:38:47-06:00",
       "notes": "",
       "updatedAt": "2026-12-28T08:35:32-06:00",
       "avatar": {
@@ -1082,21 +1081,19 @@
       "routines": "Not confirmed yet",
       "slots": [],
       "lastRun": "Working on the family tax plan",
-      "lastRunAt": "2026-10-10T13:10:00-05:00",
+      "lastRunAt": "2026-12-28T16:47:00-06:00",
       "runTimes": [
-        "2026-10-10T13:10:00-05:00"
+        "2026-10-10T13:10:00-05:00",
+        "2026-12-28T16:47:00-06:00"
       ],
       "nextRun": "On demand",
       "latestFinding": "Details stay private",
-      "waitingOnYou": [
-        "Waiting on Dennis"
-      ],
-      "waitingSince": "2026-10-10T13:10:00-05:00",
-      "runsCompleted": 1,
+      "waitingOnYou": [],
+      "runsCompleted": 2,
       "created": "2026-10-10",
       "firstSeenAt": "2026-10-10T13:10:00-05:00",
       "notes": "",
-      "updatedAt": "2026-10-10T13:10:00-05:00",
+      "updatedAt": "2026-12-28T16:47:00-06:00",
       "avatar": {
         "hat": "eyeshade",
         "head": "#f1e6d0",
@@ -1992,11 +1989,6 @@
       "since": "2026-10-07T17:17:02-05:00"
     },
     {
-      "bot": "tax-strategist",
-      "text": "Waiting on Dennis",
-      "since": "2026-10-10T13:10:00-05:00"
-    },
-    {
       "bot": "credit-coach",
       "text": "Waiting on Dennis",
       "since": "2026-10-10T13:11:00-05:00"
@@ -2037,6 +2029,12 @@
       "bot": "credit-coach",
       "at": "2026-12-28T16:47:30-06:00",
       "text": "Working on the family credit plan",
+      "finding": "Details stay private"
+    },
+    {
+      "bot": "tax-strategist",
+      "at": "2026-12-28T16:47:00-06:00",
+      "text": "Working on the family tax plan",
       "finding": "Details stay private"
     },
     {
@@ -2116,21 +2114,15 @@
       "at": "2026-12-28T09:39:10-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "fairway-daughters",
-      "at": "2026-12-28T09:23:00-06:00",
-      "text": "Working on brand designs",
-      "finding": "Details stay private until launch"
     }
   ],
   "briefing": {
     "lines": [
-      "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
+      "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 14 items need you · 14 setting up",
       "Next run: Phil · Portfolio News · News check, today 5:35 PM CT",
       "Latest: Ken · Credit Coach: Working on the family credit plan"
     ],
-    "at": "2026-12-28T16:47:30-06:00"
+    "at": "2026-12-28T16:47:56-06:00"
   },
-  "generatedAt": "2026-12-28T16:47:30-06:00"
+  "generatedAt": "2026-12-28T16:47:56-06:00"
 }
