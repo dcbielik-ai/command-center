@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T07:43:58-06:00",
+  "updatedAt": "2026-12-28T07:54:13-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -600,7 +600,7 @@
       "waitingOnYou": [],
       "runsCompleted": 698,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-11T13:46:00-06:00",
+      "firstSeenAt": "2026-12-11T14:38:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-28T07:41:00-06:00",
       "avatar": {
@@ -875,7 +875,7 @@
         }
       ],
       "lastRun": "Sent a safety alert",
-      "lastRunAt": "2026-12-27T12:58:00-06:00",
+      "lastRunAt": "2026-12-28T08:05:00-06:00",
       "runTimes": [
         "2026-12-12T12:58:00-06:00",
         "2026-12-13T13:01:00-06:00",
@@ -896,17 +896,18 @@
         "2026-12-24T12:51:23-06:00",
         "2026-12-25T13:00:18-06:00",
         "2026-12-26T12:57:29-06:00",
-        "2026-12-27T12:58:00-06:00"
+        "2026-12-27T12:58:00-06:00",
+        "2026-12-28T08:05:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-28T07:50:00-06:00",
+      "nextRunAt": "2026-12-28T12:50:00-06:00",
       "latestFinding": "Safety details shared privately",
       "waitingOnYou": [],
-      "runsCompleted": 104,
+      "runsCompleted": 105,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-12T12:58:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-27T12:58:00-06:00",
+      "updatedAt": "2026-12-28T08:05:00-06:00",
       "avatar": {
         "hat": "dish",
         "head": "#dfe6ff",
@@ -2037,6 +2038,12 @@
   ],
   "feed": [
     {
+      "bot": "ai-guide",
+      "at": "2026-12-28T08:05:00-06:00",
+      "text": "Sent a safety alert",
+      "finding": "Safety details shared privately"
+    },
+    {
       "bot": "technical-analyst",
       "at": "2026-12-28T07:44:00-06:00",
       "text": "Pre-market scan for Monday: stocks still on Thursday's Dec 24 close after the Christmas holiday; crypto through Sunday Dec 27. 265 buy hits. ROST remains the only strong sell.",
@@ -2119,21 +2126,15 @@
       "at": "2026-12-25T16:41:17-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "technical-analyst",
-      "at": "2026-12-25T15:45:29-06:00",
-      "text": "After-close check: US markets closed Dec 25 for Christmas, so no new stock session. Crypto checked; no alert sent.",
-      "finding": "No Dec 25 US session. SPY's last close is 740.23 (Dec 24). Bitcoin is near 49,730 (+1.1%), below its 50-day (56,602). Monero rose 5.9% to 407.89 on 2.1x volume but is still under its 50-day (429.19)."
     }
   ],
   "briefing": {
     "lines": [
       "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
-      "Next run: John · AI Guide · AI briefing, today 7:50 AM CT",
-      "Latest: Mark · Technical Analyst: Pre-market scan for Monday: stocks still on Thursday's Dec 24 close after the…"
+      "Next run: Tim · Fundamentals Analyst · Daily trending stocks heads-up, today 8:01 AM CT",
+      "Latest: John · AI Guide: Sent a safety alert"
     ],
-    "at": "2026-12-28T07:43:58-06:00"
+    "at": "2026-12-28T07:54:13-06:00"
   },
-  "generatedAt": "2026-12-28T07:43:58-06:00"
+  "generatedAt": "2026-12-28T07:54:13-06:00"
 }
