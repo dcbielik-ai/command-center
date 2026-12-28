@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T15:45:09-06:00",
+  "updatedAt": "2026-12-28T16:41:17-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -388,7 +388,6 @@
       "lastRun": "Dec 28 morning trending heads-up: chip names trending lower premarket on the export-control law and OpenAI target reports. This run called Nvidia and Micron Buys; both stay Holds on standing targets. Sandisk, Super Micro, AMD and Arista are Holds.",
       "lastRunAt": "2026-12-28T08:20:00-06:00",
       "runTimes": [
-        "2026-12-14T08:20:00-06:00",
         "2026-12-14T19:05:00-06:00",
         "2026-12-15T08:25:00-06:00",
         "2026-12-15T18:58:00-06:00",
@@ -417,7 +416,7 @@
       "waitingOnYou": [],
       "runsCompleted": 111,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-14T08:20:00-06:00",
+      "firstSeenAt": "2026-12-14T19:05:00-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
       "updatedAt": "2026-12-28T08:07:10-06:00",
       "avatar": {
@@ -561,9 +560,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-28T15:43:16-06:00",
+      "lastRunAt": "2026-12-28T16:41:17-06:00",
       "runTimes": [
-        "2026-12-24T10:37:46-06:00",
         "2026-12-24T11:46:38-06:00",
         "2026-12-24T12:40:00-06:00",
         "2026-12-24T13:37:34-06:00",
@@ -592,17 +590,18 @@
         "2026-12-28T12:43:00-06:00",
         "2026-12-28T13:38:00-06:00",
         "2026-12-28T14:47:00-06:00",
-        "2026-12-28T15:43:16-06:00"
+        "2026-12-28T15:43:16-06:00",
+        "2026-12-28T16:41:17-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-28T16:35:00-06:00",
+      "nextRunAt": "2026-12-28T17:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 706,
+      "runsCompleted": 707,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-14T08:45:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-28T15:43:16-06:00",
+      "updatedAt": "2026-12-28T16:41:17-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2035,6 +2034,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-28T16:41:17-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "technical-analyst",
       "at": "2026-12-28T15:48:00-06:00",
       "text": "After-close scan for Monday Dec 28: indexes barely moved on light volume. ABNB, from this morning's list, closed below its 20-day support. ROST remains the only strong sell.",
@@ -2117,21 +2122,15 @@
       "at": "2026-12-28T08:55:00-06:00",
       "text": "Completed a run",
       "finding": "Details stay private until launch"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-28T08:45:16-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 4:35 PM CT",
-      "Latest: Mark · Technical Analyst: After-close scan for Monday Dec 28: indexes barely moved on light volume. ABNB, from…"
+      "Next run: Phil · Portfolio News · News check, today 5:35 PM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-28T15:45:09-06:00"
+    "at": "2026-12-28T16:41:17-06:00"
   },
-  "generatedAt": "2026-12-28T15:45:09-06:00"
+  "generatedAt": "2026-12-28T16:41:17-06:00"
 }
