@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:05:59-06:00",
+  "updatedAt": "2026-12-28T08:07:10-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -385,7 +385,7 @@
           ]
         }
       ],
-      "lastRun": "Dec 28 morning trending heads-up: chip names (NVDA, MU, SNDK, AMD) trending lower in premarket on the chip export-control law news; NVDA and MU are Buys, SNDK, SMCI, AMD and ANET are Holds; USAR, CRWV and NBIS are hype without the fundamentals.",
+      "lastRun": "Dec 28 morning trending heads-up: chip names trending lower premarket on the export-control law and OpenAI target reports. This run called Nvidia and Micron Buys; both stay Holds on standing targets. Sandisk, Super Micro, AMD and Arista are Holds.",
       "lastRunAt": "2026-12-28T08:20:00-06:00",
       "runTimes": [
         "2026-12-11T18:55:18-06:00",
@@ -414,13 +414,13 @@
       ],
       "nextRun": "",
       "nextRunAt": "2026-12-28T18:40:00-06:00",
-      "latestFinding": "NVDA $141.83 (Dec 24 close), fwd P/E 9.8, target $188 (+33%), Buy. MU $760.19, target $901 (+19%), Buy. SNDK $87.46, target $113 (+29%) but share count up 7.6%, Hold.",
+      "latestFinding": "NVDA $141.83 (Dec 24 close), standing target $183, +29%, Hold. MU $760.19, standing range $811–901, +7–19%, Hold. SNDK $87.46, conservative target $99, +13%, Hold.",
       "waitingOnYou": [],
       "runsCompleted": 111,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-11T18:55:18-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
-      "updatedAt": "2026-12-28T08:20:00-06:00",
+      "updatedAt": "2026-12-28T08:07:10-06:00",
       "avatar": {
         "hat": "mortarboard",
         "head": "#b9f5d0",
@@ -471,7 +471,6 @@
       "lastRun": "Pre-market scan for Monday: stocks still on Thursday's Dec 24 close after the Christmas holiday; crypto through Sunday Dec 27. 265 buy hits. ROST remains the only strong sell.",
       "lastRunAt": "2026-12-28T07:44:00-06:00",
       "runTimes": [
-        "2026-12-11T15:38:59-06:00",
         "2026-12-14T07:50:00-06:00",
         "2026-12-14T15:50:00-06:00",
         "2026-12-15T07:50:00-06:00",
@@ -500,7 +499,7 @@
       "waitingOnYou": [],
       "runsCompleted": 118,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-11T15:38:59-06:00",
+      "firstSeenAt": "2026-12-14T07:50:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-28T07:44:00-06:00",
       "avatar": {
@@ -2045,6 +2044,12 @@
       "finding": "NVDA $141.83 (Dec 24 close), fwd P/E 9.8, target $188 (+33%), Buy. MU $760.19, target $901 (+19%), Buy. SNDK $87.46, target $113 (+29%) but share count up 7.6%, Hold."
     },
     {
+      "bot": "fundamentals-analyst",
+      "at": "2026-12-28T08:20:00-06:00",
+      "text": "Dec 28 morning trending heads-up: chip names trending lower premarket on the export-control law and OpenAI target reports. This run called Nvidia and Micron Buys; both stay Holds on standing targets. Sandisk, Super Micro, AMD and Arista are Holds.",
+      "finding": "NVDA $141.83 (Dec 24 close), standing target $183, +29%, Hold. MU $760.19, standing range $811–901, +7–19%, Hold. SNDK $87.46, conservative target $99, +13%, Hold."
+    },
+    {
       "bot": "ai-guide",
       "at": "2026-12-28T08:05:00-06:00",
       "text": "Sent a safety alert",
@@ -2121,12 +2126,6 @@
       "at": "2026-12-25T18:42:49-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-25T17:43:50-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
@@ -2135,7 +2134,7 @@
       "Next run: Kevin · Chief of Staff · Command center refresh, today 8:10 AM CT",
       "Latest: Tim · Fundamentals Analyst: Dec 28 morning trending heads-up: chip names (NVDA, MU, SNDK, AMD) trending lower in…"
     ],
-    "at": "2026-12-28T08:05:59-06:00"
+    "at": "2026-12-28T08:07:10-06:00"
   },
-  "generatedAt": "2026-12-28T08:05:59-06:00"
+  "generatedAt": "2026-12-28T08:07:10-06:00"
 }
