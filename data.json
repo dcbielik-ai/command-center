@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T07:29:37-06:00",
+  "updatedAt": "2026-12-28T07:40:57-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -560,9 +560,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-25T18:42:49-06:00",
+      "lastRunAt": "2026-12-28T07:41:00-06:00",
       "runTimes": [
-        "2026-12-23T13:44:16-06:00",
         "2026-12-23T14:43:39-06:00",
         "2026-12-23T15:36:12-06:00",
         "2026-12-23T16:42:59-06:00",
@@ -591,17 +590,18 @@
         "2026-12-25T15:42:47-06:00",
         "2026-12-25T16:41:17-06:00",
         "2026-12-25T17:43:50-06:00",
-        "2026-12-25T18:42:49-06:00"
+        "2026-12-25T18:42:49-06:00",
+        "2026-12-28T07:41:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-28T07:35:00-06:00",
+      "nextRunAt": "2026-12-28T08:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 697,
+      "runsCompleted": 698,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-11T12:39:31-06:00",
+      "firstSeenAt": "2026-12-11T13:46:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-25T18:42:49-06:00",
+      "updatedAt": "2026-12-28T07:41:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2037,6 +2037,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-28T07:41:00-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "investing-buzz",
       "at": "2026-12-28T07:30:00-06:00",
       "text": "Mon Dec 28 brief (final 4 sessions of 2026). Futures lower premarket: Nasdaq-100 about -0.9% to -1%, S&P about -0.5%, Dow about -0.3%. Drivers: a US military strike on Cuba Monday morning, and Trump saying Sunday he won't sign the AI-chip export bill but will let it become law (effective Jan 1; blocks Blackwell sales to China). NVDA was about -3% premarket. FOMC minutes are due Wed Dec 30.",
@@ -2119,21 +2125,15 @@
       "at": "2026-12-25T15:42:47-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-25T14:36:47-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 7:35 AM CT",
-      "Latest: Norbert · Investing Buzz: Mon Dec 28 brief (final 4 sessions of 2026). Futures lower premarket: Nasdaq-100 about…"
+      "Next run: John · AI Guide · AI briefing, today 7:50 AM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-28T07:29:37-06:00"
+    "at": "2026-12-28T07:40:57-06:00"
   },
-  "generatedAt": "2026-12-28T07:29:37-06:00"
+  "generatedAt": "2026-12-28T07:40:57-06:00"
 }
