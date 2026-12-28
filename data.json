@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:45:16-06:00",
+  "updatedAt": "2026-12-28T09:22:20-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -969,9 +969,8 @@
       "routines": "Not confirmed yet",
       "slots": [],
       "lastRun": "Working on brand designs",
-      "lastRunAt": "2026-12-27T09:20:00-06:00",
+      "lastRunAt": "2026-12-28T09:23:00-06:00",
       "runTimes": [
-        "2026-12-12T09:24:00-06:00",
         "2026-12-14T09:20:00-06:00",
         "2026-12-14T10:21:04.429873-06:00",
         "2026-12-15T09:26:00-06:00",
@@ -990,7 +989,8 @@
         "2026-12-24T09:22:00-06:00",
         "2026-12-25T09:19:03-06:00",
         "2026-12-26T09:19:31-06:00",
-        "2026-12-27T09:20:00-06:00"
+        "2026-12-27T09:20:00-06:00",
+        "2026-12-28T09:23:00-06:00"
       ],
       "nextRun": "Not scheduled yet",
       "latestFinding": "Details stay private until launch",
@@ -998,11 +998,11 @@
         "Needs your approval"
       ],
       "waitingSince": "2026-11-12T20:08:31.768959-06:00",
-      "runsCompleted": 89,
+      "runsCompleted": 90,
       "created": "2026-10-07",
-      "firstSeenAt": "2026-12-12T09:24:00-06:00",
+      "firstSeenAt": "2026-12-14T09:20:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-27T09:19:24-06:00",
+      "updatedAt": "2026-12-28T09:23:00-06:00",
       "avatar": {
         "hat": "visor",
         "head": "#ffe6ee",
@@ -2047,6 +2047,12 @@
       "finding": "1068 deals tracked"
     },
     {
+      "bot": "fairway-daughters",
+      "at": "2026-12-28T09:23:00-06:00",
+      "text": "Working on brand designs",
+      "finding": "Details stay private until launch"
+    },
+    {
       "bot": "trend-scout",
       "at": "2026-12-28T08:55:00-06:00",
       "text": "Completed a run",
@@ -2123,21 +2129,15 @@
       "at": "2026-12-27T09:20:00-06:00",
       "text": "Working on brand designs",
       "finding": "Details stay private until launch"
-    },
-    {
-      "bot": "investing-buzz",
-      "at": "2026-12-27T07:30:00-06:00",
-      "text": "Sunday brief Dec 27 (markets reopen Mon Dec 28 for 4 sessions; closed Fri Jan 1). Christmas week: S&P +1.78% to 7,430.93, Dow +1.95% to 50,539, Nasdaq +1.20%, but SOX -4.43% after Congress passed tighter AI-chip export limits to China (Trump says he'll sign; unsigned as of Sun AM). Weekend catalysts: Iran's unverified claim that 4 tankers hit mines near Hormuz, and FOMC minutes Wed Dec 30. Reddit weekend volume was very low (NVDA #1 28 mentions, VOO 26, SPY 26).",
-      "finding": "Unusual Reddit spike: SGOV jumped from #34 to #4 (4->24 mentions; #1 on r/stocks) on 'T-bills beat NVDA/BTC/gold in 2026' and year-end cash-parking talk. Year-end rebalancing crowd also rose: VT #29->#6, SCHD #27->#9, GLD #317->#14. WSB was quiet: SPY/NVDA/AMD/QQQ, plus a TSLA thread with 191 upvotes. AGI/EU/MD/CD tickers are probably word collisions, not real stock chatter. MU dropped from #3 to #22 as chip chatter cooled."
     }
   ],
   "briefing": {
     "lines": [
-      "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 15 items need you · 14 setting up",
-      "Next run: Kevin · Chief of Staff · Fairway Pinterest readiness check-in, today 9:00 AM CT",
+      "7 of 7 scheduled bots healthy · 15 items need you · 14 setting up",
+      "Next run: Phil · Portfolio News · News check, today 9:35 AM CT",
       "Latest: Jerry · VA Deal Scout: Added 91 new deals; 1068 deals tracked across TX and OK"
     ],
-    "at": "2026-12-28T08:45:16-06:00"
+    "at": "2026-12-28T09:22:20-06:00"
   },
-  "generatedAt": "2026-12-28T08:45:16-06:00"
+  "generatedAt": "2026-12-28T09:22:20-06:00"
 }
