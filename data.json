@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:38:37-06:00",
+  "updatedAt": "2026-12-29T12:38:59-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -562,9 +562,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-29T11:38:28-06:00",
+      "lastRunAt": "2026-12-29T12:39:00-06:00",
       "runTimes": [
-        "2026-12-25T07:45:03-06:00",
         "2026-12-25T08:37:29-06:00",
         "2026-12-25T09:36:58-06:00",
         "2026-12-25T10:38:55-06:00",
@@ -593,17 +592,18 @@
         "2026-12-29T09:49:43-06:00",
         "2026-12-29T10:52:00-06:00",
         "2026-12-29T11:38:28-06:00",
+        "2026-12-29T12:39:00-06:00",
         "2026-12-29T16:52:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-29T12:35:00-06:00",
+      "nextRunAt": "2026-12-29T13:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 714,
+      "runsCompleted": 715,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-15T07:42:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-29T11:38:28-06:00",
+      "updatedAt": "2026-12-29T12:39:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2034,6 +2034,12 @@
     },
     {
       "bot": "portfolio-news",
+      "at": "2026-12-29T12:39:00-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2026-12-29T11:38:28-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
@@ -2108,21 +2114,15 @@
       "at": "2026-12-28T18:53:56-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "fundamentals-analyst",
-      "at": "2026-12-28T18:47:20-06:00",
-      "text": "Dec 28 after-close brief: stocks slipped (S&P −0.16%) on U.S. strikes on Cuba and the coming chip-export rules. Buys on STLD, LRCX, POWL, FORM and DELL; Holds on LFUS and HALO.",
-      "finding": "STLD is a new Buy at $225.33 with a $269.61 target (+19.7%) after guiding Q4 EPS to $5.51–$5.55, versus $1.82 a year earlier."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 14 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 12:35 PM CT",
+      "Next run: John · AI Guide · Scam watch, today 12:50 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-29T11:38:37-06:00"
+    "at": "2026-12-29T12:38:59-06:00"
   },
-  "generatedAt": "2026-12-29T11:38:37-06:00"
+  "generatedAt": "2026-12-29T12:38:59-06:00"
 }
