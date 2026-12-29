@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:54:14-06:00",
+  "updatedAt": "2026-12-29T15:42:31-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -467,10 +467,9 @@
           ]
         }
       ],
-      "lastRun": "Pre-market scan for Tuesday Dec 29 on Monday's close: futures slightly lower. 185 buy hits. DLTR, AMD, SN and SJM are new to the watch table. ROST remains the only strong sell.",
-      "lastRunAt": "2026-12-29T07:44:00-06:00",
+      "lastRun": "After-close scan for Tuesday Dec 29: indexes quiet. CIBR and CSCO from the morning list broke out, and AMD closed below its 50-day. No strong-sell warnings.",
+      "lastRunAt": "2026-12-29T15:42:00-06:00",
       "runTimes": [
-        "2026-12-15T07:50:00-06:00",
         "2026-12-15T15:50:00-06:00",
         "2026-12-16T07:46:11-06:00",
         "2026-12-16T15:41:16-06:00",
@@ -491,17 +490,18 @@
         "2026-12-28T07:44:00-06:00",
         "2026-12-28T15:45:00-06:00",
         "2026-12-28T15:48:00-06:00",
-        "2026-12-29T07:44:00-06:00"
+        "2026-12-29T07:44:00-06:00",
+        "2026-12-29T15:42:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-29T15:38:00-06:00",
-      "latestFinding": "SPY slipped 0.2% Monday to 738.58, still just above its 50-day (737.95) and 200-day (737.40). DLTR rose 4.3% to 153.58 on 1.1x volume but closed under its 155.87 breakout. ABNB stayed below its 20-day at 182.44.",
+      "nextRunAt": "2026-12-30T07:38:00-06:00",
+      "latestFinding": "SPY fell 0.3% to 736.27 on 0.6x volume, still just above its 50-day (735.34) and 200-day (733.66). CIBR closed at 120.64, above 119.93, on 1.2x volume. CSCO closed at 134.95, above 133.97, on 0.6x volume. AMD fell 1.5% to 476.95, below its 50-day (482.85), on 0.3x volume.",
       "waitingOnYou": [],
-      "runsCompleted": 120,
+      "runsCompleted": 121,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-15T07:50:00-06:00",
+      "firstSeenAt": "2026-12-15T15:50:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-29T07:44:00-06:00",
+      "updatedAt": "2026-12-29T15:42:00-06:00",
       "avatar": {
         "hat": "antenna",
         "head": "#bfe9ff",
@@ -2032,6 +2032,12 @@
       "finding": "Alerts delivered privately"
     },
     {
+      "bot": "technical-analyst",
+      "at": "2026-12-29T15:42:00-06:00",
+      "text": "After-close scan for Tuesday Dec 29: indexes quiet. CIBR and CSCO from the morning list broke out, and AMD closed below its 50-day. No strong-sell warnings.",
+      "finding": "SPY fell 0.3% to 736.27 on 0.6x volume, still just above its 50-day (735.34) and 200-day (733.66). CIBR closed at 120.64, above 119.93, on 1.2x volume. CSCO closed at 134.95, above 133.97, on 0.6x volume. AMD fell 1.5% to 476.95, below its 50-day (482.85), on 0.3x volume."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-29T14:55:00-06:00",
       "text": "Completed a news check",
@@ -2107,21 +2113,15 @@
       "at": "2026-12-29T07:44:00-06:00",
       "text": "Pre-market scan for Tuesday Dec 29 on Monday's close: futures slightly lower. 185 buy hits. DLTR, AMD, SN and SJM are new to the watch table. ROST remains the only strong sell.",
       "finding": "SPY slipped 0.2% Monday to 738.58, still just above its 50-day (737.95) and 200-day (737.40). DLTR rose 4.3% to 153.58 on 1.1x volume but closed under its 155.87 breakout. ABNB stayed below its 20-day at 182.44."
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-29T07:42:56-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 14 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 3:35 PM CT",
+      "Next run: Phil · Portfolio News · News check, today 4:35 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-29T14:54:14-06:00"
+    "at": "2026-12-29T15:42:31-06:00"
   },
-  "generatedAt": "2026-12-29T14:54:14-06:00"
+  "generatedAt": "2026-12-29T15:42:31-06:00"
 }
