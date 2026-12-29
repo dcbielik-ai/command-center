@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T12:58:39-06:00",
+  "updatedAt": "2026-12-29T13:52:28-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -561,9 +561,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-29T12:39:00-06:00",
+      "lastRunAt": "2026-12-29T13:52:00-06:00",
       "runTimes": [
-        "2026-12-25T08:37:29-06:00",
         "2026-12-25T09:36:58-06:00",
         "2026-12-25T10:38:55-06:00",
         "2026-12-25T11:38:07-06:00",
@@ -592,17 +591,18 @@
         "2026-12-29T10:52:00-06:00",
         "2026-12-29T11:38:28-06:00",
         "2026-12-29T12:39:00-06:00",
+        "2026-12-29T13:52:00-06:00",
         "2026-12-29T16:52:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-29T13:35:00-06:00",
+      "nextRunAt": "2026-12-29T14:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 715,
+      "runsCompleted": 716,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-15T07:42:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-29T12:39:00-06:00",
+      "updatedAt": "2026-12-29T13:52:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -1521,7 +1521,6 @@
       "lastRun": "Tue Dec 29 brief. Futures slightly lower (S&P about -0.1%, Nasdaq-100 about -0.1%) after Monday's small down day. The market mostly shrugged off the Cuba strike. Weighing on it: the 10-year yield hit a near 4-week high, a 7-year Treasury auction is today, and AI chip export worries continue. FOMC minutes are due Wed Dec 30.",
       "lastRunAt": "2026-12-29T07:31:00-06:00",
       "runTimes": [
-        "2026-12-15T07:30:00-06:00",
         "2026-12-16T07:30:00-06:00",
         "2026-12-17T07:30:00-06:00",
         "2026-12-18T07:35:00-06:00",
@@ -1541,7 +1540,7 @@
       "waitingOnYou": [],
       "runsCompleted": 53,
       "created": "2026-10-29",
-      "firstSeenAt": "2026-12-15T07:30:00-06:00",
+      "firstSeenAt": "2026-12-16T07:30:00-06:00",
       "notes": "Rolling 30-day lookback. Skip Saturday.",
       "updatedAt": "2026-12-29T07:32:03.771000-06:00",
       "avatar": {
@@ -2033,6 +2032,12 @@
       "finding": "Alerts delivered privately"
     },
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-29T13:52:00-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "ai-guide",
       "at": "2026-12-29T13:05:00-06:00",
       "text": "Sent a safety alert",
@@ -2108,21 +2113,15 @@
       "at": "2026-12-29T07:31:00-06:00",
       "text": "Tue Dec 29 brief. Futures slightly lower (S&P about -0.1%, Nasdaq-100 about -0.1%) after Monday's small down day. The market mostly shrugged off the Cuba strike. Weighing on it: the 10-year yield hit a near 4-week high, a 7-year Treasury auction is today, and AI chip export worries continue. FOMC minutes are due Wed Dec 30.",
       "finding": "Unusual Reddit spike: Xerox (XRX) jumped from 1 mention to 62. That's both retail and news-driven: the stock is up about 146% since Dec 17 on a theme about printing records as a defense against AI cyberattacks, plus heavy short interest. SPY roughly doubled (102 to 213), MU tripled (26 to 89) on its 6th straight red day, and AMZN went 4 to 30. GPRO went 1 to 21, a meme move driven by a YouTuber."
-    },
-    {
-      "bot": "chief-of-staff",
-      "at": "2026-12-28T19:20:03-06:00",
-      "text": "Evening command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file, but the bid log has a Mon Dec 28 entry.",
-      "finding": "Evening refresh Mon Dec 28 (since this morning's refresh): Stock Investing: Fundamentals after-close brief (6:47 PM CT): stocks slipped (S&P −0.16%). Steel Dynamics and Powell are small Buys, with Powell moving up from Hold; FormFactor is a borderline Buy. Technical after-close scan (3:45 PM CT): indexes barely moved on light volume; ABNB closed below its 20-day support; ROST remains the only strong sell. The Shop: Trend Scout saved its Dec 28 weekly report; Valentine's text designs and Valentine tumblers held up or grew during Christmas week; list by Dec 31. AI Lab: AI Guide midday check found nothing that met the alert bar and sent no alert. Fairway Daughters: Dec 28 daily check kept Post O pending without another reminder; Monday store and Pinterest readiness check found the store and Pinterest still not ready to launch. Nothing posted or spent. Command HQ: Chief of Staff sent the Monday Pinterest check-in at 9:17 AM CT. New Bot's bid log recorded no new relevant open bids around 8:20 AM CT; it remains marked as needing attention because its status file is missing. No new teammates. Still waiting on Dennis: Fairway Daughters launch and post approvals; Trend Scout Valentine's decisions by Dec 31 and Etsy connection; Listings & Marketing review; Travel Agent and other previously open requests."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 14 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 1:35 PM CT",
+      "Next run: Phil · Portfolio News · News check, today 2:35 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-29T12:58:39-06:00"
+    "at": "2026-12-29T13:52:28-06:00"
   },
-  "generatedAt": "2026-12-29T12:58:39-06:00"
+  "generatedAt": "2026-12-29T13:52:28-06:00"
 }
