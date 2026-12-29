@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:43:30-06:00",
+  "updatedAt": "2026-12-29T08:05:33-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -385,8 +385,8 @@
           ]
         }
       ],
-      "lastRun": "Dec 28 after-close brief: stocks slipped (S&P −0.16%). Steel Dynamics and Powell are small Buys, with Powell moving up from Hold; FormFactor is a borderline Buy. This run called Lam Research and Dell Buys; both stay Holds. Littelfuse and Halozyme are Holds.",
-      "lastRunAt": "2026-12-28T18:47:20-06:00",
+      "lastRun": "Dec 29 pre-market trending heads-up: memory and AI chip names lead. Broadcom is a Buy; Micron, Sandisk, AMD and Netlist are Holds; Lattice is a Sell on valuation. Meme names (Xerox, GoPro) are hype only.",
+      "lastRunAt": "2026-12-29T08:05:32-06:00",
       "runTimes": [
         "2026-12-14T19:05:00-06:00",
         "2026-12-15T08:25:00-06:00",
@@ -409,17 +409,18 @@
         "2026-12-25T08:08:00-06:00",
         "2026-12-25T18:48:00-06:00",
         "2026-12-28T08:20:00-06:00",
-        "2026-12-28T18:47:20-06:00"
+        "2026-12-28T18:47:20-06:00",
+        "2026-12-29T08:05:32-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-29T08:01:00-06:00",
-      "latestFinding": "STLD $225.33, target $269.61, +19.7%, small Buy. POWL $166.14, target $189–194, +14–17%, Hold to small Buy. FORM $74.07, target $85.60, +15.6%, borderline Buy. DELL $357.63, standing target $384–402, +7–12%, Hold.",
+      "nextRunAt": "2026-12-29T18:40:00-06:00",
+      "latestFinding": "AVGO $402.02 pre-market, consensus $502.07 (51 analysts), my target $465, +15.8%, Buy. MU $739.43, my target $880, +19%, Hold on memory-cycle risk.",
       "waitingOnYou": [],
-      "runsCompleted": 112,
+      "runsCompleted": 113,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-14T19:05:00-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
-      "updatedAt": "2026-12-28T18:48:18-06:00",
+      "updatedAt": "2026-12-29T08:05:32-06:00",
       "avatar": {
         "hat": "mortarboard",
         "head": "#b9f5d0",
@@ -876,7 +877,6 @@
       "lastRun": "Sent a safety alert",
       "lastRunAt": "2026-12-28T13:02:00-06:00",
       "runTimes": [
-        "2026-12-14T12:55:00-06:00",
         "2026-12-15T12:58:00-06:00",
         "2026-12-16T12:58:00-06:00",
         "2026-12-17T08:05:00-06:00",
@@ -902,7 +902,7 @@
       "waitingOnYou": [],
       "runsCompleted": 106,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-14T12:55:00-06:00",
+      "firstSeenAt": "2026-12-15T12:58:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-28T13:02:00-06:00",
       "avatar": {
@@ -2027,6 +2027,12 @@
   ],
   "feed": [
     {
+      "bot": "fundamentals-analyst",
+      "at": "2026-12-29T08:05:32-06:00",
+      "text": "Dec 29 pre-market trending heads-up: memory and AI chip names lead. Broadcom is a Buy; Micron, Sandisk, AMD and Netlist are Holds; Lattice is a Sell on valuation. Meme names (Xerox, GoPro) are hype only.",
+      "finding": "AVGO $402.02 pre-market, consensus $502.07 (51 analysts), my target $465, +15.8%, Buy. MU $739.43, my target $880, +19%, Hold on memory-cycle risk."
+    },
+    {
       "bot": "technical-analyst",
       "at": "2026-12-29T07:44:00-06:00",
       "text": "Pre-market scan for Tuesday Dec 29 on Monday's close: futures slightly lower. 185 buy hits. DLTR, AMD, SN and SJM are new to the watch table. ROST remains the only strong sell.",
@@ -2109,21 +2115,15 @@
       "at": "2026-12-28T15:43:16-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-28T14:47:00-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
-      "7 of 7 scheduled bots healthy · 14 items need you · 14 setting up",
-      "Next run: Tim · Fundamentals Analyst · Daily trending stocks heads-up, today 8:01 AM CT",
-      "Latest: Mark · Technical Analyst: Pre-market scan for Tuesday Dec 29 on Monday's close: futures slightly lower. 185 buy…"
+      "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 14 items need you · 14 setting up",
+      "Next run: Kevin · Chief of Staff · Command center refresh, today 8:10 AM CT",
+      "Latest: Tim · Fundamentals Analyst: Dec 29 pre-market trending heads-up: memory and AI chip names lead. Broadcom is a Buy;…"
     ],
-    "at": "2026-12-29T07:43:30-06:00"
+    "at": "2026-12-29T08:05:33-06:00"
   },
-  "generatedAt": "2026-12-29T07:43:30-06:00"
+  "generatedAt": "2026-12-29T08:05:33-06:00"
 }
