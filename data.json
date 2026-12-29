@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:28:41-06:00",
+  "updatedAt": "2026-12-29T09:49:43-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -562,10 +562,9 @@
           ]
         }
       ],
-      "lastRun": "Sent 1 alert",
-      "lastRunAt": "2026-12-29T08:52:05-06:00",
+      "lastRun": "Completed a news check",
+      "lastRunAt": "2026-12-29T09:49:43-06:00",
       "runTimes": [
-        "2026-12-24T15:43:03-06:00",
         "2026-12-24T16:44:37-06:00",
         "2026-12-24T17:43:03-06:00",
         "2026-12-24T18:40:44-06:00",
@@ -594,17 +593,18 @@
         "2026-12-28T17:46:50-06:00",
         "2026-12-28T18:53:56-06:00",
         "2026-12-29T07:42:56-06:00",
-        "2026-12-29T08:52:05-06:00"
+        "2026-12-29T08:52:05-06:00",
+        "2026-12-29T09:49:43-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-29T09:35:00-06:00",
-      "latestFinding": "Sent 1 alert",
+      "nextRunAt": "2026-12-29T10:35:00-06:00",
+      "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 711,
+      "runsCompleted": 712,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-14T16:42:00-06:00",
+      "firstSeenAt": "2026-12-14T17:38:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-29T08:52:05-06:00",
+      "updatedAt": "2026-12-29T09:49:43-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2028,6 +2028,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-29T09:49:43-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "fairway-daughters",
       "at": "2026-12-29T09:30:00-06:00",
       "text": "Working on brand designs",
@@ -2109,21 +2115,15 @@
       "at": "2026-12-28T16:47:30-06:00",
       "text": "Working on the family credit plan",
       "finding": "Details stay private"
-    },
-    {
-      "bot": "tax-strategist",
-      "at": "2026-12-28T16:47:00-06:00",
-      "text": "Working on the family tax plan",
-      "finding": "Details stay private"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 14 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 9:35 AM CT",
-      "Latest: Margo · Fairway Daughters: Working on brand designs"
+      "Next run: Phil · Portfolio News · News check, today 10:35 AM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-29T09:28:41-06:00"
+    "at": "2026-12-29T09:49:43-06:00"
   },
-  "generatedAt": "2026-12-29T09:28:41-06:00"
+  "generatedAt": "2026-12-29T09:49:43-06:00"
 }
