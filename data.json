@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T19:12:04-06:00",
+  "updatedAt": "2026-12-30T07:29:06-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -585,7 +585,7 @@
       "waitingOnYou": [],
       "runsCompleted": 721,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-15T12:48:00-06:00",
+      "firstSeenAt": "2026-12-15T13:40:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-29T18:56:00-06:00",
       "avatar": {
@@ -1502,8 +1502,8 @@
           ]
         }
       ],
-      "lastRun": "Tue Dec 29 brief. Futures slightly lower (S&P about -0.1%, Nasdaq-100 about -0.1%) after Monday's small down day. The market mostly shrugged off the Cuba strike. Weighing on it: the 10-year yield hit a near 4-week high, a 7-year Treasury auction is today, and AI chip export worries continue. FOMC minutes are due Wed Dec 30.",
-      "lastRunAt": "2026-12-29T07:31:00-06:00",
+      "lastRun": "Wed Dec 30 brief. Futures are slightly higher (Nasdaq-100 +0.3%, S&P +0.06%) after two down days and an S&P 'death cross'. FOMC minutes at 1 PM CT: Jan hike odds ~83–85%. Oil is down more than 1% on a big crude build. The Reddit stories are Micron's slide, Alphabet's Gemini code breach, and a cybersecurity bid after Wyoming became the 4th state to declare a cyber emergency this month.",
+      "lastRunAt": "2026-12-30T07:30:00-06:00",
       "runTimes": [
         "2026-12-16T07:30:00-06:00",
         "2026-12-17T07:30:00-06:00",
@@ -1516,17 +1516,18 @@
         "2026-12-25T07:30:00-06:00",
         "2026-12-27T07:30:00-06:00",
         "2026-12-28T07:30:00-06:00",
-        "2026-12-29T07:31:00-06:00"
+        "2026-12-29T07:31:00-06:00",
+        "2026-12-30T07:30:00-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-30T07:30:00-06:00",
-      "latestFinding": "Unusual Reddit spike: Xerox (XRX) jumped from 1 mention to 62. That's both retail and news-driven: the stock is up about 146% since Dec 17 on a theme about printing records as a defense against AI cyberattacks, plus heavy short interest. SPY roughly doubled (102 to 213), MU tripled (26 to 89) on its 6th straight red day, and AMZN went 4 to 30. GPRO went 1 to 21, a meme move driven by a YouTuber.",
+      "nextRunAt": "2026-12-31T07:30:00-06:00",
+      "latestFinding": "Unusual Reddit spikes: MU went 88 to 232 mentions (closed -4.5% at on TrendForce's NAND price-cut forecast). GOOGL/GOOG tripled (21 to 70 / 17 to 56) on the 8-K disclosing a Gemini code theft. Cyber names jumped: PANW 1 to 17, CRWD 1 to 12. PLTR 5 to 28 on Burry shorting again. NYT went 1 to 15 with an overnight quote near vs close and no catalyst found. XRX cooled (62 to 34).",
       "waitingOnYou": [],
-      "runsCompleted": 53,
+      "runsCompleted": 54,
       "created": "2026-10-29",
       "firstSeenAt": "2026-12-16T07:30:00-06:00",
       "notes": "Rolling 30-day lookback. Skip Saturday.",
-      "updatedAt": "2026-12-29T07:32:03.771000-06:00",
+      "updatedAt": "2026-12-30T07:29:06.179000-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#d4f5e8",
@@ -2010,6 +2011,12 @@
   ],
   "feed": [
     {
+      "bot": "investing-buzz",
+      "at": "2026-12-30T07:30:00-06:00",
+      "text": "Wed Dec 30 brief. Futures are slightly higher (Nasdaq-100 +0.3%, S&P +0.06%) after two down days and an S&P 'death cross'. FOMC minutes at 1 PM CT: Jan hike odds ~83–85%. Oil is down more than 1% on a big crude build. The Reddit stories are Micron's slide, Alphabet's Gemini code breach, and a cybersecurity bid after Wyoming became the 4th state to declare a cyber emergency this month.",
+      "finding": "Unusual Reddit spikes: MU went 88 to 232 mentions (closed -4.5% at on TrendForce's NAND price-cut forecast). GOOGL/GOOG tripled (21 to 70 / 17 to 56) on the 8-K disclosing a Gemini code theft. Cyber names jumped: PANW 1 to 17, CRWD 1 to 12. PLTR 5 to 28 on Burry shorting again. NYT went 1 to 15 with an overnight quote near vs close and no catalyst found. XRX cooled (62 to 34)."
+    },
+    {
       "bot": "chief-of-staff",
       "at": "2026-12-29T19:11:39-06:00",
       "text": "Evening command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file, and its bid log has no newer entry since this morning.",
@@ -2092,21 +2099,15 @@
       "at": "2026-12-29T11:38:28-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-29T10:52:00-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
-      "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 14 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, tomorrow 7:35 AM CT",
-      "Latest: Kevin · Chief of Staff: Evening command center refresh: synced 42 bots across 16 zones, built and published…"
+      "7 of 7 scheduled bots healthy · 14 items need you · 14 setting up",
+      "Next run: Phil · Portfolio News · News check, today 7:35 AM CT",
+      "Latest: Norbert · Investing Buzz: Wed Dec 30 brief. Futures are slightly higher (Nasdaq-100 +0.3%, S&P +0.06%) after two…"
     ],
-    "at": "2026-12-29T19:12:04-06:00"
+    "at": "2026-12-30T07:29:06-06:00"
   },
-  "generatedAt": "2026-12-29T19:12:04-06:00"
+  "generatedAt": "2026-12-30T07:29:06-06:00"
 }
