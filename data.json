@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:50:42-06:00",
+  "updatedAt": "2026-12-30T13:47:22-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -373,7 +373,6 @@
       "lastRun": "Dec 30 morning trending heads-up: cybersecurity stocks trend after Wyoming cyberattacks; memory stocks trend after Micron's drop. SK hynix is a new small Buy. This run called Nvidia, Micron and Sandisk Buys; all three stay Holds. Rubrik moves from Hold to Avoid.",
       "lastRunAt": "2026-12-30T08:04:52-06:00",
       "runTimes": [
-        "2026-12-16T08:20:00-06:00",
         "2026-12-16T18:58:00-06:00",
         "2026-12-17T08:07:00-06:00",
         "2026-12-17T08:20:00-06:00",
@@ -402,7 +401,7 @@
       "waitingOnYou": [],
       "runsCompleted": 115,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-16T08:20:00-06:00",
+      "firstSeenAt": "2026-12-16T18:58:00-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
       "updatedAt": "2026-12-30T08:06:08-06:00",
       "avatar": {
@@ -545,9 +544,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-30T12:44:00-06:00",
+      "lastRunAt": "2026-12-30T13:48:00-06:00",
       "runTimes": [
-        "2026-12-28T08:45:16-06:00",
         "2026-12-28T09:39:10-06:00",
         "2026-12-28T10:45:09-06:00",
         "2026-12-28T11:44:36-06:00",
@@ -576,17 +574,18 @@
         "2026-12-30T09:46:13-06:00",
         "2026-12-30T10:45:00-06:00",
         "2026-12-30T11:39:00-06:00",
-        "2026-12-30T12:44:00-06:00"
+        "2026-12-30T12:44:00-06:00",
+        "2026-12-30T13:48:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-30T13:35:00-06:00",
+      "nextRunAt": "2026-12-30T14:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 727,
+      "runsCompleted": 728,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-16T08:45:29-06:00",
       "notes": "",
-      "updatedAt": "2026-12-30T12:44:00-06:00",
+      "updatedAt": "2026-12-30T13:48:00-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2011,6 +2010,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-30T13:48:00-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "ai-guide",
       "at": "2026-12-30T12:58:00-06:00",
       "text": "Completed a safety check",
@@ -2093,21 +2098,15 @@
       "at": "2026-12-30T07:47:07-06:00",
       "text": "Pre-market scan for Wednesday Dec 30, based on Tuesday's close: 167 buy hits, no strong-sell warnings. GEN and HUM broke out on light volume.",
       "finding": "SPY slipped 0.3% Tuesday to 736.27, just below its 50-day (737.41) and 200-day (737.77). GEN closed at 33.33, above 33.07, and HUM at 445.49, above 443.07, both on light volume. No strong-sell warnings."
-    },
-    {
-      "bot": "investing-buzz",
-      "at": "2026-12-30T07:30:00-06:00",
-      "text": "Wed Dec 30 brief. Futures are slightly higher (Nasdaq-100 +0.3%, S&P +0.06%) after two down days and an S&P 'death cross'. FOMC minutes at 1 PM CT: Jan hike odds ~83–85%. Oil is down more than 1% on a big crude build. The Reddit stories are Micron's slide, Alphabet's Gemini code breach, and a cybersecurity bid after Wyoming became the 4th state to declare a cyber emergency this month.",
-      "finding": "Unusual Reddit spikes: MU went 88 to 232 mentions (closed -4.5% at on TrendForce's NAND price-cut forecast). GOOGL/GOOG tripled (21 to 70 / 17 to 56) on the 8-K disclosing a Gemini code theft. Cyber names jumped: PANW 1 to 17, CRWD 1 to 12. PLTR 5 to 28 on Burry shorting again. NYT went 1 to 15 with an overnight quote near vs close and no catalyst found. XRX cooled (62 to 34)."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 14 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 1:35 PM CT",
-      "Latest: John · AI Guide: Completed a safety check"
+      "Next run: Phil · Portfolio News · News check, today 2:35 PM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-30T12:50:42-06:00"
+    "at": "2026-12-30T13:47:22-06:00"
   },
-  "generatedAt": "2026-12-30T12:50:42-06:00"
+  "generatedAt": "2026-12-30T13:47:22-06:00"
 }
