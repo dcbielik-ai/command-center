@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:56:11-06:00",
+  "updatedAt": "2026-12-29T19:12:04-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -279,21 +279,6 @@
           ]
         },
         {
-          "label": "Japan trip bots quality check",
-          "days": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            6
-          ],
-          "times": [
-            "07:00"
-          ]
-        },
-        {
           "label": "Fairway Pinterest readiness check-in",
           "days": [
             0
@@ -303,8 +288,8 @@
           ]
         }
       ],
-      "lastRun": "Morning command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file, but the bid log has a Tue Dec 29 entry.",
-      "lastRunAt": "2026-12-29T08:12:03-06:00",
+      "lastRun": "Evening command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file, and its bid log has no newer entry since this morning.",
+      "lastRunAt": "2026-12-29T19:11:39-06:00",
       "runTimes": [
         "2026-12-15T19:14:52-06:00",
         "2026-12-16T08:14:04-06:00",
@@ -325,17 +310,18 @@
         "2026-12-25T19:14:03-06:00",
         "2026-12-28T08:14:34-06:00",
         "2026-12-28T19:20:03-06:00",
-        "2026-12-29T08:12:03-06:00"
+        "2026-12-29T08:12:03-06:00",
+        "2026-12-29T19:11:39-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-29T19:10:00-06:00",
-      "latestFinding": "Morning refresh Tue Dec 29 (since last evening's refresh): Stock Investing: Investing Buzz morning brief (7:31 AM CT): futures were slightly lower after Monday's small down day, with higher Treasury yields and AI chip export worries weighing on the market; Reddit mentions of Xerox spiked unusually. Technical pre-market scan (7:44 AM CT): futures slightly lower; 185 buy hits; DLTR, AMD, SN and SJM are new to the watch table; ROST remains the only strong sell. Fundamentals morning trending heads-up (8:05 AM CT): memory and AI chip names lead; Broadcom, Micron, Sandisk, AMD and Netlist are Holds; Lattice moves from Buy to Sell on valuation. Portfolio News completed its 7:35 AM CT check; details stay private. Command HQ: Chief of Staff refreshed the dashboard. New Bot's bid log recorded one new relevant bid on the morning of Tue Dec 29, which was emailed to Dennis; it remains marked as needing attention because its status file is missing. Other zones recorded no new runs since the last refresh. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters launch and post approvals; Trend Scout Valentine's decisions by Dec 31 and Etsy connection; Listings & Marketing review; Travel Agent and other previously open requests.",
+      "nextRunAt": "2026-12-30T08:10:00-06:00",
+      "latestFinding": "Evening refresh Tue Dec 29 (since this morning's refresh): Stock Investing: Technical after-close scan (3:42 PM CT): indexes quiet; CIBR and CSCO from the morning list broke out, and AMD closed below its 50-day; no strong-sell warnings. Fundamentals after-close brief (6:55 PM CT): stocks fell on AI worries and rising yields (S&P −0.34%); Vertiv stays a Buy, MKS stays a small Buy, and Enova is a new small Buy; Western Digital stays a Hold. Portfolio News completed its checks through 6:56 PM CT; details stay private. AI Lab: AI Guide midday check found nothing that met the alert bar and sent no alert; it saved notes for Thursday's briefing. Fairway Daughters: Dec 29 daily check kept Post O v1 waiting on Dennis's OK; no new nudge and no new draft. Nothing posted or spent. Command HQ: Chief of Staff refreshed the dashboard. New Bot remains marked as needing attention because its status file is missing; no new bid log entry since this morning. Other zones recorded no new runs since the last refresh. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters launch and post approvals; Trend Scout Valentine's decisions by Dec 31 and Etsy connection; Listings & Marketing review; Travel Agent and other previously open requests.",
       "waitingOnYou": [],
-      "runsCompleted": 122,
+      "runsCompleted": 123,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-15T19:14:52-06:00",
       "notes": "",
-      "updatedAt": "2026-12-29T08:12:03-06:00",
+      "updatedAt": "2026-12-29T19:11:39-06:00",
       "avatar": {
         "hat": "crown",
         "head": "#c8d3f5",
@@ -599,7 +585,7 @@
       "waitingOnYou": [],
       "runsCompleted": 721,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-15T10:46:00-06:00",
+      "firstSeenAt": "2026-12-15T12:48:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-29T18:56:00-06:00",
       "avatar": {
@@ -871,7 +857,7 @@
           ]
         }
       ],
-      "lastRun": "Sent a safety alert",
+      "lastRun": "Completed a safety check",
       "lastRunAt": "2026-12-29T13:05:00-06:00",
       "runTimes": [
         "2026-12-15T12:58:00-06:00",
@@ -1732,7 +1718,7 @@
       "lastRun": "Tue Dec 29 morning CT: Bid log entry: 1 new relevant bid found and emailed to Dennis. No status file was written, so the run count stays unconfirmed.",
       "runTimes": [],
       "nextRun": "Wed Dec 30, 7:50 AM CT",
-      "latestFinding": "Needs attention: status file is still missing as of the Tue Dec 29 morning refresh. The bid log has a Tue Dec 29 morning CT entry: 1 new relevant bid found and emailed to Dennis, Rogers County 2027-30 Tree Removal and Trimming Services, due prior to 1/15/2027 4:00 PM CT. The scan summary described this as a borderline bid because Rogers County is in the Tulsa metro area but outside the core city list. A Broken Arrow residential rehabilitation bid was added to the watch list. The run count stays unconfirmed because no status file was written.",
+      "latestFinding": "Needs attention: status file is still missing as of the Tue Dec 29 evening refresh. The bid log has a Tue Dec 29 morning CT entry: 1 new relevant bid found and emailed to Dennis, Rogers County 2027-30 Tree Removal and Trimming Services, due prior to 1/15/2027 4:00 PM CT. The scan summary described this as a borderline bid because Rogers County is in the Tulsa metro area but outside the core city list. A Broken Arrow residential rehabilitation bid was added to the watch list. The run count stays unconfirmed because no status file was written. The bid log has no newer entry since that morning.",
       "waitingOnYou": [],
       "runsCompleted": 0,
       "created": "2026-11-23",
@@ -2024,6 +2010,12 @@
   ],
   "feed": [
     {
+      "bot": "chief-of-staff",
+      "at": "2026-12-29T19:11:39-06:00",
+      "text": "Evening command center refresh: synced 42 bots across 16 zones, built and published the dashboard. No new teammates. New Bot still has no status file, and its bid log has no newer entry since this morning.",
+      "finding": "Evening refresh Tue Dec 29 (since this morning's refresh): Stock Investing: Technical after-close scan (3:42 PM CT): indexes quiet; CIBR and CSCO from the morning list broke out, and AMD closed below its 50-day; no strong-sell warnings. Fundamentals after-close brief (6:55 PM CT): stocks fell on AI worries and rising yields (S&P −0.34%); Vertiv stays a Buy, MKS stays a small Buy, and Enova is a new small Buy; Western Digital stays a Hold. Portfolio News completed its checks through 6:56 PM CT; details stay private. AI Lab: AI Guide midday check found nothing that met the alert bar and sent no alert; it saved notes for Thursday's briefing. Fairway Daughters: Dec 29 daily check kept Post O v1 waiting on Dennis's OK; no new nudge and no new draft. Nothing posted or spent. Command HQ: Chief of Staff refreshed the dashboard. New Bot remains marked as needing attention because its status file is missing; no new bid log entry since this morning. Other zones recorded no new runs since the last refresh. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Fairway Daughters launch and post approvals; Trend Scout Valentine's decisions by Dec 31 and Etsy connection; Listings & Marketing review; Travel Agent and other previously open requests."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-29T18:56:00-06:00",
       "text": "Completed a news check",
@@ -2086,7 +2078,7 @@
     {
       "bot": "ai-guide",
       "at": "2026-12-29T13:05:00-06:00",
-      "text": "Sent a safety alert",
+      "text": "Completed a safety check",
       "finding": "Safety details shared privately"
     },
     {
@@ -2106,21 +2098,15 @@
       "at": "2026-12-29T10:52:00-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-29T09:49:43-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
-      "7 of 7 scheduled bots healthy · 14 items need you · 14 setting up",
-      "Next run: Kevin · Chief of Staff · Command center refresh, today 7:10 PM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 14 items need you · 14 setting up",
+      "Next run: Phil · Portfolio News · News check, tomorrow 7:35 AM CT",
+      "Latest: Kevin · Chief of Staff: Evening command center refresh: synced 42 bots across 16 zones, built and published…"
     ],
-    "at": "2026-12-29T18:56:11-06:00"
+    "at": "2026-12-29T19:12:04-06:00"
   },
-  "generatedAt": "2026-12-29T18:56:11-06:00"
+  "generatedAt": "2026-12-29T19:12:04-06:00"
 }
