@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T10:10:37-06:00",
+  "updatedAt": "2026-12-31T10:40:17-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -544,9 +544,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-31T09:43:42-06:00",
+      "lastRunAt": "2026-12-31T10:40:16-06:00",
       "runTimes": [
-        "2026-12-28T16:41:17-06:00",
         "2026-12-28T17:46:50-06:00",
         "2026-12-28T18:53:56-06:00",
         "2026-12-29T07:42:56-06:00",
@@ -575,17 +574,18 @@
         "2026-12-30T18:47:15-06:00",
         "2026-12-31T07:40:25-06:00",
         "2026-12-31T08:40:04-06:00",
-        "2026-12-31T09:43:42-06:00"
+        "2026-12-31T09:43:42-06:00",
+        "2026-12-31T10:40:16-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-31T10:35:00-06:00",
+      "nextRunAt": "2026-12-31T11:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 736,
+      "runsCompleted": 737,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-17T08:48:46-06:00",
       "notes": "",
-      "updatedAt": "2026-12-31T09:43:42-06:00",
+      "updatedAt": "2026-12-31T10:40:16-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2008,6 +2008,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-31T10:40:16-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "sports-picks",
       "at": "2026-12-31T10:10:33-06:00",
       "text": "Working on sports research",
@@ -2090,21 +2096,15 @@
       "at": "2026-12-30T18:52:56-06:00",
       "text": "Dec 30 after-close brief: stocks fell about 0.8% on hawkish Fed minutes and AI doubts. No calls changed. Sterling, Teradyne and Celestica stay Buys, and Vicor stays a small Buy. Sezzle, Atlassian and Solaris are Holds.",
       "finding": "STRL $285.62, target $357.24, +25%, Buy. CLS $225.45, target $267.60–335, +19–49%, Buy. TER $217.18, target $255.36–304, +18–40%, Buy. VICR $123.23, small Buy. SEI $70.91, Hold."
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-30T18:47:15-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 14 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 10:35 AM CT",
-      "Latest: Tom · Sports Picks: Working on sports research"
+      "Next run: Phil · Portfolio News · News check, today 11:35 AM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-31T10:10:37-06:00"
+    "at": "2026-12-31T10:40:17-06:00"
   },
-  "generatedAt": "2026-12-31T10:10:37-06:00"
+  "generatedAt": "2026-12-31T10:40:17-06:00"
 }
