@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T10:08:27-06:00",
+  "updatedAt": "2026-12-31T10:10:37-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -856,7 +856,6 @@
       "lastRun": "Sent an AI briefing",
       "lastRunAt": "2026-12-31T07:58:55-06:00",
       "runTimes": [
-        "2026-12-17T07:56:19-06:00",
         "2026-12-17T12:58:54-06:00",
         "2026-12-18T12:54:19-06:00",
         "2026-12-19T12:58:00-06:00",
@@ -882,7 +881,7 @@
       "waitingOnYou": [],
       "runsCompleted": 109,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-17T08:05:00-06:00",
+      "firstSeenAt": "2026-12-17T13:05:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-31T08:10:00-06:00",
       "avatar": {
@@ -1426,11 +1425,12 @@
         }
       ],
       "lastRun": "Working on sports research",
-      "lastRunAt": "2026-12-31T10:08:26-06:00",
+      "lastRunAt": "2026-12-31T10:10:33-06:00",
       "runTimes": [
         "2026-12-17T10:13:04-06:00",
         "2026-12-24T10:04:47-06:00",
-        "2026-12-31T10:08:26-06:00"
+        "2026-12-31T10:08:26-06:00",
+        "2026-12-31T10:10:33-06:00"
       ],
       "nextRun": "On demand",
       "latestFinding": "Details stay private",
@@ -1439,7 +1439,7 @@
       "created": "2026-10-24",
       "firstSeenAt": "2026-12-17T10:13:04-06:00",
       "notes": "",
-      "updatedAt": "2026-12-31T10:08:26-06:00",
+      "updatedAt": "2026-12-31T10:10:33-06:00",
       "avatar": {
         "hat": "helmet",
         "head": "#ffe2c8",
@@ -2009,6 +2009,12 @@
   "feed": [
     {
       "bot": "sports-picks",
+      "at": "2026-12-31T10:10:33-06:00",
+      "text": "Working on sports research",
+      "finding": "Details stay private"
+    },
+    {
+      "bot": "sports-picks",
       "at": "2026-12-31T10:08:26-06:00",
       "text": "Working on sports research",
       "finding": "Details stay private"
@@ -2090,12 +2096,6 @@
       "at": "2026-12-30T18:47:15-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "chief-of-staff",
-      "at": "2026-12-30T18:15:43-06:00",
-      "text": "Fairway Daughters daily check completed successfully.",
-      "finding": "Morning refresh Thu Dec 31 (since last evening's refresh): Stock Investing: Investing Buzz morning brief (7:30 AM CT): futures were lower on the last trading day of 2026. Technical pre-market scan (7:43 AM CT): 97 buy hits; bank sell warnings remained active. Fundamentals morning trending heads-up (8:12 AM CT): cybersecurity and copper stocks trend; Micron moved from Hold to a small Buy, and Nvidia stays a Hold. Portfolio News completed its morning check; details stay private. Real Estate: completed a scheduled deal check; details stay private. AI Lab: AI Guide wrote Thursday's briefing on AI news, new state AI laws, and scam warnings. Command HQ: Chief of Staff refreshed the dashboard. New Bot's bid log shows no new relevant open bids this morning, but New Bot remains marked as needing attention because its status file is missing. Other zones recorded no new runs since the last refresh. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Trend Scout Valentine's decisions by today (Dec 31) and Etsy connection; Fairway Daughters Jan 4-10 calendar feedback, launch and post approvals; Listings & Marketing review; Travel Agent and other previously open requests."
     }
   ],
   "briefing": {
@@ -2104,7 +2104,7 @@
       "Next run: Phil · Portfolio News · News check, today 10:35 AM CT",
       "Latest: Tom · Sports Picks: Working on sports research"
     ],
-    "at": "2026-12-31T10:08:27-06:00"
+    "at": "2026-12-31T10:10:37-06:00"
   },
-  "generatedAt": "2026-12-31T10:08:27-06:00"
+  "generatedAt": "2026-12-31T10:10:37-06:00"
 }
