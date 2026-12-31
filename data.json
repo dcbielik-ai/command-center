@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T08:22:08-06:00",
+  "updatedAt": "2026-12-31T08:40:08-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -291,7 +291,6 @@
       "lastRun": "Morning command center refresh: synced 42 bots across 16 zones and rebuilt the dashboard for publishing. No new teammates. New Bot still has no status file, but the bid log has a Thu Dec 31 entry.",
       "lastRunAt": "2026-12-31T08:16:28-06:00",
       "runTimes": [
-        "2026-12-16T19:19:45-06:00",
         "2026-12-17T08:11:43-06:00",
         "2026-12-17T19:19:56-06:00",
         "2026-12-18T08:14:04-06:00",
@@ -321,7 +320,7 @@
       "waitingOnYou": [],
       "runsCompleted": 126,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-16T19:19:45-06:00",
+      "firstSeenAt": "2026-12-17T08:11:43-06:00",
       "notes": "",
       "updatedAt": "2026-12-31T08:16:28-06:00",
       "avatar": {
@@ -546,9 +545,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-31T07:40:25-06:00",
+      "lastRunAt": "2026-12-31T08:40:04-06:00",
       "runTimes": [
-        "2026-12-28T14:46:59-06:00",
         "2026-12-28T15:43:16-06:00",
         "2026-12-28T16:41:17-06:00",
         "2026-12-28T17:46:50-06:00",
@@ -577,17 +575,18 @@
         "2026-12-30T16:37:35-06:00",
         "2026-12-30T17:44:16-06:00",
         "2026-12-30T18:47:15-06:00",
-        "2026-12-31T07:40:25-06:00"
+        "2026-12-31T07:40:25-06:00",
+        "2026-12-31T08:40:04-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-31T08:35:00-06:00",
+      "nextRunAt": "2026-12-31T09:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 734,
+      "runsCompleted": 735,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-17T07:44:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-31T07:40:25-06:00",
+      "updatedAt": "2026-12-31T08:40:04-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2009,6 +2008,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-31T08:40:04-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "chief-of-staff",
       "at": "2026-12-31T08:16:28-06:00",
       "text": "Morning command center refresh: synced 42 bots across 16 zones and rebuilt the dashboard for publishing. No new teammates. New Bot still has no status file, but the bid log has a Thu Dec 31 entry.",
@@ -2091,21 +2096,15 @@
       "at": "2026-12-30T15:44:04-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "technical-analyst",
-      "at": "2026-12-30T15:40:56-06:00",
-      "text": "After-close scan for Wednesday Dec 30: 98 buy hits, 3 new bank sell flags that did not break support. CIBR, GEN and CSCO from the morning list confirmed breakouts.",
-      "finding": "CIBR rose 3.0% to 124.30 on 2.2x volume, clearing 121.42. GEN rose 4.6% to 34.86 on 1.3x volume, above 33.40. CSCO rose 1.8% to 137.38 on 0.9x volume, above 135.28. SPY fell 0.9% to 729.61."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 14 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 8:35 AM CT",
-      "Latest: Kevin · Chief of Staff: Morning command center refresh: synced 42 bots across 16 zones and rebuilt the…"
+      "Next run: Phil · Portfolio News · News check, today 9:35 AM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-31T08:22:08-06:00"
+    "at": "2026-12-31T08:40:08-06:00"
   },
-  "generatedAt": "2026-12-31T08:22:08-06:00"
+  "generatedAt": "2026-12-31T08:40:08-06:00"
 }
