@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:44:51-06:00",
+  "updatedAt": "2026-12-31T15:49:58-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -450,8 +450,8 @@
           ]
         }
       ],
-      "lastRun": "Pre-market scan for Thursday Dec 31, based on Wednesday Dec 30's close: 97 buy hits. Top setups include TEL, HPE, DLTR, TSLA and URI. Bank sell warnings KBE, KRE and FITB are still active.",
-      "lastRunAt": "2026-12-31T07:43:06-06:00",
+      "lastRun": "After-close check for Thursday Dec 31: several morning-list pullbacks lost support, including TEL, URI, CSCO, IR and ESS. SPY fell 0.85% to 723.41 and closed back above its 20-day.",
+      "lastRunAt": "2026-12-31T15:49:58-06:00",
       "runTimes": [
         "2026-12-17T15:45:34-06:00",
         "2026-12-18T07:48:23-06:00",
@@ -472,17 +472,18 @@
         "2026-12-29T15:42:00-06:00",
         "2026-12-30T07:47:07-06:00",
         "2026-12-30T15:40:56-06:00",
-        "2026-12-31T07:43:06-06:00"
+        "2026-12-31T07:43:06-06:00",
+        "2026-12-31T15:49:58-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-31T15:38:00-06:00",
-      "latestFinding": "SPY fell 0.9% to 729.61 and stayed below its 50-day (736.67) and 200-day (738.07). S&P futures were down about 0.6% around 7:05 AM CT. CIBR closed at 124.30 after clearing 121.42.",
+      "nextRunAt": "2027-01-01T07:38:00-06:00",
+      "latestFinding": "TEL closed at 211.10, below this morning's 50-day support of 213.65, and URI closed at 1,090.22, below its 20-day support of 1,105.19. FCX jumped 12.5% to 56.30 on 3.1x volume but remains below its 200-day.",
       "waitingOnYou": [],
-      "runsCompleted": 124,
+      "runsCompleted": 125,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-17T15:45:34-06:00",
       "notes": "",
-      "updatedAt": "2026-12-31T07:43:06-06:00",
+      "updatedAt": "2026-12-31T15:49:58-06:00",
       "avatar": {
         "hat": "antenna",
         "head": "#bfe9ff",
@@ -1424,7 +1425,6 @@
       "lastRun": "Working on sports research",
       "lastRunAt": "2026-12-31T10:10:33-06:00",
       "runTimes": [
-        "2026-12-17T10:13:04-06:00",
         "2026-12-24T10:04:47-06:00",
         "2026-12-31T10:08:26-06:00",
         "2026-12-31T10:10:33-06:00"
@@ -1434,7 +1434,7 @@
       "waitingOnYou": [],
       "runsCompleted": 17,
       "created": "2026-10-24",
-      "firstSeenAt": "2026-12-17T10:13:04-06:00",
+      "firstSeenAt": "2026-12-24T10:05:00-06:00",
       "notes": "",
       "updatedAt": "2026-12-31T10:10:33-06:00",
       "avatar": {
@@ -2005,6 +2005,12 @@
   ],
   "feed": [
     {
+      "bot": "technical-analyst",
+      "at": "2026-12-31T15:49:58-06:00",
+      "text": "After-close check for Thursday Dec 31: several morning-list pullbacks lost support, including TEL, URI, CSCO, IR and ESS. SPY fell 0.85% to 723.41 and closed back above its 20-day.",
+      "finding": "TEL closed at 211.10, below this morning's 50-day support of 213.65, and URI closed at 1,090.22, below its 20-day support of 1,105.19. FCX jumped 12.5% to 56.30 on 3.1x volume but remains below its 200-day."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-31T15:44:51-06:00",
       "text": "Completed a news check",
@@ -2087,21 +2093,15 @@
       "at": "2026-12-31T08:12:47-06:00",
       "text": "Dec 31 morning trending heads-up: cybersecurity and copper stocks trend. Sterling stays a Buy, and Micron moves from Hold to a small Buy after its price drop. This run called Nvidia a Buy; it stays a Hold. Oscar Health, Hecla and Palantir are Holds.",
       "finding": "MU $686.30 premarket, standing range $811–901, +18–31%, Hold to small Buy. STRL $283.48, target $357.24, +26%, Buy. NVDA $135.31, standing target $183, +35%, Hold."
-    },
-    {
-      "bot": "va-deal-scout",
-      "at": "2026-12-31T08:03:07-06:00",
-      "text": "Added 39 new deals; 1107 deals tracked across TX and OK",
-      "finding": "1107 deals tracked"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 14 items need you · 14 setting up",
       "Next run: Phil · Portfolio News · News check, today 4:35 PM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Latest: Mark · Technical Analyst: After-close check for Thursday Dec 31: several morning-list pullbacks lost support,…"
     ],
-    "at": "2026-12-31T15:44:51-06:00"
+    "at": "2026-12-31T15:49:58-06:00"
   },
-  "generatedAt": "2026-12-31T15:44:51-06:00"
+  "generatedAt": "2026-12-31T15:49:58-06:00"
 }
