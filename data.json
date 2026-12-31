@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T18:47:29-06:00",
+  "updatedAt": "2026-12-30T18:52:56-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -369,8 +369,8 @@
           ]
         }
       ],
-      "lastRun": "Dec 30 morning trending heads-up: cybersecurity stocks trend after Wyoming cyberattacks; memory stocks trend after Micron's drop. SK hynix is a new small Buy. This run called Nvidia, Micron and Sandisk Buys; all three stay Holds. Rubrik moves from Hold to Avoid.",
-      "lastRunAt": "2026-12-30T08:04:52-06:00",
+      "lastRun": "Dec 30 after-close brief: stocks fell about 0.8% on hawkish Fed minutes and AI doubts. Sterling stays the top Buy, Teradyne is a new Buy, Celestica a small Buy; Sezzle, Vicor and Atlassian are Holds; Solaris is a Sell.",
+      "lastRunAt": "2026-12-30T18:52:56-06:00",
       "runTimes": [
         "2026-12-16T18:58:00-06:00",
         "2026-12-17T08:07:00-06:00",
@@ -392,17 +392,18 @@
         "2026-12-28T18:47:20-06:00",
         "2026-12-29T08:05:32-06:00",
         "2026-12-29T18:55:00-06:00",
-        "2026-12-30T08:04:52-06:00"
+        "2026-12-30T08:04:52-06:00",
+        "2026-12-30T18:52:56-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2026-12-30T18:40:00-06:00",
-      "latestFinding": "SKHY $119.29 premarket, target $151, +27%, small Buy. MU $719.58, standing range $811–901, +13–25%, Hold. SNDK $88.33, standing target $99, +12%, Hold. NVDA $141.25, standing target $183, +30%, Hold.",
+      "nextRunAt": "2026-12-31T08:01:00-06:00",
+      "latestFinding": "Top picks are STRL at $285.62 (target $357.24, +25%, Buy), CLS at $225.45 (target $267.60, +19%, small Buy) and TER at $217.18 (target $255.36, +18%, Buy).",
       "waitingOnYou": [],
-      "runsCompleted": 115,
+      "runsCompleted": 116,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-16T18:58:00-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
-      "updatedAt": "2026-12-30T08:06:08-06:00",
+      "updatedAt": "2026-12-30T18:52:56-06:00",
       "avatar": {
         "hat": "mortarboard",
         "head": "#b9f5d0",
@@ -583,7 +584,7 @@
       "waitingOnYou": [],
       "runsCompleted": 733,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-16T11:38:01-06:00",
+      "firstSeenAt": "2026-12-16T12:38:13-06:00",
       "notes": "",
       "updatedAt": "2026-12-30T18:47:15-06:00",
       "avatar": {
@@ -2008,6 +2009,12 @@
   ],
   "feed": [
     {
+      "bot": "fundamentals-analyst",
+      "at": "2026-12-30T18:52:56-06:00",
+      "text": "Dec 30 after-close brief: stocks fell about 0.8% on hawkish Fed minutes and AI doubts. Sterling stays the top Buy, Teradyne is a new Buy, Celestica a small Buy; Sezzle, Vicor and Atlassian are Holds; Solaris is a Sell.",
+      "finding": "Top picks are STRL at $285.62 (target $357.24, +25%, Buy), CLS at $225.45 (target $267.60, +19%, small Buy) and TER at $217.18 (target $255.36, +18%, Buy)."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2026-12-30T18:47:15-06:00",
       "text": "Completed a news check",
@@ -2090,21 +2097,15 @@
       "at": "2026-12-30T09:46:13-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "fairway-daughters",
-      "at": "2026-12-30T09:28:00-06:00",
-      "text": "Working on brand designs",
-      "finding": "Details stay private until launch"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 14 items need you · 14 setting up",
       "Next run: Kevin · Chief of Staff · Command center refresh, today 7:10 PM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Latest: Tim · Fundamentals Analyst: Dec 30 after-close brief: stocks fell about 0.8% on hawkish Fed minutes and AI doubts.…"
     ],
-    "at": "2026-12-30T18:47:29-06:00"
+    "at": "2026-12-30T18:52:56-06:00"
   },
-  "generatedAt": "2026-12-30T18:47:29-06:00"
+  "generatedAt": "2026-12-30T18:52:56-06:00"
 }
