@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:20:55-06:00",
+  "updatedAt": "2026-12-31T09:43:42-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -455,7 +455,6 @@
       "lastRun": "Pre-market scan for Thursday Dec 31, based on Wednesday Dec 30's close: 97 buy hits. Top setups include TEL, HPE, DLTR, TSLA and URI. Bank sell warnings KBE, KRE and FITB are still active.",
       "lastRunAt": "2026-12-31T07:43:06-06:00",
       "runTimes": [
-        "2026-12-17T07:42:47-06:00",
         "2026-12-17T15:45:34-06:00",
         "2026-12-18T07:48:23-06:00",
         "2026-12-18T15:47:58-06:00",
@@ -483,7 +482,7 @@
       "waitingOnYou": [],
       "runsCompleted": 124,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-17T07:42:47-06:00",
+      "firstSeenAt": "2026-12-17T15:45:34-06:00",
       "notes": "",
       "updatedAt": "2026-12-31T07:43:06-06:00",
       "avatar": {
@@ -545,9 +544,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2026-12-31T08:40:04-06:00",
+      "lastRunAt": "2026-12-31T09:43:42-06:00",
       "runTimes": [
-        "2026-12-28T15:43:16-06:00",
         "2026-12-28T16:41:17-06:00",
         "2026-12-28T17:46:50-06:00",
         "2026-12-28T18:53:56-06:00",
@@ -576,17 +574,18 @@
         "2026-12-30T17:44:16-06:00",
         "2026-12-30T18:47:15-06:00",
         "2026-12-31T07:40:25-06:00",
-        "2026-12-31T08:40:04-06:00"
+        "2026-12-31T08:40:04-06:00",
+        "2026-12-31T09:43:42-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2026-12-31T09:35:00-06:00",
+      "nextRunAt": "2026-12-31T10:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 735,
+      "runsCompleted": 736,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-17T07:44:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-31T08:40:04-06:00",
+      "updatedAt": "2026-12-31T09:43:42-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -977,7 +976,7 @@
       "created": "2026-10-07",
       "firstSeenAt": "2026-12-17T09:26:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-31T09:20:55-06:00",
+      "updatedAt": "2026-12-31T09:22:00-06:00",
       "avatar": {
         "hat": "visor",
         "head": "#ffe6ee",
@@ -2008,6 +2007,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2026-12-31T09:43:42-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "fairway-daughters",
       "at": "2026-12-31T09:20:55-06:00",
       "text": "Working on brand designs",
@@ -2090,21 +2095,15 @@
       "at": "2026-12-30T17:44:16-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-30T16:37:35-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 14 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 9:35 AM CT",
-      "Latest: Margo · Fairway Daughters: Working on brand designs"
+      "Next run: Tom · Sports Picks · Research session, today 10:00 AM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2026-12-31T09:20:55-06:00"
+    "at": "2026-12-31T09:43:42-06:00"
   },
-  "generatedAt": "2026-12-31T09:20:55-06:00"
+  "generatedAt": "2026-12-31T09:43:42-06:00"
 }
