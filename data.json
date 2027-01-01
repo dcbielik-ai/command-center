@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:49:11-06:00",
+  "updatedAt": "2026-12-31T18:50:37-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -370,7 +370,7 @@
           ]
         }
       ],
-      "lastRun": "Dec 31 after-close brief: stocks fell about 0.9% as oil jumped on Iran strike reports. Sterling stays the top Buy; NESR is a new small Buy after a $10.1M director purchase; Advanced Energy is a new Hold. Other calls unchanged.",
+      "lastRun": "Dec 31 after-close brief: stocks fell about 0.9% as oil jumped on Iran strike reports. Sterling stays the top Buy; NESR is a new small Buy after a $10.1M director purchase; Advanced Energy moves from Buy to Hold. Other calls unchanged.",
       "lastRunAt": "2026-12-31T18:49:11-06:00",
       "runTimes": [
         "2026-12-17T18:52:51-06:00",
@@ -403,7 +403,7 @@
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-17T18:54:00-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
-      "updatedAt": "2026-12-31T18:49:11-06:00",
+      "updatedAt": "2026-12-31T18:50:37-06:00",
       "avatar": {
         "hat": "mortarboard",
         "head": "#b9f5d0",
@@ -583,7 +583,7 @@
       "waitingOnYou": [],
       "runsCompleted": 745,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-17T13:46:29-06:00",
+      "firstSeenAt": "2026-12-17T14:45:40-06:00",
       "notes": "",
       "updatedAt": "2026-12-31T18:41:00-06:00",
       "avatar": {
@@ -2007,7 +2007,7 @@
     {
       "bot": "fundamentals-analyst",
       "at": "2026-12-31T18:49:11-06:00",
-      "text": "Dec 31 after-close brief: stocks fell about 0.9% as oil jumped on Iran strike reports. Sterling stays the top Buy; NESR is a new small Buy after a $10.1M director purchase; Advanced Energy is a new Hold. Other calls unchanged.",
+      "text": "Dec 31 after-close brief: stocks fell about 0.9% as oil jumped on Iran strike reports. Sterling stays the top Buy; NESR is a new small Buy after a $10.1M director purchase; Advanced Energy moves from Buy to Hold. Other calls unchanged.",
       "finding": "STRL $282.54, target $357.24, +26%, Buy. NESR $21.21, target $26.40, +24%, small Buy. AEIS $214.83, target $233.09, +8%, Hold. CLS $224.50, $267.60–335, Buy."
     },
     {
@@ -2101,7 +2101,7 @@
       "Next run: Kevin · Chief of Staff · Command center refresh, today 7:10 PM CT",
       "Latest: Tim · Fundamentals Analyst: Dec 31 after-close brief: stocks fell about 0.9% as oil jumped on Iran strike reports.…"
     ],
-    "at": "2026-12-31T18:49:11-06:00"
+    "at": "2026-12-31T18:50:37-06:00"
   },
-  "generatedAt": "2026-12-31T18:49:11-06:00"
+  "generatedAt": "2026-12-31T18:50:37-06:00"
 }
