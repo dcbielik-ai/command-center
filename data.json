@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T08:48:26-06:00",
+  "updatedAt": "2027-01-01T09:29:10-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -291,7 +291,6 @@
       "lastRun": "Morning command center refresh: synced 42 bots across 16 zones and rebuilt the dashboard for publishing. No new teammates. New Bot still has no status file, but the bid log has a Fri Jan 1 entry.",
       "lastRunAt": "2027-01-01T08:14:39-06:00",
       "runTimes": [
-        "2026-12-17T19:19:56-06:00",
         "2026-12-18T08:14:04-06:00",
         "2026-12-18T19:17:25-06:00",
         "2026-12-21T08:19:04-06:00",
@@ -321,7 +320,7 @@
       "waitingOnYou": [],
       "runsCompleted": 128,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-17T19:19:56-06:00",
+      "firstSeenAt": "2026-12-18T08:14:04-06:00",
       "notes": "",
       "updatedAt": "2027-01-01T08:14:39-06:00",
       "avatar": {
@@ -945,7 +944,7 @@
       "routines": "Not confirmed yet",
       "slots": [],
       "lastRun": "Working on brand designs",
-      "lastRunAt": "2026-12-31T09:20:55-06:00",
+      "lastRunAt": "2027-01-01T09:29:10-06:00",
       "runTimes": [
         "2026-12-18T09:23:08-06:00",
         "2026-12-19T09:17:16-06:00",
@@ -965,7 +964,8 @@
         "2026-12-29T09:28:41-06:00",
         "2026-12-30T09:27:57-06:00",
         "2026-12-30T10:02:29-06:00",
-        "2026-12-31T09:20:55-06:00"
+        "2026-12-31T09:20:55-06:00",
+        "2027-01-01T09:29:10-06:00"
       ],
       "nextRun": "Not scheduled yet",
       "latestFinding": "Details stay private until launch",
@@ -973,11 +973,11 @@
         "Needs info from you"
       ],
       "waitingSince": "2026-11-12T20:08:31.768959-06:00",
-      "runsCompleted": 94,
+      "runsCompleted": 95,
       "created": "2026-10-07",
       "firstSeenAt": "2026-12-18T09:23:08-06:00",
       "notes": "",
-      "updatedAt": "2026-12-31T09:22:00-06:00",
+      "updatedAt": "2027-01-01T09:29:10-06:00",
       "avatar": {
         "hat": "visor",
         "head": "#ffe6ee",
@@ -2009,6 +2009,12 @@
   ],
   "feed": [
     {
+      "bot": "fairway-daughters",
+      "at": "2027-01-01T09:29:10-06:00",
+      "text": "Working on brand designs",
+      "finding": "Details stay private until launch"
+    },
+    {
       "bot": "portfolio-news",
       "at": "2027-01-01T08:48:19-06:00",
       "text": "Completed a news check",
@@ -2091,21 +2097,15 @@
       "at": "2026-12-31T15:44:51-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-31T14:47:55-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 14 items need you · 14 setting up",
       "Next run: Phil · Portfolio News · News check, today 9:35 AM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Latest: Margo · Fairway Daughters: Working on brand designs"
     ],
-    "at": "2027-01-01T08:48:26-06:00"
+    "at": "2027-01-01T09:29:10-06:00"
   },
-  "generatedAt": "2027-01-01T08:48:26-06:00"
+  "generatedAt": "2027-01-01T09:29:10-06:00"
 }
