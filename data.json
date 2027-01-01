@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:00:00-06:00",
+  "updatedAt": "2027-01-01T13:46:54-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -291,7 +291,6 @@
       "lastRun": "Morning command center refresh: synced 42 bots across 16 zones and rebuilt the dashboard for publishing. No new teammates. New Bot still has no status file, but the bid log has a Fri Jan 1 entry.",
       "lastRunAt": "2027-01-01T08:14:39-06:00",
       "runTimes": [
-        "2026-12-18T08:14:04-06:00",
         "2026-12-18T19:17:25-06:00",
         "2026-12-21T08:19:04-06:00",
         "2026-12-21T19:16:41-06:00",
@@ -320,7 +319,7 @@
       "waitingOnYou": [],
       "runsCompleted": 128,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-18T08:14:04-06:00",
+      "firstSeenAt": "2026-12-18T19:17:25-06:00",
       "notes": "",
       "updatedAt": "2027-01-01T08:14:39-06:00",
       "avatar": {
@@ -543,9 +542,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2027-01-01T12:51:37-06:00",
+      "lastRunAt": "2027-01-01T13:46:54-06:00",
       "runTimes": [
-        "2026-12-30T07:53:40-06:00",
         "2026-12-30T08:51:47-06:00",
         "2026-12-30T09:46:13-06:00",
         "2026-12-30T10:45:00-06:00",
@@ -574,17 +572,18 @@
         "2027-01-01T09:43:26-06:00",
         "2027-01-01T10:45:55-06:00",
         "2027-01-01T11:42:06-06:00",
-        "2027-01-01T12:51:37-06:00"
+        "2027-01-01T12:51:37-06:00",
+        "2027-01-01T13:46:54-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2027-01-01T13:35:00-06:00",
+      "nextRunAt": "2027-01-01T14:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 751,
+      "runsCompleted": 752,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-18T08:40:18-06:00",
       "notes": "",
-      "updatedAt": "2027-01-01T12:51:37-06:00",
+      "updatedAt": "2027-01-01T13:46:54-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -884,7 +883,7 @@
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-18T12:55:00-06:00",
       "notes": "",
-      "updatedAt": "2027-01-01T13:00:00-06:00",
+      "updatedAt": "2027-01-01T13:02:00-06:00",
       "avatar": {
         "hat": "dish",
         "head": "#dfe6ff",
@@ -2007,6 +2006,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2027-01-01T13:46:54-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "ai-guide",
       "at": "2027-01-01T13:00:00-06:00",
       "text": "Completed a safety check",
@@ -2089,21 +2094,15 @@
       "at": "2026-12-31T19:18:29-06:00",
       "text": "Evening command center refresh: synced 42 bots across 16 zones and rebuilt the dashboard for publishing. No new teammates. New Bot still has no status file, and its bid log has no newer entry since this morning.",
       "finding": "Evening refresh Thu Dec 31 (since this morning's refresh): Stock Investing: Technical after-close check (3:50 PM CT): several morning-list pullbacks lost support; SPY fell 0.85% to 723.41 and closed back above its 20-day. Fundamentals after-close brief (6:49 PM CT): stocks fell about 0.9% as oil jumped on Iran strike reports; Sterling stays the top Buy, NESR is a new small Buy, and Advanced Energy moves from Buy to Hold. Portfolio News completed its daytime news checks; details stay private. Sports Zone: Sports Picks posted its Thursday football card and graded earlier picks. AI Lab: AI Guide completed its midday check; nothing new met the alert bar. Fairway Daughters: completed a daily check. Details stay private. Command HQ: Chief of Staff refreshed the dashboard. New Bot remains marked as needing attention because its status file is missing. Other zones recorded no new runs since the last refresh. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Trend Scout Valentine's decisions due today (Dec 31) and Etsy connection; Fairway Daughters calendar feedback, launch and post approvals; Listings & Marketing review; Travel Agent and other previously open requests."
-    },
-    {
-      "bot": "fundamentals-analyst",
-      "at": "2026-12-31T18:49:11-06:00",
-      "text": "Dec 31 after-close brief: stocks fell about 0.9% as oil jumped on Iran strike reports. Sterling stays the top Buy; NESR is a new small Buy after a $10.1M director purchase; Advanced Energy moves from Buy to Hold. Other calls unchanged.",
-      "finding": "STRL $282.54, target $357.24, +26%, Buy. NESR $21.21, target $26.40, +24%, small Buy. AEIS $214.83, target $233.09, +8%, Hold. CLS $224.50, $267.60–335, Buy."
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 14 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 1:35 PM CT",
-      "Latest: John · AI Guide: Completed a safety check"
+      "Next run: Phil · Portfolio News · News check, today 2:35 PM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2027-01-01T13:00:00-06:00"
+    "at": "2027-01-01T13:46:54-06:00"
   },
-  "generatedAt": "2027-01-01T13:00:00-06:00"
+  "generatedAt": "2027-01-01T13:46:54-06:00"
 }
