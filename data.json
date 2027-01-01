@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:33:55-06:00",
+  "updatedAt": "2027-01-01T07:45:25-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -452,10 +452,9 @@
           ]
         }
       ],
-      "lastRun": "After-close check for Thursday Dec 31: several morning-list pullbacks lost support, including TEL, URI, CSCO, IR and ESS. SPY fell 0.85% to 723.41 and closed back above its 20-day.",
-      "lastRunAt": "2026-12-31T15:49:58-06:00",
+      "lastRun": "Pre-market scan for Friday Jan 1, a market holiday, used Thursday Dec 31's close. SPY fell 0.85% to 723.41 and closed back above its 20-day. Top setups include HPE, CIBR, AMD and CCI.",
+      "lastRunAt": "2027-01-01T07:45:20-06:00",
       "runTimes": [
-        "2026-12-17T15:45:34-06:00",
         "2026-12-18T07:48:23-06:00",
         "2026-12-18T15:47:58-06:00",
         "2026-12-21T07:44:10-06:00",
@@ -475,17 +474,18 @@
         "2026-12-30T07:47:07-06:00",
         "2026-12-30T15:40:56-06:00",
         "2026-12-31T07:43:06-06:00",
-        "2026-12-31T15:49:58-06:00"
+        "2026-12-31T15:49:58-06:00",
+        "2027-01-01T07:45:20-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2027-01-01T07:38:00-06:00",
-      "latestFinding": "TEL closed at 211.10, below this morning's 50-day support of 213.65, and URI closed at 1,090.22, below its 20-day support of 1,105.19. FCX jumped 12.5% to 56.30 on 3.1x volume but remains below its 200-day.",
+      "nextRunAt": "2027-01-01T15:38:00-06:00",
+      "latestFinding": "HPE closed at 48.69, holding its 50-day at 48.46. ROST is a new strong-sell warning since Thursday morning, joining KBE, KRE and FITB. The next stock session is Monday, Jan 4.",
       "waitingOnYou": [],
-      "runsCompleted": 125,
+      "runsCompleted": 126,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-17T15:45:34-06:00",
+      "firstSeenAt": "2026-12-18T07:48:23-06:00",
       "notes": "",
-      "updatedAt": "2026-12-31T15:50:00-06:00",
+      "updatedAt": "2027-01-01T07:45:20-06:00",
       "avatar": {
         "hat": "antenna",
         "head": "#bfe9ff",
@@ -2007,6 +2007,12 @@
   ],
   "feed": [
     {
+      "bot": "technical-analyst",
+      "at": "2027-01-01T07:45:20-06:00",
+      "text": "Pre-market scan for Friday Jan 1, a market holiday, used Thursday Dec 31's close. SPY fell 0.85% to 723.41 and closed back above its 20-day. Top setups include HPE, CIBR, AMD and CCI.",
+      "finding": "HPE closed at 48.69, holding its 50-day at 48.46. ROST is a new strong-sell warning since Thursday morning, joining KBE, KRE and FITB. The next stock session is Monday, Jan 4."
+    },
+    {
       "bot": "investing-buzz",
       "at": "2027-01-01T07:33:00-06:00",
       "text": "Fri Jan 1, 2027. US markets are closed for New Year's Day. 2026 ended with a fourth straight down day on Dec 31 (S&P -0.90% to 7,265.61, Nasdaq -0.96%, Dow -441 pts). The S&P finished 2026 up 6.14%, its smallest annual gain since 2022, and fell in each of the last four months of the year. Copper jumped about 10% on the 15% copper tariff (FCX +12.5%), and oil rose about 5.7% on Iran headlines. The 10-year yield is at about 5.2%.",
@@ -2089,21 +2095,15 @@
       "at": "2026-12-31T10:40:16-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
-    },
-    {
-      "bot": "sports-picks",
-      "at": "2026-12-31T10:10:33-06:00",
-      "text": "Working on sports research",
-      "finding": "Details stay private"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 14 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 7:35 AM CT",
-      "Latest: Norbert · Investing Buzz: Fri Jan 1, 2027. US markets are closed for New Year's Day. 2026 ended with a fourth…"
+      "Next run: Tim · Fundamentals Analyst · Daily trending stocks heads-up, today 8:01 AM CT",
+      "Latest: Mark · Technical Analyst: Pre-market scan for Friday Jan 1, a market holiday, used Thursday Dec 31's close. SPY…"
     ],
-    "at": "2027-01-01T07:33:55-06:00"
+    "at": "2027-01-01T07:45:25-06:00"
   },
-  "generatedAt": "2027-01-01T07:33:55-06:00"
+  "generatedAt": "2027-01-01T07:45:25-06:00"
 }
