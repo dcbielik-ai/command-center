@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:18:35-06:00",
+  "updatedAt": "2026-12-31T19:19:38-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -316,7 +316,7 @@
       ],
       "nextRun": "",
       "nextRunAt": "2027-01-01T08:10:00-06:00",
-      "latestFinding": "Evening refresh Thu Dec 31 (since this morning's refresh): Stock Investing: Technical after-close check (3:50 PM CT): several morning-list pullbacks lost support; SPY fell 0.85% to 723.41 and closed back above its 20-day. Fundamentals after-close brief (6:49 PM CT): stocks fell about 0.9% as oil jumped on Iran strike reports; Sterling stays the top Buy, NESR is a new small Buy, and Advanced Energy moves from Buy to Hold. Portfolio News completed its daytime news checks; details stay private. Sports Zone: Sports Picks posted its Thursday football card and graded earlier picks. AI Lab: AI Guide completed its midday check; nothing new met the alert bar. Fairway Daughters: skipped a new daily draft while Post O awaits Dennis's OK; nothing posted or spent. Command HQ: Chief of Staff refreshed the dashboard. New Bot remains marked as needing attention because its status file is missing. Other zones recorded no new runs since the last refresh. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Trend Scout Valentine's decisions due today (Dec 31) and Etsy connection; Fairway Daughters calendar feedback, launch and post approvals; Listings & Marketing review; Travel Agent and other previously open requests.",
+      "latestFinding": "Evening refresh Thu Dec 31 (since this morning's refresh): Stock Investing: Technical after-close check (3:50 PM CT): several morning-list pullbacks lost support; SPY fell 0.85% to 723.41 and closed back above its 20-day. Fundamentals after-close brief (6:49 PM CT): stocks fell about 0.9% as oil jumped on Iran strike reports; Sterling stays the top Buy, NESR is a new small Buy, and Advanced Energy moves from Buy to Hold. Portfolio News completed its daytime news checks; details stay private. Sports Zone: Sports Picks posted its Thursday football card and graded earlier picks. AI Lab: AI Guide completed its midday check; nothing new met the alert bar. Fairway Daughters: completed a daily check. Details stay private. Command HQ: Chief of Staff refreshed the dashboard. New Bot remains marked as needing attention because its status file is missing. Other zones recorded no new runs since the last refresh. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Trend Scout Valentine's decisions due today (Dec 31) and Etsy connection; Fairway Daughters calendar feedback, launch and post approvals; Listings & Marketing review; Travel Agent and other previously open requests.",
       "waitingOnYou": [],
       "runsCompleted": 127,
       "created": "2026-10-04",
@@ -938,7 +938,7 @@
       "zone": "fairway",
       "className": "Brand Lead",
       "role": "Brand lead for a side venture: runs design direction, the product line, social, and launch planning. Details stay private until launch.",
-      "status": "Waiting on Dennis (Post O OK, Jan 4-10 calendar feedback, store, domain, Pinterest)",
+      "status": "Needs you",
       "schedule": "Not scheduled yet",
       "routines": "Not confirmed yet",
       "slots": [],
@@ -2009,7 +2009,7 @@
       "bot": "chief-of-staff",
       "at": "2026-12-31T19:18:29-06:00",
       "text": "Evening command center refresh: synced 42 bots across 16 zones and rebuilt the dashboard for publishing. No new teammates. New Bot still has no status file, and its bid log has no newer entry since this morning.",
-      "finding": "Evening refresh Thu Dec 31 (since this morning's refresh): Stock Investing: Technical after-close check (3:50 PM CT): several morning-list pullbacks lost support; SPY fell 0.85% to 723.41 and closed back above its 20-day. Fundamentals after-close brief (6:49 PM CT): stocks fell about 0.9% as oil jumped on Iran strike reports; Sterling stays the top Buy, NESR is a new small Buy, and Advanced Energy moves from Buy to Hold. Portfolio News completed its daytime news checks; details stay private. Sports Zone: Sports Picks posted its Thursday football card and graded earlier picks. AI Lab: AI Guide completed its midday check; nothing new met the alert bar. Fairway Daughters: skipped a new daily draft while Post O awaits Dennis's OK; nothing posted or spent. Command HQ: Chief of Staff refreshed the dashboard. New Bot remains marked as needing attention because its status file is missing. Other zones recorded no new runs since the last refresh. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Trend Scout Valentine's decisions due today (Dec 31) and Etsy connection; Fairway Daughters calendar feedback, launch and post approvals; Listings & Marketing review; Travel Agent and other previously open requests."
+      "finding": "Evening refresh Thu Dec 31 (since this morning's refresh): Stock Investing: Technical after-close check (3:50 PM CT): several morning-list pullbacks lost support; SPY fell 0.85% to 723.41 and closed back above its 20-day. Fundamentals after-close brief (6:49 PM CT): stocks fell about 0.9% as oil jumped on Iran strike reports; Sterling stays the top Buy, NESR is a new small Buy, and Advanced Energy moves from Buy to Hold. Portfolio News completed its daytime news checks; details stay private. Sports Zone: Sports Picks posted its Thursday football card and graded earlier picks. AI Lab: AI Guide completed its midday check; nothing new met the alert bar. Fairway Daughters: completed a daily check. Details stay private. Command HQ: Chief of Staff refreshed the dashboard. New Bot remains marked as needing attention because its status file is missing. Other zones recorded no new runs since the last refresh. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Trend Scout Valentine's decisions due today (Dec 31) and Etsy connection; Fairway Daughters calendar feedback, launch and post approvals; Listings & Marketing review; Travel Agent and other previously open requests."
     },
     {
       "bot": "fundamentals-analyst",
@@ -2102,7 +2102,7 @@
       "Next run: Norbert · Investing Buzz · Morning buzz brief, tomorrow 7:30 AM CT",
       "Latest: Kevin · Chief of Staff: Evening command center refresh: synced 42 bots across 16 zones and rebuilt the…"
     ],
-    "at": "2026-12-31T19:18:35-06:00"
+    "at": "2026-12-31T19:19:38-06:00"
   },
-  "generatedAt": "2026-12-31T19:18:35-06:00"
+  "generatedAt": "2026-12-31T19:19:38-06:00"
 }
