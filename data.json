@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:46:50-06:00",
+  "updatedAt": "2027-01-01T17:41:59-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -543,9 +543,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2027-01-01T16:46:43-06:00",
+      "lastRunAt": "2027-01-01T17:41:59-06:00",
       "runTimes": [
-        "2026-12-30T11:39:00-06:00",
         "2026-12-30T12:43:57-06:00",
         "2026-12-30T13:47:22-06:00",
         "2026-12-30T14:39:00-06:00",
@@ -574,17 +573,18 @@
         "2027-01-01T13:46:54-06:00",
         "2027-01-01T14:46:44-06:00",
         "2027-01-01T15:45:37-06:00",
-        "2027-01-01T16:46:43-06:00"
+        "2027-01-01T16:46:43-06:00",
+        "2027-01-01T17:41:59-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2027-01-01T17:35:00-06:00",
+      "nextRunAt": "2027-01-01T18:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 755,
+      "runsCompleted": 756,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-18T10:41:39-06:00",
+      "firstSeenAt": "2026-12-18T11:38:37-06:00",
       "notes": "",
-      "updatedAt": "2027-01-01T16:46:43-06:00",
+      "updatedAt": "2027-01-01T17:41:59-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -2007,6 +2007,12 @@
   "feed": [
     {
       "bot": "portfolio-news",
+      "at": "2027-01-01T17:41:59-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
+      "bot": "portfolio-news",
       "at": "2027-01-01T16:46:43-06:00",
       "text": "Completed a news check",
       "finding": "Alerts delivered privately"
@@ -2088,21 +2094,15 @@
       "at": "2027-01-01T08:11:20-06:00",
       "text": "Jan 1 morning trending heads-up (markets closed for New Year's Day): Micron stays a small Buy. This run called Nvidia and Reddit Buys; both stay Holds. AMD is a Hold.",
       "finding": "MU $680.03, standing range $811–901, +19–33%, small Buy. NVDA $134.85, standing target $183, +36%, Hold. RDDT $104.87, standing target $118, +12.5%, Hold. AMD $466.37, $530, +14%, Hold."
-    },
-    {
-      "bot": "va-deal-scout",
-      "at": "2027-01-01T07:48:40-06:00",
-      "text": "Added 18 new deals; 1125 deals tracked across TX and OK",
-      "finding": "1125 deals tracked"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 14 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 5:35 PM CT",
+      "Next run: Kevin · Chief of Staff · Fairway Daughters daily check, today 6:00 PM CT",
       "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2027-01-01T16:46:50-06:00"
+    "at": "2027-01-01T17:41:59-06:00"
   },
-  "generatedAt": "2027-01-01T16:46:50-06:00"
+  "generatedAt": "2027-01-01T17:41:59-06:00"
 }
