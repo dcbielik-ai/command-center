@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T12:51:47-06:00",
+  "updatedAt": "2027-01-01T13:00:00-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -374,7 +374,6 @@
       "lastRun": "Jan 1 morning trending heads-up (markets closed for New Year's Day): Micron stays a small Buy. This run called Nvidia and Reddit Buys; both stay Holds. AMD is a Hold.",
       "lastRunAt": "2027-01-01T08:11:20-06:00",
       "runTimes": [
-        "2026-12-18T08:06:00-06:00",
         "2026-12-18T18:45:00-06:00",
         "2026-12-21T08:09:54-06:00",
         "2026-12-21T18:50:36-06:00",
@@ -402,7 +401,7 @@
       "waitingOnYou": [],
       "runsCompleted": 119,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-18T08:06:00-06:00",
+      "firstSeenAt": "2026-12-18T18:45:00-06:00",
       "notes": "Plans to ask your preferences: sectors, value, growth, or quality style, dividends, and names to always track.",
       "updatedAt": "2027-01-01T08:11:20-06:00",
       "avatar": {
@@ -855,7 +854,7 @@
         }
       ],
       "lastRun": "Completed a safety check",
-      "lastRunAt": "2026-12-31T12:56:09-06:00",
+      "lastRunAt": "2027-01-01T13:00:00-06:00",
       "runTimes": [
         "2026-12-18T12:54:19-06:00",
         "2026-12-19T12:58:00-06:00",
@@ -874,17 +873,18 @@
         "2026-12-29T12:58:39-06:00",
         "2026-12-30T12:50:42-06:00",
         "2026-12-31T07:58:55-06:00",
-        "2026-12-31T12:56:09-06:00"
+        "2026-12-31T12:56:09-06:00",
+        "2027-01-01T13:00:00-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2027-01-01T12:50:00-06:00",
+      "nextRunAt": "2027-01-02T12:50:00-06:00",
       "latestFinding": "Safety details shared privately",
       "waitingOnYou": [],
-      "runsCompleted": 110,
+      "runsCompleted": 111,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-18T12:55:00-06:00",
       "notes": "",
-      "updatedAt": "2026-12-31T12:58:00-06:00",
+      "updatedAt": "2027-01-01T13:00:00-06:00",
       "avatar": {
         "hat": "dish",
         "head": "#dfe6ff",
@@ -2007,6 +2007,12 @@
   ],
   "feed": [
     {
+      "bot": "ai-guide",
+      "at": "2027-01-01T13:00:00-06:00",
+      "text": "Completed a safety check",
+      "finding": "Safety details shared privately"
+    },
+    {
       "bot": "portfolio-news",
       "at": "2027-01-01T12:51:37-06:00",
       "text": "Completed a news check",
@@ -2089,21 +2095,15 @@
       "at": "2026-12-31T18:49:11-06:00",
       "text": "Dec 31 after-close brief: stocks fell about 0.9% as oil jumped on Iran strike reports. Sterling stays the top Buy; NESR is a new small Buy after a $10.1M director purchase; Advanced Energy moves from Buy to Hold. Other calls unchanged.",
       "finding": "STRL $282.54, target $357.24, +26%, Buy. NESR $21.21, target $26.40, +24%, small Buy. AEIS $214.83, target $233.09, +8%, Hold. CLS $224.50, $267.60–335, Buy."
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-31T18:41:00-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 14 items need you · 14 setting up",
       "Next run: Phil · Portfolio News · News check, today 1:35 PM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "Latest: John · AI Guide: Completed a safety check"
     ],
-    "at": "2027-01-01T12:51:47-06:00"
+    "at": "2027-01-01T13:00:00-06:00"
   },
-  "generatedAt": "2027-01-01T12:51:47-06:00"
+  "generatedAt": "2027-01-01T13:00:00-06:00"
 }
