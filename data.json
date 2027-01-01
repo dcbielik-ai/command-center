@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:29:10-06:00",
+  "updatedAt": "2027-01-01T09:43:36-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -545,9 +545,8 @@
         }
       ],
       "lastRun": "Completed a news check",
-      "lastRunAt": "2027-01-01T08:48:19-06:00",
+      "lastRunAt": "2027-01-01T09:43:26-06:00",
       "runTimes": [
-        "2026-12-29T15:43:00-06:00",
         "2026-12-29T16:53:00-06:00",
         "2026-12-29T17:53:17-06:00",
         "2026-12-29T18:56:00-06:00",
@@ -576,17 +575,18 @@
         "2026-12-31T17:50:07-06:00",
         "2026-12-31T18:41:00-06:00",
         "2027-01-01T07:48:00-06:00",
-        "2027-01-01T08:48:19-06:00"
+        "2027-01-01T08:48:19-06:00",
+        "2027-01-01T09:43:26-06:00"
       ],
       "nextRun": "Scheduled",
-      "nextRunAt": "2027-01-01T09:35:00-06:00",
+      "nextRunAt": "2027-01-01T10:35:00-06:00",
       "latestFinding": "Alerts delivered privately",
       "waitingOnYou": [],
-      "runsCompleted": 747,
+      "runsCompleted": 748,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-18T07:38:53-06:00",
       "notes": "",
-      "updatedAt": "2027-01-01T08:48:19-06:00",
+      "updatedAt": "2027-01-01T09:43:26-06:00",
       "avatar": {
         "hat": "fedora",
         "head": "#ffe2b8",
@@ -977,7 +977,7 @@
       "created": "2026-10-07",
       "firstSeenAt": "2026-12-18T09:23:08-06:00",
       "notes": "",
-      "updatedAt": "2027-01-01T09:29:10-06:00",
+      "updatedAt": "2027-01-01T09:30:00-06:00",
       "avatar": {
         "hat": "visor",
         "head": "#ffe6ee",
@@ -1503,7 +1503,6 @@
       "lastRun": "Fri Jan 1, 2027. US markets are closed for New Year's Day. 2026 ended with a fourth straight down day on Dec 31 (S&P -0.90% to 7,265.61, Nasdaq -0.96%, Dow -441 pts). The S&P finished 2026 up 6.14%, its smallest annual gain since 2022, and fell in each of the last four months of the year. Copper jumped about 10% on the 15% copper tariff (FCX +12.5%), and oil rose about 5.7% on Iran headlines. The 10-year yield is at about 5.2%.",
       "lastRunAt": "2027-01-01T07:33:00-06:00",
       "runTimes": [
-        "2026-12-18T07:35:00-06:00",
         "2026-12-20T07:35:00-06:00",
         "2026-12-21T07:34:55-06:00",
         "2026-12-22T07:33:00-06:00",
@@ -1523,7 +1522,7 @@
       "waitingOnYou": [],
       "runsCompleted": 56,
       "created": "2026-10-29",
-      "firstSeenAt": "2026-12-18T07:35:00-06:00",
+      "firstSeenAt": "2026-12-20T07:35:00-06:00",
       "notes": "Rolling 30-day lookback. Skip Saturday.",
       "updatedAt": "2027-01-01T07:33:54.373000-06:00",
       "avatar": {
@@ -2009,6 +2008,12 @@
   ],
   "feed": [
     {
+      "bot": "portfolio-news",
+      "at": "2027-01-01T09:43:26-06:00",
+      "text": "Completed a news check",
+      "finding": "Alerts delivered privately"
+    },
+    {
       "bot": "fairway-daughters",
       "at": "2027-01-01T09:29:10-06:00",
       "text": "Working on brand designs",
@@ -2091,21 +2096,15 @@
       "at": "2026-12-31T15:49:58-06:00",
       "text": "After-close check for Thursday Dec 31: several morning-list pullbacks lost support, including TEL, URI, CSCO, IR and ESS. SPY fell 0.85% to 723.41 and closed back above its 20-day.",
       "finding": "TEL closed at 211.10, below this morning's 50-day support of 213.65, and URI closed at 1,090.22, below its 20-day support of 1,105.19. FCX jumped 12.5% to 56.30 on 3.1x volume but remains below its 200-day."
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2026-12-31T15:44:51-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
       "7 of 7 scheduled bots healthy · 14 items need you · 14 setting up",
-      "Next run: Phil · Portfolio News · News check, today 9:35 AM CT",
-      "Latest: Margo · Fairway Daughters: Working on brand designs"
+      "Next run: Phil · Portfolio News · News check, today 10:35 AM CT",
+      "Latest: Phil · Portfolio News: Completed a news check"
     ],
-    "at": "2027-01-01T09:29:10-06:00"
+    "at": "2027-01-01T09:43:36-06:00"
   },
-  "generatedAt": "2027-01-01T09:29:10-06:00"
+  "generatedAt": "2027-01-01T09:43:36-06:00"
 }
