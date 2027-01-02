@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T18:49:27-06:00",
+  "updatedAt": "2027-01-01T19:18:42-06:00",
   "schemaVersion": 2,
   "team": {
     "name": "Team Bielik",
@@ -288,8 +288,8 @@
           ]
         }
       ],
-      "lastRun": "Morning command center refresh: synced 42 bots across 16 zones and rebuilt the dashboard for publishing. No new teammates. New Bot still has no status file, but the bid log has a Fri Jan 1 entry.",
-      "lastRunAt": "2027-01-01T08:14:39-06:00",
+      "lastRun": "Evening command center refresh: synced 42 bots across 16 zones and rebuilt the dashboard for publishing. No new teammates. New Bot still has no status file, and its bid log has no newer entry since this morning.",
+      "lastRunAt": "2027-01-01T19:18:29-06:00",
       "runTimes": [
         "2026-12-18T19:17:25-06:00",
         "2026-12-21T08:19:04-06:00",
@@ -311,17 +311,18 @@
         "2026-12-30T19:13:31-06:00",
         "2026-12-31T08:16:28-06:00",
         "2026-12-31T19:18:29-06:00",
-        "2027-01-01T08:14:39-06:00"
+        "2027-01-01T08:14:39-06:00",
+        "2027-01-01T19:18:29-06:00"
       ],
       "nextRun": "",
-      "nextRunAt": "2027-01-01T19:10:00-06:00",
-      "latestFinding": "Morning refresh Fri Jan 1 (since last evening's refresh): Stock Investing: Investing Buzz morning brief (7:33 AM CT): markets are closed for New Year's Day; Reddit chatter is cooling and nothing rises to an alert. Technical pre-market scan (7:45 AM CT): top setups include HPE, CIBR, AMD and CCI; ROST is a new strong-sell warning. Fundamentals morning trending heads-up (8:11 AM CT): Micron stays a small Buy; Nvidia, Reddit and AMD stay Holds. Portfolio News completed its morning check; details stay private. Real Estate: completed a scheduled deal check; details stay private. Command HQ: Chief of Staff refreshed the dashboard. New Bot's bid log shows no new relevant open bids this morning, but New Bot remains marked as needing attention because its status file is missing. Other zones recorded no new runs since the last refresh. No record was found of the Dec 31, 6:00 PM CT Fairway Daughters daily check. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Trend Scout Valentine's decisions (requested by Dec 31) and Etsy connection; Fairway Daughters calendar feedback, launch and post approvals; Listings & Marketing review; Travel Agent and other previously open requests.",
+      "nextRunAt": "2027-01-04T08:10:00-06:00",
+      "latestFinding": "Evening refresh Fri Jan 1 (since this morning's refresh): Stock Investing: Technical after-close check (3:41 PM CT) reported VVV above its breakout level; Bitcoin fell about 3.7%. Fundamentals after-close brief (6:47 PM CT): US markets closed for New Year's Day; standing calls unchanged. Portfolio News completed its daytime news checks; details stay private. AI Lab: AI Guide completed its midday check; nothing new met the alert bar. Fairway Daughters: morning post run made no new draft. Details stay private. Command HQ: Chief of Staff refreshed the dashboard. New Bot remains marked as needing attention because its status file is missing. Other zones recorded no new runs since the last refresh. No record was found of the Dec 31 or Jan 1, 6:00 PM CT Fairway Daughters daily checks. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Trend Scout Valentine's decisions (requested by Dec 31) and Etsy connection; Fairway Daughters calendar feedback, launch and post approvals; Listings & Marketing review; Travel Agent and other previously open requests.",
       "waitingOnYou": [],
-      "runsCompleted": 128,
+      "runsCompleted": 129,
       "created": "2026-10-04",
       "firstSeenAt": "2026-12-18T19:17:25-06:00",
       "notes": "",
-      "updatedAt": "2027-01-01T08:14:39-06:00",
+      "updatedAt": "2027-01-01T19:18:29-06:00",
       "avatar": {
         "hat": "crown",
         "head": "#c8d3f5",
@@ -583,7 +584,7 @@
       "waitingOnYou": [],
       "runsCompleted": 757,
       "created": "2026-10-04",
-      "firstSeenAt": "2026-12-18T12:41:31-06:00",
+      "firstSeenAt": "2026-12-18T13:50:29-06:00",
       "notes": "",
       "updatedAt": "2027-01-01T18:49:13-06:00",
       "avatar": {
@@ -1715,7 +1716,7 @@
       "lastRun": "Fri Jan 1 morning CT: Bid log entry: no new relevant open bids; no email sent. No status file was written, so the run count stays unconfirmed.",
       "runTimes": [],
       "nextRun": "Mon Jan 4, 7:50 AM CT",
-      "latestFinding": "Needs attention: status file is still missing as of the Fri Jan 1 morning refresh. The bid log has a Fri Jan 1 morning CT entry: no new relevant open bids; no email sent. Watch items checked against Tulsa World are unchanged. A BidNet tree removal and trimming listing remains a likely match to the previously reported Rogers County bid. OklahomaBids and QuestCDN were still down for a year-end shutdown. The run count stays unconfirmed because no status file was written.",
+      "latestFinding": "Needs attention: status file is still missing as of the Fri Jan 1 evening refresh. The bid log has a Fri Jan 1 morning CT entry: no new relevant open bids; no email sent. Watch items checked against Tulsa World are unchanged. A BidNet tree removal and trimming listing remains a likely match to the previously reported Rogers County bid. OklahomaBids and QuestCDN were still down for a year-end shutdown. The run count stays unconfirmed because no status file was written.",
       "waitingOnYou": [],
       "runsCompleted": 0,
       "created": "2026-11-23",
@@ -2007,6 +2008,12 @@
   ],
   "feed": [
     {
+      "bot": "chief-of-staff",
+      "at": "2027-01-01T19:18:29-06:00",
+      "text": "Evening command center refresh: synced 42 bots across 16 zones and rebuilt the dashboard for publishing. No new teammates. New Bot still has no status file, and its bid log has no newer entry since this morning.",
+      "finding": "Evening refresh Fri Jan 1 (since this morning's refresh): Stock Investing: Technical after-close check (3:41 PM CT) reported VVV above its breakout level; Bitcoin fell about 3.7%. Fundamentals after-close brief (6:47 PM CT): US markets closed for New Year's Day; standing calls unchanged. Portfolio News completed its daytime news checks; details stay private. AI Lab: AI Guide completed its midday check; nothing new met the alert bar. Fairway Daughters: morning post run made no new draft. Details stay private. Command HQ: Chief of Staff refreshed the dashboard. New Bot remains marked as needing attention because its status file is missing. Other zones recorded no new runs since the last refresh. No record was found of the Dec 31 or Jan 1, 6:00 PM CT Fairway Daughters daily checks. No new teammates (unnamed agent e4236200 still has no description). Still waiting on Dennis: Trend Scout Valentine's decisions (requested by Dec 31) and Etsy connection; Fairway Daughters calendar feedback, launch and post approvals; Listings & Marketing review; Travel Agent and other previously open requests."
+    },
+    {
       "bot": "portfolio-news",
       "at": "2027-01-01T18:49:13-06:00",
       "text": "Completed a news check",
@@ -2089,21 +2096,15 @@
       "at": "2027-01-01T09:29:10-06:00",
       "text": "Working on brand designs",
       "finding": "Details stay private until launch"
-    },
-    {
-      "bot": "portfolio-news",
-      "at": "2027-01-01T08:48:19-06:00",
-      "text": "Completed a news check",
-      "finding": "Alerts delivered privately"
     }
   ],
   "briefing": {
     "lines": [
-      "7 of 7 scheduled bots healthy · 14 items need you · 14 setting up",
-      "Next run: Kevin · Chief of Staff · Command center refresh, today 7:10 PM CT",
-      "Latest: Phil · Portfolio News: Completed a news check"
+      "6 of 7 scheduled bots healthy (Kevin · Chief of Staff late) · 14 items need you · 14 setting up",
+      "Next run: John · AI Guide · Scam watch, tomorrow 12:50 PM CT",
+      "Latest: Kevin · Chief of Staff: Evening command center refresh: synced 42 bots across 16 zones and rebuilt the…"
     ],
-    "at": "2027-01-01T18:49:27-06:00"
+    "at": "2027-01-01T19:18:42-06:00"
   },
-  "generatedAt": "2027-01-01T18:49:27-06:00"
+  "generatedAt": "2027-01-01T19:18:42-06:00"
 }
